@@ -1,0 +1,22 @@
+﻿    place:   ✔ слой 1 (y=98): 200% из нужных 80% |   ✔ слой 2 (y=97): 200% из нужных 80% |   ✔ слой 3 (y=96): 200% из нужных 80% |   ✘ слой 5 (y=94): 0% из нужных 80% |   ✘ слой 6 (y=93): 0% из нужных 80% |   ✘ слой 7 (y=92): 0% из нужных 80% |   ✘ слой 8 (y=91): 0% из нужных 80% |   ✘ слой 9 (y=90): 0% из нужных 80% |   … | [CivDev] Ставлю принудительно (force). | [CivDev] Ставлю Башня лучников (original, 1
+OK   башня поставлена
+    muzzle {"x":180024.5,"y":134.6,"z":70008.5}
+    floor: Test passed | air above: Test passed
+    gm: CivBotB has the following entity data: 0 CivBotB has the following entity data: 165.0f
+    after stand: CivBotB has the following entity data: [180054.5d, 100.0d, 70008.5d] | tp reply: Test passed / CivBotB has the following entity data: 0 / CivBotB has the following entity data: 165.0f / CivBotB has the following entity data: [180054.5d, 100.0d, 70008.5d]
+OK   игрок видит летящую стрелу (сущность arrow)
+OK   контроль: на открытом месте башня бьёт
+OK   в закрытом боксе (камень со всех сторон и сверху) не бьёт
+    навес: []
+OK   под длинным навесом (луч от башни перекрыт) не бьёт
+OK   за высокой стеной (до 140) вплотную не бьёт
+    ! бот не на месте: has the following entity data: [180014.5d, 100.0d, 70008.5d]
+OK   у подножия башни (запад) под телом башни не бьёт
+    ! бот не на месте: has the following entity data: [180034.5d, 100.0d, 70008.5d]
+OK   у подножия башни (восток) под телом башни не бьёт
+    ! бот не на месте: has the following entity data: [180024.5d, 100.0d, 69998.5d]
+OK   у подножия башни (север) под телом башни не бьёт
+    ! бот не на месте: has the following entity data: [180024.5d, 100.0d, 70018.5d]
+FAIL у подножия башни (юг) под телом башни не бьёт — [5,5,5,5]
+
+Итого: 9/10

@@ -1,0 +1,17 @@
+seed: -3046450718965512026
+zones:
+- type: BADLANDS
+  x: -765
+  z: 870
+  radius: 385
+  salt: 4522260907050797852
+- type: MEGA_TAIGA
+  x: 817
+  z: 400
+  radius: 330
+  salt: 6111815853446274240
+- type: ICE_SPIKES
+  x: -810
+  z: -21
+  radius: 182
+  salt: -1056790030040219113

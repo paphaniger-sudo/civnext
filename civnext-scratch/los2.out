@@ -1,0 +1,63 @@
+﻿    place: [CivDev] Ставлю Башня пушкарей (original, 16x37x16, 1578 блоков) в 215216 99 70000 | [CivDev] Готово: #39 Башня пушкарей, город: LosA8848, меток: 8 (контрольных блоков: 0)
+OK   башня поставлена
+    muzzle {"x":215224.5,"y":134.6,"z":70008.5}
+    floor: Test passed | air above: Test passed
+    gm: CivBotB has the following entity data: 0 CivBotB has the following entity data: 184.0f
+    after stand: CivBotB has the following entity data: [215254.5d, 100.0d, 70008.5d] | tp reply: Test passed / CivBotB has the following entity data: 0 / CivBotB has the following entity data: 184.0f / CivBotB has the following entity data: [215254.5d, 100.0d, 70008.5d]
+OK   контроль: на открытом месте башня бьёт
+    B: (215254.5, 100, 70008.5) hp 184 gm survival dim overworld bx 215254 70008
+  arrow_tower #1 LosA2818 muzzle 148024.5 134.6 70008.5 hp 500 target -
+      arrow_tower #2 LosA1056 muzzle 180824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #3 LosA2550 muzzle 195224.5 134.6 70008.5 hp 500 target -
+      arrow_tower #4 LosA7362 muzzle 176824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #5 LosA6131 muzzle 156024.5 134.6 70008.5 hp 500 target -
+      arrow_tower #6 LosA4058 muzzle 178424.5 134.6 70008.5 hp 500 target -
+      arrow_tower #7 LosA4082 muzzle 203224.5 134.6 70008.5 hp 500 target -
+      arrow_tower #8 LosA7419 muzzle 204024.5 134.6 70008.5 hp 500 target -
+      arrow_tower #9 LosA1284 muzzle 161624.5 134.6 70008.5 hp 500 target -
+      arrow_tower #10 LosA5323 muzzle 150424.5 134.6 70008.5 hp 500 target -
+      arrow_tower #11 LosA3700 muzzle 170424.5 134.6 70008.5 hp 500 target -
+      arrow_tower #12 LosA5825 muzzle 214424.5 134.6 70008.5 hp 500 target -
+      arrow_tower #13 LosA7875 muzzle 144824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #14 LosA3870 muzzle 212824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #15 LosA9580 muzzle 153624.5 134.6 70008.5 hp 500 target -
+      arrow_tower #16 LosA8907 muzzle 151224.5 163.6 70008.5 hp 500 target -
+      arrow_tower #17 LosA6623 muzzle 147224.5 134.6 70008.5 hp 500 target -
+      arrow_tower #18 LosA6018 muzzle 185624.5 134.6 70008.5 hp 500 target -
+      arrow_tower #19 LosA5435 muzzle 215224.5 134.6 70008.5 hp 500 target -
+          CivBotA: враг=false дист=45 в зоне=true видно=true режим=CREATIVE
+          CivBotB: враг=false дист=45 в зоне=true видно=true режим=SURVIVAL
+          CivBotC: враг=false дист=84 в зоне=true видно=true режим=SURVIVAL
+      arrow_tower #20 WarA3768 muzzle 190424.5 134.6 70008.5 hp 500 target -
+      cannon_tower #21 WarA3768 muzzle 190424.5 134.6 70152.5 hp 1000 target -
+      tesla_tower #22 WarA3768 muzzle 190424.5 139.6 70328.5 hp 1000 target -
+      arrow_tower #23 LosA2530 muzzle 206424.5 134.6 70008.5 hp 500 target -
+      arrow_tower #24 LosA5955 muzzle 168024.5 134.6 70008.5 hp 500 target -
+      cannon_tower #25 LosA1788 muzzle 216024.5 134.6 70008.5 hp 1000 target -
+      cannon_tower #26 LosA9191 muzzle 198424.5 231.6 70008.5 hp 1000 target -
+      cannon_tower #27 LosA5478 muzzle 183224.5 134.6 70008.5 hp 1000 target -
+      cannon_tower #28 LosA9363 muzzle 201624.5 134.6 70008.5 hp 1000 target -
+      cannon_tower #29 LosA2887 muzzle 155224.5 134.6 70008.5 hp 1000 target -
+      cannon_tower #30 LosA6375 muzzle 148824.5 134.6 70008.5 hp 1000 target -
+      cannon_tower #31 LosA8192 muzzle 189624.5 134.6 70008.5 hp 1000 target -
+      arrow_tower #32 LosA5244 muzzle 196824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #33 LosA4544 muzzle 216824.5 134.6 70008.5 hp 500 target -
+      arrow_tower #34 WarA4609 muzzle 140824.5 134.6 70008.5 hp 497 target -
+      cannon_tower #35 WarA4609 muzzle 140824.5 134.6 70152.5 hp 1000 target -
+      tesla_tower #36 WarA4609 muzzle 140824.5 139.6 70328.5 hp 1000 target -
+      arrow_tower #38 LosA7578 muzzle 150424.5 134.6 70008.5 hp 500 target -
+      cannon_tower #39 LosA8848 muzzle 215224.5 134.6 70008.5 hp 1000 target CivBotB
+          CivBotA: враг=false дист=45 в зоне=true видно=true режим=CREATIVE
+          CivBotB: враг=true дист=45 в зоне=true видно=true режим=SURVIVAL
+          CivBotC: враг=true дист=84 в зоне=true видно=true режим=SURVIVAL
+    [CivDev] Выстрелы башен (последние): 2
+      Башня пушкарей (LosA8848) → CivBotB 8.0
+      Башня пушкарей (LosA8848) → CivBotB 8.0
+OK   в закрытом боксе (камень со всех сторон и сверху) не бьёт
+    навес: []
+OK   под длинным навесом (луч от башни перекрыт) не бьёт
+OK   за высокой стеной (до 140) вплотную не бьёт
+OK   контроль: без стены всплеск задевает соседа
+OK   за стеной сосед по всплеску урон не получает
+
+Итого: 7/7

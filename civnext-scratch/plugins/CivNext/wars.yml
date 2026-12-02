@@ -1,0 +1,206 @@
+relations:
+  devciv-losa2818+devciv-losb2818:
+    state: WAR
+    aggressor: devciv-losa2818
+    since: 1792680788966
+  devciv-losa1056+devciv-losb1056:
+    state: WAR
+    aggressor: devciv-losa1056
+    since: 1792680869812
+  devciv-losa2550+devciv-losb2550:
+    state: WAR
+    aggressor: devciv-losa2550
+    since: 1792680954568
+  devciv-losa7362+devciv-losb7362:
+    state: WAR
+    aggressor: devciv-losa7362
+    since: 1792681031350
+  devciv-losa6131+devciv-losb6131:
+    state: WAR
+    aggressor: devciv-losa6131
+    since: 1792681089132
+  devciv-losa4058+devciv-losb4058:
+    state: WAR
+    aggressor: devciv-losa4058
+    since: 1792681163911
+  devciv-losa4082+devciv-losb4082:
+    state: WAR
+    aggressor: devciv-losa4082
+    since: 1792681224011
+  devciv-losa7419+devciv-losb7419:
+    state: WAR
+    aggressor: devciv-losa7419
+    since: 1792681284734
+  devciv-losa1284+devciv-losb1284:
+    state: WAR
+    aggressor: devciv-losa1284
+    since: 1792681346967
+  devciv-losa5323+devciv-losb5323:
+    state: WAR
+    aggressor: devciv-losa5323
+    since: 1792681426540
+  devciv-losa3700+devciv-losb3700:
+    state: WAR
+    aggressor: devciv-losa3700
+    since: 1792681486841
+  devciv-losa5825+devciv-losb5825:
+    state: WAR
+    aggressor: devciv-losa5825
+    since: 1792681577111
+  devciv-losa7875+devciv-losb7875:
+    state: WAR
+    aggressor: devciv-losa7875
+    since: 1792681650858
+  devciv-losa3870+devciv-losb3870:
+    state: WAR
+    aggressor: devciv-losa3870
+    since: 1792681714612
+  devciv-losa9580+devciv-losb9580:
+    state: WAR
+    aggressor: devciv-losa9580
+    since: 1792681784761
+  devciv-losa8907+devciv-losb8907:
+    state: WAR
+    aggressor: devciv-losa8907
+    since: 1792681878745
+  devciv-losa6623+devciv-losb6623:
+    state: WAR
+    aggressor: devciv-losa6623
+    since: 1792681973519
+  devciv-losa6018+devciv-losb6018:
+    state: WAR
+    aggressor: devciv-losa6018
+    since: 1792682084100
+  devciv-losa5435+devciv-losb5435:
+    state: WAR
+    aggressor: devciv-losa5435
+    since: 1792682170884
+  devciv-wara3768+devciv-warb3768:
+    state: WAR
+    aggressor: devciv-wara3768
+    since: 1792682379017
+  devciv-losa2530+devciv-losb2530:
+    state: WAR
+    aggressor: devciv-losa2530
+    since: 1792682507272
+  devciv-losa5955+devciv-losb5955:
+    state: WAR
+    aggressor: devciv-losa5955
+    since: 1792682615713
+  devciv-losa1788+devciv-losb1788:
+    state: WAR
+    aggressor: devciv-losa1788
+    since: 1792682721742
+  devciv-losa9191+devciv-losb9191:
+    state: WAR
+    aggressor: devciv-losa9191
+    since: 1792682840615
+  devciv-losa5478+devciv-losb5478:
+    state: WAR
+    aggressor: devciv-losa5478
+    since: 1792682964684
+  devciv-losa9363+devciv-losb9363:
+    state: WAR
+    aggressor: devciv-losa9363
+    since: 1792683094014
+  devciv-losa9363+devciv-losc9363:
+    state: WAR
+    aggressor: devciv-losa9363
+    since: 1792683094615
+  devciv-losa2887+devciv-losb2887:
+    state: WAR
+    aggressor: devciv-losa2887
+    since: 1792683222704
+  devciv-losa2887+devciv-losc2887:
+    state: WAR
+    aggressor: devciv-losa2887
+    since: 1792683223318
+  devciv-losa6375+devciv-losb6375:
+    state: WAR
+    aggressor: devciv-losa6375
+    since: 1792683356599
+  devciv-losa6375+devciv-losc6375:
+    state: WAR
+    aggressor: devciv-losa6375
+    since: 1792683357205
+  devciv-losa8192+devciv-losb8192:
+    state: WAR
+    aggressor: devciv-losa8192
+    since: 1792683486865
+  devciv-losa8192+devciv-losc8192:
+    state: WAR
+    aggressor: devciv-losa8192
+    since: 1792683487469
+  devciv-losa5244+devciv-losb5244:
+    state: WAR
+    aggressor: devciv-losa5244
+    since: 1792683774171
+  devciv-losa5244+devciv-losc5244:
+    state: WAR
+    aggressor: devciv-losa5244
+    since: 1792683774778
+  devciv-losa4544+devciv-losb4544:
+    state: WAR
+    aggressor: devciv-losa4544
+    since: 1792683869243
+  devciv-losa4544+devciv-losc4544:
+    state: WAR
+    aggressor: devciv-losa4544
+    since: 1792683869848
+  devciv-losa7578+devciv-losb7578:
+    state: WAR
+    aggressor: devciv-losa7578
+    since: 1792684406014
+  devciv-losa7578+devciv-losc7578:
+    state: WAR
+    aggressor: devciv-losa7578
+    since: 1792684406617
+  devciv-losa8848+devciv-losb8848:
+    state: WAR
+    aggressor: devciv-losa8848
+    since: 1792684489872
+  devciv-losa8848+devciv-losc8848:
+    state: WAR
+    aggressor: devciv-losa8848
+    since: 1792684490476
+  devciv-losa7936+devciv-losb7936:
+    state: WAR
+    aggressor: devciv-losa7936
+    since: 1792686347245
+  devciv-losa7936+devciv-losc7936:
+    state: WAR
+    aggressor: devciv-losa7936
+    since: 1792686348320
+  devciv-losa7949+devciv-losb7949:
+    state: WAR
+    aggressor: devciv-losa7949
+    since: 1792686647253
+  devciv-losa7949+devciv-losc7949:
+    state: WAR
+    aggressor: devciv-losa7949
+    since: 1792686647892
+  devciv-losa9584+devciv-losb9584:
+    state: WAR
+    aggressor: devciv-losa9584
+    since: 1792686889435
+  devciv-losa9584+devciv-losc9584:
+    state: WAR
+    aggressor: devciv-losa9584
+    since: 1792686890004
+  devciv-losa6537+devciv-losb6537:
+    state: WAR
+    aggressor: devciv-losa6537
+    since: 1792696673520
+  devciv-losa6537+devciv-losc6537:
+    state: WAR
+    aggressor: devciv-losa6537
+    since: 1792696674121
+  devciv-losa6153+devciv-losb6153:
+    state: WAR
+    aggressor: devciv-losa6153
+    since: 1792697249990
+  devciv-losa6153+devciv-losc6153:
+    state: WAR
+    aggressor: devciv-losa6153
+    since: 1792697250604
+manual: false
