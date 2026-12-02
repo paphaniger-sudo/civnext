@@ -1,0 +1,4 @@
+# Миры, к которым применяются зоны биомов (обычный мир, ванильный генератор).
+# Размер карты и число/радиус зон берутся из plugins/CivNext/config.yml (worldgen.pregen.size, worldgen.biomes).
+worlds:
+  - world
