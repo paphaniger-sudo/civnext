@@ -1,0 +1,286 @@
+goods:
+  cobblestone:
+    sell: 192.0
+    buys: 20
+    sells: 12
+    trend: -1
+  stone:
+    sell: 96.0
+    buys: 0
+    sells: 0
+    trend: 0
+  stone_bricks:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  smooth_stone:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  andesite:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  diorite:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  granite:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  deepslate:
+    sell: 96.0
+    buys: 0
+    sells: 0
+    trend: 0
+  sand:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  red_sand:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  gravel:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  clay:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  terracotta:
+    sell: 160.0
+    buys: 0
+    sells: 0
+    trend: 0
+  bricks:
+    sell: 192.0
+    buys: 0
+    sells: 0
+    trend: 0
+  glass:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  sandstone:
+    sell: 96.0
+    buys: 0
+    sells: 0
+    trend: 0
+  oak_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  spruce_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  birch_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  jungle_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  acacia_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  dark_oak_log:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  oak_planks:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  white_wool:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  white_concrete:
+    sell: 192.0
+    buys: 0
+    sells: 0
+    trend: 0
+  quartz_block:
+    sell: 640.0
+    buys: 0
+    sells: 0
+    trend: 0
+  netherrack:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  nether_bricks:
+    sell: 192.0
+    buys: 0
+    sells: 0
+    trend: 0
+  blackstone:
+    sell: 96.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mud_bricks:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  prismarine:
+    sell: 256.0
+    buys: 0
+    sells: 0
+    trend: 0
+  end_stone:
+    sell: 256.0
+    buys: 0
+    sells: 0
+    trend: 0
+  glowstone:
+    sell: 512.0
+    buys: 0
+    sells: 0
+    trend: 0
+  obsidian:
+    sell: 1024.0
+    buys: 0
+    sells: 0
+    trend: 0
+  leather:
+    sell: 320.0
+    buys: 0
+    sells: 0
+    trend: 0
+  feather:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  string:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  bone:
+    sell: 128.0
+    buys: 0
+    sells: 0
+    trend: 0
+  stick:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  clay_ball:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  gunpowder:
+    sell: 256.0
+    buys: 0
+    sells: 0
+    trend: 0
+  sugar:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  sugar_cane:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  nether_wart:
+    sell: 192.0
+    buys: 0
+    sells: 0
+    trend: 0
+  bowl:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  coal_block:
+    sell: 1152.0
+    buys: 0
+    sells: 0
+    trend: 0
+  iron_ingot:
+    sell: 1280.0
+    buys: 0
+    sells: 0
+    trend: 0
+  iron_block:
+    sell: 11520.0
+    buys: 0
+    sells: 0
+    trend: 0
+  gold_ingot:
+    sell: 12800.0
+    buys: 0
+    sells: 0
+    trend: 0
+  gold_block:
+    sell: 115200.0
+    buys: 0
+    sells: 0
+    trend: 0
+  diamond:
+    sell: 25600.0
+    buys: 0
+    sells: 0
+    trend: 0
+  diamond_block:
+    sell: 230400.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mat_pond_scum:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mat_tangled_string:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mat_seaweed:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mat_minnows:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0
+  mat_tadpole:
+    sell: 64.0
+    buys: 0
+    sells: 0
+    trend: 0

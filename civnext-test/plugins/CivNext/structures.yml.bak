@@ -1,0 +1,1527 @@
+# Каталог построек. Сгенерировано tools/gen_catalog.py — правьте скрипт, а не файл.
+# template: original — модель из CivCraft; generated — процедурная модель (tools/gen_templates.py);
+# hp/regen — стартовые значения для тестов, баланс позже.
+# catalog-version: плагин заменяет устаревшую копию в plugins/CivNext (старая → structures.yml.bak).
+catalog-version: 5
+structures:
+  camp:
+    name: "Лагерь"
+    category: core
+    era: primitive
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/camp
+  town_hall:
+    name: "Ратуша"
+    category: core
+    era: primitive
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/town_hall
+  capitol:
+    name: "Капитолий"
+    category: core
+    era: primitive
+    footprint: XL
+    wonder: false
+    max-hp: 5000
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/capitol
+  scout_tower:
+    name: "Башня разведчиков"
+    category: military
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/scout_tower
+  arrow_tower:
+    name: "Башня лучников"
+    category: military
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/arrow_tower
+  cannon_tower:
+    name: "Башня пушкарей"
+    category: military
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/cannon_tower
+  tesla_tower:
+    name: "Башня Теслы"
+    category: military
+    era: industrial
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/tesla_tower
+  scout_ship:
+    name: "Корабль разведчиков"
+    category: military
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/scout_ship
+  arrow_ship:
+    name: "Корабль лучников"
+    category: military
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/arrow_ship
+  cannon_ship:
+    name: "Корабль пушкарей"
+    category: military
+    era: renaissance
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/cannon_ship
+  tesla_ship:
+    name: "Корабль Теслы"
+    category: military
+    era: industrial
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/tesla_ship
+  warcamp:
+    name: "Военный лагерь"
+    category: military
+    era: medieval
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/warcamp
+  war_ship:
+    name: "Военный корабль"
+    category: military
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/war_ship
+  airship:
+    name: "Дирижабль"
+    category: military
+    era: industrial
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/airship
+  military_base:
+    name: "Военная база"
+    category: military
+    era: atomic
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/military_base
+  military_lab:
+    name: "Военная лаборатория"
+    category: military
+    era: information
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/military_lab
+  bank:
+    name: "Банк"
+    category: economy
+    era: primitive
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/bank
+  barracks:
+    name: "Бараки"
+    category: military
+    era: primitive
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/barracks
+  trommel:
+    name: "Дробилка"
+    category: production
+    era: primitive
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/trommel
+  monument:
+    name: "Монумент"
+    category: culture
+    era: primitive
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/monument
+  cathedral:
+    name: "Собор"
+    category: religion
+    era: primitive
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/cathedral
+  granary:
+    name: "Амбар"
+    category: economy
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/granary
+  arsenal:
+    name: "Арсенал"
+    category: military
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/arsenal
+  grocer:
+    name: "Бакалея"
+    category: economy
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/grocer
+  library:
+    name: "Библиотека"
+    category: science
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/library
+  shipyard:
+    name: "Верфь"
+    category: production
+    era: stone
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/shipyard
+  blacksmith:
+    name: "Кузница"
+    category: production
+    era: stone
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/blacksmith
+  store:
+    name: "Склад"
+    category: economy
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/store
+  lighthouse:
+    name: "Маяк"
+    category: economy
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/lighthouse
+  portal:
+    name: "Портал"
+    category: special
+    era: stone
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/nether_portal
+  temple:
+    name: "Храм"
+    category: religion
+    era: stone
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/temple
+  church:
+    name: "Церковь"
+    category: religion
+    era: stone
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/church
+  stadium:
+    name: "Арена"
+    category: culture
+    era: medieval
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/stadium
+  sewer:
+    name: "Канализация"
+    category: special
+    era: medieval
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/sewer
+  hotel:
+    name: "Отель"
+    category: economy
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/hotel
+  market:
+    name: "Рынок"
+    category: economy
+    era: medieval
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/market
+  world_market:
+    name: "Мировой рынок"
+    category: economy
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 200
+    regen-per-minute: 0.0
+    hammer-cost: 1500
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/world_market
+  university:
+    name: "Университет"
+    category: science
+    era: medieval
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/university
+  hospital:
+    name: "Госпиталь"
+    category: special
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/hospital
+  stable:
+    name: "Конюшня"
+    category: military
+    era: medieval
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/stable
+  road_station:
+    name: "Дорожная станция"
+    category: economy
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/road_station
+  gunpowder_workshop:
+    name: "Пороховая мастерская"
+    category: military
+    era: renaissance
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/gunpowder_workshop
+  ore_washer:
+    name: "Рудопромывочная машина"
+    category: production
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/ore_washer
+  tavern:
+    name: "Таверна"
+    category: culture
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/tavern
+  shopping_center:
+    name: "Торговый центр"
+    category: economy
+    era: renaissance
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/shopping_center
+  stock_exchange:
+    name: "Фондовая биржа"
+    category: economy
+    era: renaissance
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/stock_exchange
+  school:
+    name: "Школа"
+    category: science
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/school
+  castle:
+    name: "Замок"
+    category: military
+    era: steam
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/castle
+  museum:
+    name: "Музей"
+    category: culture
+    era: steam
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/museum
+  factory:
+    name: "Фабрика"
+    category: production
+    era: steam
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/factory
+  broadcast_tower:
+    name: "Радиовышка"
+    category: culture
+    era: industrial
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/broadcast_tower
+  theatre:
+    name: "Театр"
+    category: culture
+    era: industrial
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/theatre
+  research_lab:
+    name: "Лаборатория"
+    category: science
+    era: atomic
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/research_lab
+  farm:
+    name: "Ферма"
+    category: tile
+    era: primitive
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/farm
+  quarry:
+    name: "Карьер"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/quarry
+  cottage:
+    name: "Коттедж"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/cottage
+  sawmill:
+    name: "Лесопилка"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/sawmill
+  windmill:
+    name: "Мельница"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/windmill
+  mob_grinder:
+    name: "Монстр-ферма"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/mob_grinder
+  apiary:
+    name: "Пасека"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/apiary
+  pasture:
+    name: "Пастбище"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/pasture
+  fish_hatchery:
+    name: "Рыбная ферма"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/fish_hatchery
+  fishing_boat:
+    name: "Рыболовное судно"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/fishingboats
+  beehive:
+    name: "Улей"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/beehive
+  mine:
+    name: "Шахта"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/mine
+  trade_outpost:
+    name: "Торговый пост"
+    category: tile
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/trade_outpost
+  plantation:
+    name: "Плантация"
+    category: tile
+    era: medieval
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/plantation
+  ore_mine:
+    name: "Рудник"
+    category: tile
+    era: medieval
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/ore_mine
+  trade_ship:
+    name: "Торговый корабль"
+    category: tile
+    era: medieval
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: structures/trade_ship
+  plant:
+    name: "Завод"
+    category: tile
+    era: renaissance
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/plant
+  silkworm_farm:
+    name: "Ферма шелкопрядов"
+    category: tile
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/silkworm_farm
+  stone_quarry:
+    name: "Каменоломня"
+    category: tile
+    era: renaissance
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/stone_quarry
+  oil_rig:
+    name: "Буровая вышка"
+    category: tile
+    era: steam
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/oil_rig
+  nuclear_plant:
+    name: "АЭС"
+    category: tile
+    era: atomic
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/nuclear_plant
+  altar:
+    name: "Алтарь"
+    category: national
+    era: national
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "aztec"
+    template: generated
+    template-folder: structures/altar
+  floating_gardens:
+    name: "Плавучие сады"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "aztec"
+    template: generated
+    template-folder: structures/floating_gardens
+  cafe:
+    name: "Кафе"
+    category: national
+    era: national
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "american"
+    template: generated
+    template-folder: structures/cafe
+  cinema:
+    name: "Кинотеатр"
+    category: national
+    era: national
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "american"
+    template: generated
+    template-folder: structures/cinema
+  academy:
+    name: "Академия"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "greek"
+    template: generated
+    template-folder: structures/academy
+  amphitheatre:
+    name: "Амфитеатр"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "greek"
+    template: generated
+    template-folder: structures/amphitheatre
+  tomb:
+    name: "Гробница"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "egyptian"
+    template: generated
+    template-folder: structures/tomb
+  mosque:
+    name: "Мечеть"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "turkish"
+    template: generated
+    template-folder: structures/mosque
+  fortress:
+    name: "Крепость"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "turkish"
+    template: generated
+    template-folder: structures/fortress
+  wall:
+    name: "Стена"
+    category: military
+    era: stone
+    footprint: S
+    wonder: false
+    max-hp: 1000
+    regen-per-minute: 0.0
+    hammer-cost: 300
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/wall
+  fortified_wall:
+    name: "Укреплённая стена"
+    category: military
+    era: medieval
+    footprint: S
+    wonder: false
+    max-hp: 2500
+    regen-per-minute: 0.0
+    hammer-cost: 800
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: structures/fortified_wall
+  chateau:
+    name: "Шато"
+    category: national
+    era: national
+    footprint: L
+    wonder: false
+    max-hp: 1500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "french"
+    template: generated
+    template-folder: structures/chateau
+  dojo:
+    name: "Додзё"
+    category: national
+    era: national
+    footprint: M
+    wonder: false
+    max-hp: 800
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "japanese"
+    template: generated
+    template-folder: structures/dojo
+  pagoda:
+    name: "Пагода"
+    category: national
+    era: national
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "japanese"
+    template: generated
+    template-folder: structures/pagoda
+  rice_field:
+    name: "Рисовое поле"
+    category: national
+    era: national
+    footprint: S
+    wonder: false
+    max-hp: 500
+    regen-per-minute: 0.0
+    hammer-cost: 1000
+    upkeep: 0
+    nation: "japanese"
+    template: generated
+    template-folder: structures/rice_field
+  w_pyramid:
+    name: "Пирамида Хеопса"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/the_great_pyramid
+  w_great_library:
+    name: "Александрийская библиотека"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/the_great_library
+  w_hanging_gardens:
+    name: "Висячие сады"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/the_hanging_gardens
+  w_colossus:
+    name: "Колосс Родосский"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/the_colossus
+  w_notre_dame:
+    name: "Нотр-Дам-де-Пари"
+    category: wonder
+    era: medieval
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/notre_dame
+  w_chichen_itza:
+    name: "Чичен-Ица"
+    category: wonder
+    era: medieval
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/chichen_itza
+  w_council_of_eight:
+    name: "Совет Восьми"
+    category: wonder
+    era: information
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/council_of_eight
+  w_globe_theatre:
+    name: "Глобус (Театр)"
+    category: wonder
+    era: renaissance
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/globe_theatre
+  w_great_lighthouse:
+    name: "Александрийский маяк"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/great_lighthouse
+  w_tree_of_life:
+    name: "Древо Жизни"
+    category: wonder
+    era: medieval
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/mother_tree
+  w_ingermanland:
+    name: "Флагман Ingermanland"
+    category: wonder
+    era: renaissance
+    footprint: CUSTOM
+    wonder: true
+    max-hp: 2000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/grand_ship_ingermanland
+  w_angkor_wat:
+    name: "Ангкор-Ват"
+    category: wonder
+    era: medieval
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_angkor_wat
+  w_burj_al_arab:
+    name: "Бурдж Аль Араб"
+    category: wonder
+    era: information
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_burj_al_arab
+  w_world_bank:
+    name: "Всемирный банк"
+    category: wonder
+    era: industrial
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_world_bank
+  w_world_university:
+    name: "Всемирный университет"
+    category: wonder
+    era: industrial
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_world_university
+  w_himeji_castle:
+    name: "Замок Химедзи"
+    category: wonder
+    era: medieval
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_himeji_castle
+  w_neuschwanstein:
+    name: "Замок Нойшванштайн"
+    category: wonder
+    era: steam
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_neuschwanstein
+  w_space_shuttle:
+    name: "Космический Шаттл"
+    category: wonder
+    era: information
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_space_shuttle
+  w_parthenon:
+    name: "Парфенон"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_parthenon
+  w_statue_of_zeus:
+    name: "Статуя Зевса"
+    category: wonder
+    era: stone
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_statue_of_zeus
+  w_statue_of_liberty:
+    name: "Статуя Свободы"
+    category: wonder
+    era: industrial
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_statue_of_liberty
+  w_eiffel_tower:
+    name: "Эйфелева башня"
+    category: wonder
+    era: industrial
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/w_eiffel_tower
+  nw_colosseum:
+    name: "Колизей"
+    category: national_wonder
+    era: medieval
+    footprint: CUSTOM
+    wonder: true
+    max-hp: 2000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: original
+    template-folder: wonders/colosseum
+  nw_foundry:
+    name: "Литейный завод"
+    category: national_wonder
+    era: steam
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/nw_foundry
+  nw_international_port:
+    name: "Международный порт"
+    category: national_wonder
+    era: renaissance
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/nw_international_port
+  nw_national_college:
+    name: "Национальный колледж"
+    category: national_wonder
+    era: renaissance
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/nw_national_college
+  nw_east_india_company:
+    name: "Ост-Индская компания"
+    category: national_wonder
+    era: renaissance
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/nw_east_india_company
+  nw_hermitage:
+    name: "Эрмитаж"
+    category: national_wonder
+    era: steam
+    footprint: XL
+    wonder: true
+    max-hp: 5000
+    regen-per-minute: 360.0
+    hammer-cost: 500000
+    upkeep: 0
+    nation: ""
+    template: generated
+    template-folder: wonders/nw_hermitage

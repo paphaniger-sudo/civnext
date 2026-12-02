@@ -1,0 +1,71 @@
+# Культура: уровни (как на VimeWorld) и бафы биомов на КАЖДЫЙ чанк культуры в час.
+# Биомы 1.18+ трёхмерные: биом чанка берётся на поверхности в его центре.
+# Старые значения перенесены на новые id (EXTREME_HILLS -> windswept_hills, MESA -> badlands ...);
+# для новых биомов (cherry_grove, meadow, mangrove_swamp, пики, pale_garden) — стартовые предложения.
+levels:
+  - {level: 1, culture: 0, radius: 8}
+  - {level: 2, culture: 500, radius: 10}
+  - {level: 3, culture: 10000, radius: 13}
+  - {level: 4, culture: 20000, radius: 15}
+  - {level: 5, culture: 100000, radius: 17}
+  - {level: 6, culture: 250000, radius: 19}
+  - {level: 7, culture: 500000, radius: 22}
+  - {level: 8, culture: 1000000, radius: 26}
+  - {level: 9, culture: 2000000, radius: 32}
+  - {level: 10, culture: 4000000, radius: 40}
+  - {level: 11, culture: 6500000, radius: 50}
+biomes:
+  plains: {hammers: 0.25, growth: 2, happiness: 0.025, beakers: 0.5, coins: 0}
+  sunflower_plains: {hammers: 1, growth: 1.5, happiness: 0.04, beakers: 1, coins: 0}
+  meadow: {hammers: 0.5, growth: 1.75, happiness: 0.04, beakers: 0.75, coins: 0}
+  forest: {hammers: 1, growth: 1.25, happiness: 0.025, beakers: 0.5, coins: 0}
+  flower_forest: {hammers: 1, growth: 1.25, happiness: 0.05, beakers: 0.75, coins: 0}
+  birch_forest: {hammers: 1.5, growth: 0.75, happiness: 0.025, beakers: 0.5, coins: 0}
+  old_growth_birch_forest: {hammers: 2.5, growth: 0.5, happiness: 0.01, beakers: 1, coins: 0}
+  dark_forest: {hammers: 1, growth: 0.5, happiness: 0.025, beakers: 0.75, coins: 0}
+  pale_garden: {hammers: 1, growth: 0.25, happiness: 0.01, beakers: 1.5, coins: 0}
+  cherry_grove: {hammers: 1, growth: 1, happiness: 0.06, beakers: 0.75, coins: 0}
+  taiga: {hammers: 2, growth: 0.5, happiness: 0.02, beakers: 0.5, coins: 0}
+  snowy_taiga: {hammers: 1, growth: 0.25, happiness: 0.02, beakers: 1.5, coins: 0}
+  old_growth_pine_taiga: {hammers: 1.5, growth: 0.25, happiness: 0.02, beakers: 1.5, coins: 0}
+  old_growth_spruce_taiga: {hammers: 2.5, growth: 0.25, happiness: 0.1, beakers: 0.25, coins: 0}
+  windswept_hills: {hammers: 4, growth: 0, happiness: 0, beakers: 0.15, coins: 0}
+  windswept_gravelly_hills: {hammers: 4, growth: 0, happiness: 0, beakers: 0.5, coins: 0}
+  windswept_forest: {hammers: 4.5, growth: 0, happiness: 0, beakers: 0, coins: 0}
+  windswept_savanna: {hammers: 4, growth: 0.25, happiness: 0, beakers: 0.25, coins: 0}
+  savanna: {hammers: 1, growth: 1.5, happiness: 0.03, beakers: 1, coins: 0}
+  savanna_plateau: {hammers: 1.25, growth: 1.25, happiness: 0.025, beakers: 1, coins: 0}
+  jungle: {hammers: 0.5, growth: 1, happiness: 0.02, beakers: 1, coins: 0}
+  sparse_jungle: {hammers: 1, growth: 0.5, happiness: 0.03, beakers: 1, coins: 0}
+  bamboo_jungle: {hammers: 0.75, growth: 1.25, happiness: 0.03, beakers: 0.75, coins: 0}
+  desert: {hammers: 0.25, growth: 1, happiness: 0.03, beakers: 1, coins: 0}
+  badlands: {hammers: 2, growth: 0, happiness: 0.03, beakers: 1.5, coins: 0}
+  eroded_badlands: {hammers: 2, growth: 0.5, happiness: 0.01, beakers: 0.25, coins: 0}
+  wooded_badlands: {hammers: 1.5, growth: 1, happiness: 0.02, beakers: 0.5, coins: 0}
+  swamp: {hammers: 0.25, growth: 1, happiness: 0.02, beakers: 1.5, coins: 0}
+  mangrove_swamp: {hammers: 0.5, growth: 1, happiness: 0.02, beakers: 1.25, coins: 0}
+  snowy_plains: {hammers: 1, growth: 0.5, happiness: 0.02, beakers: 0.5, coins: 0}
+  ice_spikes: {hammers: 0.5, growth: 0, happiness: 0.03, beakers: 3, coins: 0}
+  grove: {hammers: 2.5, growth: 0.15, happiness: 0.02, beakers: 0.25, coins: 0}
+  snowy_slopes: {hammers: 3, growth: 0, happiness: 0, beakers: 1, coins: 0}
+  jagged_peaks: {hammers: 4.5, growth: 0, happiness: 0, beakers: 0.5, coins: 0}
+  frozen_peaks: {hammers: 4, growth: 0, happiness: 0, beakers: 1, coins: 0}
+  stony_peaks: {hammers: 4, growth: 0, happiness: 0, beakers: 0.5, coins: 0}
+  mushroom_fields: {hammers: 1, growth: 0.5, happiness: 0.03, beakers: 0.5, coins: 0}
+  beach: {hammers: 0.25, growth: 0.5, happiness: 0.06, beakers: 1.5, coins: 0}
+  snowy_beach: {hammers: 2, growth: 0, happiness: 0.01, beakers: 1, coins: 0}
+  stony_shore: {hammers: 3, growth: 0, happiness: 0.015, beakers: 0.15, coins: 0}
+  river: {hammers: 1, growth: 2.5, happiness: 0.02, beakers: 1, coins: 0}
+  frozen_river: {hammers: 2, growth: 2.5, happiness: 0.015, beakers: 1, coins: 0}
+  ocean: {hammers: 0.5, growth: 0.25, happiness: 0.02, beakers: 1, coins: 0}
+  deep_ocean: {hammers: 0.5, growth: 0.25, happiness: 0, beakers: 1.1, coins: 0}
+  cold_ocean: {hammers: 0.5, growth: 0.25, happiness: 0.01, beakers: 1.5, coins: 0}
+  deep_cold_ocean: {hammers: 0.5, growth: 0.25, happiness: 0.01, beakers: 1.5, coins: 0}
+  frozen_ocean: {hammers: 0.25, growth: 0, happiness: 0, beakers: 3, coins: 0}
+  deep_frozen_ocean: {hammers: 0.25, growth: 0, happiness: 0, beakers: 3, coins: 0}
+  lukewarm_ocean: {hammers: 0.5, growth: 0.5, happiness: 0.03, beakers: 1, coins: 0}
+  deep_lukewarm_ocean: {hammers: 0.5, growth: 0.5, happiness: 0.03, beakers: 1, coins: 0}
+  warm_ocean: {hammers: 0.25, growth: 0.75, happiness: 0.05, beakers: 1, coins: 0}
+  deep_dark: {hammers: 0, growth: 0, happiness: 0, beakers: 0, coins: 0}
+  lush_caves: {hammers: 0, growth: 0, happiness: 0, beakers: 0, coins: 0}
+  dripstone_caves: {hammers: 0, growth: 0, happiness: 0, beakers: 0, coins: 0}

@@ -1,0 +1,2 @@
+# Принято пользователем через setup_server.py
+eula=true

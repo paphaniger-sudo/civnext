@@ -1,0 +1,456 @@
+# СГЕНЕРИРОВАНО tools/gen_mobs_wiki.py по вики VimeWorld «Мобы» (лут, биомы); характеристики — из оригинального CivCraft.
+# Кастомные мобы заменяют ванильных враждебных (mobs.disable-vanilla-hostiles в config.yml).
+# entity — тип Bukkit; health/damage/armor/speed — атрибуты; xp — опыт [мин, макс]; drops: item — предмет CivNext (items.yml),
+# vanilla — материал Bukkit, chance — шанс 0..1 (каждая строка бросается отдельно);
+# biomes — {ключ биома 26.x: вес}, где моб появляется сам; вес сравнивается с весами других мобов этого биома
+#   ({} или [] — сам не появляется: только через split/подземелье/команды; список без весов — вес = spawn-weight);
+# water — только в воде; spawn-weight — справочный вес уровня (Lesser 1, Greater 0.3, Elite 0.1, Brutal 0.05);
+# split — кого рождает удар (Yobo); pure-damage — удар по игроку наносит ровно damage, игнорируя броню (крыса); blast — не кидает зелья, бьёт направленным взрывом с фикс. уроном damage (Ruffian).
+mobs:
+  # вики: Plains, Forest, Birch Forest, Birch Forest Hills
+  yobo_lesser:
+    name: "§aLesser Yobo"
+    family: "yobo"
+    tier: "lesser"
+    entity: "ZOMBIE"
+    health: 20.0
+    damage: 8.0
+    armor: 6.0
+    speed: 0.23
+    knockback-resist: 0.99
+    follow-range: 35.0
+    xp: [1, 25]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_forged_clay", "chance": 0.1}, {"item": "mat_crafted_reeds", "chance": 0.1}, {"item": "mat_crafted_sticks", "chance": 0.1}, {"vanilla": "WHEAT", "chance": 0.025}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"plains": 1.0, "forest": 1.0, "birch_forest": 1.25}
+    water: false
+    spawn-weight: 1.0
+    split: "angryyobo_lesser"
+  # рождается при ударе по Lesser Yobo (6 штук, раз в 30 с); сам не появляется
+  angryyobo_lesser:
+    name: "§aLesser Angry Yobo"
+    family: "yobo"
+    tier: "lesser"
+    entity: "ZOMBIE"
+    health: 10.0
+    damage: 5.0
+    armor: 6.0
+    speed: 0.25
+    knockback-resist: 0.99
+    follow-range: 35.0
+    xp: [1, 25]
+    fire-proof: true
+    baby: true
+    size: 0
+    angry: true
+    drops: [{"item": "mat_forged_clay", "chance": 0.1}, {"item": "mat_crafted_reeds", "chance": 0.1}, {"item": "mat_crafted_sticks", "chance": 0.1}, {"vanilla": "WHEAT", "chance": 0.025}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {}
+    water: false
+    spawn-weight: 0.0
+  # вики: Sunflower Plains, Flower Forest, Birch Forest Hills Mountains, Birch Forest Mountains, Forest Hills
+  yobo_greater:
+    name: "§eGreater Yobo"
+    family: "yobo"
+    tier: "greater"
+    entity: "ZOMBIE"
+    health: 25.0
+    damage: 13.0
+    armor: 16.0
+    speed: 0.25
+    knockback-resist: 0.0
+    follow-range: 35.0
+    xp: [10, 50]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_clay_steel_cast", "chance": 0.05}, {"item": "mat_steel_ingot", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"item": "mat_leather_straps", "chance": 0.05}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"sunflower_plains": 1.0, "flower_forest": 1.0, "old_growth_birch_forest": 1.5, "forest": 0.25}
+    water: false
+    spawn-weight: 0.3
+    split: "angryyobo_greater"
+  # рождается при ударе по Greater Yobo (6 штук, раз в 30 с); сам не появляется
+  angryyobo_greater:
+    name: "§eGreater Angry Yobo"
+    family: "yobo"
+    tier: "greater"
+    entity: "ZOMBIE"
+    health: 15.0
+    damage: 8.0
+    armor: 16.0
+    speed: 0.27
+    knockback-resist: 0.99
+    follow-range: 35.0
+    xp: [10, 50]
+    fire-proof: true
+    baby: true
+    size: 0
+    angry: true
+    drops: [{"item": "mat_clay_steel_cast", "chance": 0.05}, {"item": "mat_steel_ingot", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {}
+    water: false
+    spawn-weight: 0.0
+  # вики: Extreme Hills, Extreme Hills Plus, Roofed Forest, Roofed Forest Mountains
+  yobo_elite:
+    name: "§dElite Yobo"
+    family: "yobo"
+    tier: "elite"
+    entity: "ZOMBIE"
+    health: 30.0
+    damage: 15.0
+    armor: 22.0
+    speed: 0.27
+    knockback-resist: 0.0
+    follow-range: 35.0
+    xp: [20, 80]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_clay_steel_cast", "chance": 0.05}, {"item": "mat_carbide_steel_ingot", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"item": "mat_reinforced_braid", "chance": 0.05}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"windswept_hills": 1.0, "stony_peaks": 1.0, "meadow": 1.0, "cherry_grove": 1.0, "windswept_forest": 1.0, "dark_forest": 1.125, "pale_garden": 1.0}
+    water: false
+    spawn-weight: 0.1
+    split: "angryyobo_elite"
+  # рождается при ударе по Elite Yobo (6 штук, раз в 30 с); сам не появляется
+  angryyobo_elite:
+    name: "§dElite Angry Yobo"
+    family: "yobo"
+    tier: "elite"
+    entity: "ZOMBIE"
+    health: 20.0
+    damage: 13.0
+    armor: 22.0
+    speed: 0.27
+    knockback-resist: 0.99
+    follow-range: 35.0
+    xp: [20, 80]
+    fire-proof: true
+    baby: true
+    size: 0
+    angry: true
+    drops: [{"item": "mat_clay_steel_cast", "chance": 0.05}, {"item": "mat_carbide_steel_ingot", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {}
+    water: false
+    spawn-weight: 0.0
+  # вики: Mega Spruce Taiga Hills, Extreme Hills Mountains, Extreme Hills Plus Mountains
+  yobo_brutal:
+    name: "§cBrutal Yobo"
+    family: "yobo"
+    tier: "brutal"
+    entity: "ZOMBIE"
+    health: 40.0
+    damage: 20.0
+    armor: 30.0
+    speed: 0.27
+    knockback-resist: 0.0
+    follow-range: 35.0
+    xp: [20, 150]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_metallic_crystal_fragment_4", "chance": 0.05}, {"item": "mat_tungsten_ingot", "chance": 0.05}, {"item": "mat_clay_tungsten_casting", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"item": "mat_artisan_leather", "chance": 0.05}, {"item": "mat_mercury", "chance": 0.02}, {"item": "mat_mercury_bath", "chance": 0.008}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"old_growth_spruce_taiga": 0.0833, "windswept_gravelly_hills": 2.0}
+    water: false
+    spawn-weight: 0.05
+    split: "angryyobo_brutal"
+  # рождается при ударе по Brutal Yobo (6 штук, раз в 30 с); сам не появляется
+  angryyobo_brutal:
+    name: "§cBrutal Angry Yobo"
+    family: "yobo"
+    tier: "brutal"
+    entity: "ZOMBIE"
+    health: 30.0
+    damage: 18.0
+    armor: 30.0
+    speed: 0.27
+    knockback-resist: 0.99
+    follow-range: 35.0
+    xp: [20, 150]
+    fire-proof: true
+    baby: true
+    size: 0
+    angry: true
+    drops: [{"item": "mat_metallic_crystal_fragment_4", "chance": 0.05}, {"item": "mat_tungsten_ingot", "chance": 0.05}, {"item": "mat_clay_tungsten_casting", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"item": "mat_mercury", "chance": 0.02}, {"item": "mat_mercury_bath", "chance": 0.008}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {}
+    water: false
+    spawn-weight: 0.0
+  # вики: Desert, Desert Hills, Desert Mountains
+  savage_lesser:
+    name: "§aLesser Savage"
+    family: "savage"
+    tier: "lesser"
+    entity: "ZOMBIFIED_PIGLIN"
+    health: 10.0
+    damage: 5.0
+    armor: 6.0
+    speed: 0.25
+    knockback-resist: 0.0
+    follow-range: 10.0
+    xp: [1, 25]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_forged_clay", "chance": 0.1}, {"item": "mat_crafted_reeds", "chance": 0.1}, {"item": "mat_crafted_sticks", "chance": 0.1}, {"vanilla": "WHEAT", "chance": 0.025}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"desert": 1.5}
+    water: false
+    spawn-weight: 1.0
+  # вики: Savanna, Savanna Mountains, Savanna Plateau, Savanna Plateau Mountains
+  savage_greater:
+    name: "§eGreater Savage"
+    family: "savage"
+    tier: "greater"
+    entity: "ZOMBIFIED_PIGLIN"
+    health: 20.0
+    damage: 10.0
+    armor: 16.0
+    speed: 0.27
+    knockback-resist: 0.5
+    follow-range: 10.0
+    xp: [10, 50]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_aged_wood_stave", "chance": 0.1}, {"item": "mat_crafted_string", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"savanna": 1.0, "windswept_savanna": 2.0, "savanna_plateau": 1.0}
+    water: false
+    spawn-weight: 0.3
+  # вики: Mesa, Mesa Plateau, Mega Taiga, Mega Spruce Taiga, Mesa Plateau Forest, Mega Spruce Taiga Hills, Mega Taiga Hills
+  savage_elite:
+    name: "§dElite Savage"
+    family: "savage"
+    tier: "elite"
+    entity: "ZOMBIFIED_PIGLIN"
+    health: 40.0
+    damage: 15.0
+    armor: 22.0
+    speed: 0.29
+    knockback-resist: 0.5
+    follow-range: 10.0
+    xp: [20, 80]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_aged_wood_stave", "chance": 0.1}, {"item": "mat_varnish", "chance": 0.05}, {"item": "mat_woven_threading", "chance": 0.1}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"badlands": 1.25, "old_growth_pine_taiga": 0.75, "old_growth_spruce_taiga": 1.0833, "wooded_badlands": 1.0}
+    water: false
+    spawn-weight: 0.1
+  # вики: Mesa Bryce, Mesa Plateau Mountains, Mesa Plateau Forest Mountains
+  savage_brutal:
+    name: "§cBrutal Savage"
+    family: "savage"
+    tier: "brutal"
+    entity: "ZOMBIFIED_PIGLIN"
+    health: 80.0
+    damage: 25.0
+    armor: 32.0
+    speed: 0.29
+    knockback-resist: 0.5
+    follow-range: 10.0
+    xp: [20, 150]
+    fire-proof: true
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_metallic_crystal_fragment_4", "chance": 0.05}, {"item": "mat_longbow_stave", "chance": 0.1}, {"item": "mat_reinforced_braid", "chance": 0.15}, {"item": "mat_leather_straps", "chance": 0.1}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.01}, {"item": "mat_mercury", "chance": 0.02}, {"item": "mat_mercury_bath", "chance": 0.008}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"eroded_badlands": 1.0, "badlands": 0.25, "wooded_badlands": 0.25}
+    water: false
+    spawn-weight: 0.05
+  # вики: Jungle, Mega Taiga, Jungle Edge, Jungle Edge Mountains, Swampland
+  ruffian_lesser:
+    name: "§aLesser Ruffian"
+    family: "ruffian"
+    tier: "lesser"
+    entity: "WITCH"
+    health: 10.0
+    damage: 15.0
+    armor: 6.0
+    speed: 0.25
+    knockback-resist: 0.0
+    follow-range: 16.0
+    xp: [1, 25]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    blast: true
+    drops: [{"item": "mat_ionic_crystal_fragment_1", "chance": 0.05}, {"item": "mat_forged_clay", "chance": 0.1}, {"item": "mat_crafted_reeds", "chance": 0.1}, {"item": "mat_crafted_sticks", "chance": 0.1}, {"vanilla": "LEATHER", "chance": 0.4}, {"item": "mat_refined_sulphur", "chance": 0.15}, {"vanilla": "WHEAT", "chance": 0.025}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"jungle": 1.0, "bamboo_jungle": 1.0, "old_growth_pine_taiga": 0.5, "sparse_jungle": 1.25, "swamp": 1.0, "mangrove_swamp": 1.0}
+    water: false
+    spawn-weight: 1.0
+  # вики: Mega Spruce Taiga Hills, Jungle Hills
+  ruffian_greater:
+    name: "§eGreater Ruffian"
+    family: "ruffian"
+    tier: "greater"
+    entity: "WITCH"
+    health: 15.0
+    damage: 20.0
+    armor: 16.0
+    speed: 0.27
+    knockback-resist: 0.0
+    follow-range: 16.0
+    xp: [10, 50]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    blast: true
+    drops: [{"item": "mat_ionic_crystal_fragment_2", "chance": 0.05}, {"item": "mat_carved_leather", "chance": 0.1}, {"item": "mat_crafted_string", "chance": 0.03}, {"item": "mat_refined_slime", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"item": "mat_refined_sulphur", "chance": 0.25}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"old_growth_spruce_taiga": 0.0833, "jungle": 0.25}
+    water: false
+    spawn-weight: 0.3
+  # вики: Birch Forest Hills Mountains, Roofed Forest Mountains
+  ruffian_elite:
+    name: "§dElite Ruffian"
+    family: "ruffian"
+    tier: "elite"
+    entity: "WITCH"
+    health: 20.0
+    damage: 25.0
+    armor: 22.0
+    speed: 0.29
+    knockback-resist: 0.0
+    follow-range: 16.0
+    xp: [20, 80]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    blast: true
+    drops: [{"item": "mat_ionic_crystal_fragment_3", "chance": 0.05}, {"item": "mat_leather_straps", "chance": 0.1}, {"item": "mat_crafted_string", "chance": 0.05}, {"item": "mat_refined_slime", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"item": "mat_refined_sulphur", "chance": 0.35}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"old_growth_birch_forest": 0.5, "dark_forest": 0.125}
+    water: false
+    spawn-weight: 0.1
+  # вики: Jungle Mountains, Swampland Mountains
+  ruffian_brutal:
+    name: "§cBrutal Ruffian"
+    family: "ruffian"
+    tier: "brutal"
+    entity: "WITCH"
+    health: 30.0
+    damage: 32.0
+    armor: 32.0
+    speed: 0.29
+    knockback-resist: 0.0
+    follow-range: 16.0
+    xp: [20, 150]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    blast: true
+    drops: [{"item": "mat_ionic_crystal_fragment_4", "chance": 0.05}, {"item": "mat_artisan_leather", "chance": 0.1}, {"item": "mat_crafted_string", "chance": 0.1}, {"item": "mat_refined_slime", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.01}, {"item": "mat_refined_sulphur", "chance": 0.5}, {"item": "mat_mercury", "chance": 0.02}, {"item": "mat_mercury_bath", "chance": 0.008}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"jungle": 0.25, "swamp": 0.25}
+    water: false
+    spawn-weight: 0.05
+  # вики: Ice River
+  behemoth_lesser:
+    name: "§aLesser Behemoth"
+    family: "behemoth"
+    tier: "lesser"
+    entity: "IRON_GOLEM"
+    health: 75.0
+    armor: 6.0
+    speed: 0.195
+    knockback-resist: 1.0
+    follow-range: 16.0
+    xp: [1, 25]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_metallic_crystal_fragment_1", "chance": 0.05}, {"item": "mat_forged_clay", "chance": 0.1}, {"item": "mat_crafted_reeds", "chance": 0.1}, {"item": "mat_crafted_sticks", "chance": 0.1}, {"vanilla": "WHEAT", "chance": 0.025}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"frozen_river": 1.0}
+    water: false
+    spawn-weight: 1.0
+  # вики: Cold Taiga Hills, Cold Taiga Mountains, Ice Mountains
+  behemoth_greater:
+    name: "§eGreater Behemoth"
+    family: "behemoth"
+    tier: "greater"
+    entity: "IRON_GOLEM"
+    health: 125.0
+    armor: 16.0
+    speed: 0.21
+    knockback-resist: 1.0
+    follow-range: 16.0
+    xp: [10, 50]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_metallic_crystal_fragment_2", "chance": 0.05}, {"item": "mat_steel_plate", "chance": 0.1}, {"item": "mat_steel_ingot", "chance": 0.05}, {"item": "mat_clay_molding", "chance": 0.05}, {"item": "mat_varnish", "chance": 0.01}, {"item": "mat_sticky_resin", "chance": 0.05}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"snowy_taiga": 2.0, "snowy_slopes": 1.0, "grove": 1.0, "frozen_peaks": 1.0, "jagged_peaks": 1.0}
+    water: false
+    spawn-weight: 0.3
+  # вики: Ice Plains
+  behemoth_elite:
+    name: "§dElite Behemoth"
+    family: "behemoth"
+    tier: "elite"
+    entity: "IRON_GOLEM"
+    health: 150.0
+    armor: 22.0
+    speed: 0.225
+    knockback-resist: 1.0
+    follow-range: 16.0
+    xp: [20, 80]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_metallic_crystal_fragment_3", "chance": 0.05}, {"item": "mat_carbide_steel_plate", "chance": 0.1}, {"item": "mat_carbide_steel_ingot", "chance": 0.05}, {"item": "mat_clay_molding", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.05}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"snowy_plains": 1.0}
+    water: false
+    spawn-weight: 0.1
+  # вики: Ice Plains Spikes
+  behemoth_brutal:
+    name: "§cBrutal Behemoth"
+    family: "behemoth"
+    tier: "brutal"
+    entity: "IRON_GOLEM"
+    health: 160.0
+    armor: 32.0
+    speed: 0.24
+    knockback-resist: 1.0
+    follow-range: 16.0
+    xp: [20, 150]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    drops: [{"item": "mat_ionic_crystal_fragment_4", "chance": 0.05}, {"item": "mat_tungsten_plate", "chance": 0.1}, {"item": "mat_tungsten_ingot", "chance": 0.05}, {"item": "mat_clay_tungsten_casting", "chance": 0.05}, {"item": "mat_sticky_resin", "chance": 0.1}, {"item": "mat_smithy_resin", "chance": 0.05}, {"item": "mat_mercury", "chance": 0.02}, {"item": "mat_mercury_bath", "chance": 0.008}, {"vanilla": "BONE", "chance": 0.1}, {"vanilla": "SUGAR", "chance": 0.1}, {"vanilla": "GUNPOWDER", "chance": 0.25}, {"vanilla": "POTATO", "chance": 0.1}, {"vanilla": "CARROT", "chance": 0.1}, {"vanilla": "COAL", "chance": 0.1}, {"vanilla": "STRING", "chance": 0.1}, {"vanilla": "SLIME_BALL", "chance": 0.02}]
+    biomes: {"ice_spikes": 1.0}
+    water: false
+    spawn-weight: 0.05
+  # только в подземелье (Канализация), спавнит DungeonService
+  rat:
+    name: "§7Rat"
+    family: "rat"
+    tier: "lesser"
+    entity: "SILVERFISH"
+    health: 45.0
+    damage: 8.0
+    pure-damage: true
+    armor: 22.0
+    speed: 0.32
+    knockback-resist: 0.0
+    follow-range: 24.0
+    xp: [1, 8]
+    fire-proof: false
+    baby: false
+    size: 0
+    angry: false
+    dungeon: true
+    drops: [{"item": "mat_mercury", "chance": 0.045}, {"item": "mat_mercury_bath", "chance": 0.02}]
+    biomes: {}
+    water: false
+    spawn-weight: 0.0

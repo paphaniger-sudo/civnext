@@ -1,0 +1,116 @@
+# Мировые боссы (вики VimeWorld «Мировые боссы»). Точки появления задаёт администратор (/cvdev boss addspawn <id>); если их нет, плагин сам выбирает случайные точки в дикой местности (config bosses.auto-points).
+# interval-hours — раз в сколько игровых часов появляется; lifetime-minutes — сколько живёт (потом исчезает вместе с наградой);
+# warn-minutes — за сколько минут предупредить весь сервер. Лут достаётся ИГРОКУ, НАНЁСШЕМУ ПОСЛЕДНИЙ УДАР (loot-to: last-hit),
+# монеты делятся по урону между участниками его цивилизации, ударившими босса.
+# Запись лута: vanilla: <МАТЕРИАЛ> или item: <id предмета CivNext>, amount, name (для ванильных).
+# Где вики называет предметы, которых в игре пока нет (Лаки блок), выданы ближайшие заменители. Осколок души — предмет CivNext mat_soul_shard (Броня Души).
+bosses:
+  air_lord:
+    name: "§5§lПовелитель Воздушной долины"
+    entity: WITHER_SKELETON
+    scale: 3.0
+    health: 400
+    damage: 12              # вики: «наносит 3 урона» (сердца) → 6 HP; здесь с запасом на броню игроков
+    armor: 10
+    speed: 0.3
+    knockback-resist: 1.0
+    follow-range: 48
+    interval-hours: 6
+    lifetime-minutes: 60
+    warn-minutes: 15
+    loot-to: last-hit
+    coins-base: 100000      # вики: 100 000 + 25 000 × текущая эра
+    coins-per-era: 25000
+    guaranteed:
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_soul_shard, amount: 2}
+      - {vanilla: DIAMOND_BLOCK, amount: 20}
+    one-of:
+      - {item: mat_legendary_attack_catalyst, amount: 1}
+      - {item: mat_legendary_defense_catalyst, amount: 1}
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_mercury_3, amount: 1}
+      - {item: mat_mercury_bath, amount: 9}
+      - {item: mat_metallic_crystal_4, amount: 3}
+      - {item: mat_ionic_crystal_4, amount: 3}
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Боссы Мира Боссов (арена «factions», вход через здание «Портал»). Появляются по расписанию, когда в мире есть игроки.
+# Механика (подробно — README «Мир Боссов»):
+#   * пока у босса есть ЯКОРЯ (кристаллы дракона / стражи душ Иссушителя), он под Бронёй и получает только shield-mult урона;
+#   * убили все якоря — босс ОГЛУШЁН на stun-seconds секунд: садится/падает на землю и получает stun-mult (×10) урона;
+#   * затем броня восстанавливается, вырастает новая волна якорей (больше и крепче), босс злее. Так что летающего
+#     босса не нужно гонять по небу — нужно вовремя разбить якоря, а бить по нему — в окно оглушения.
+#   * здоровье босса растёт на hp-per-player за каждого игрока сверх первого (считается в момент появления).
+# Лут — по последнему удару (loot-to), монеты делятся по урону внутри цивилизации убийцы.
+# ---------------------------------------------------------------------------------------------------------------------
+  ender_dragon:
+    name: "§5§lДревний Дракон Края"
+    entity: ENDER_DRAGON
+    fight: dragon
+    arena: true
+    health: 4000
+    armor: 0
+    interval-hours: 3
+    lifetime-minutes: 35
+    warn-minutes: 10
+    loot-to: last-hit
+    coins-base: 150000
+    coins-per-era: 30000
+    shield-mult: 0.1          # под бронёй: 10% урона
+    stun-mult: 10.0           # в окне оглушения: ×10
+    stun-seconds: 20
+    hp-per-player: 0.35
+    anchors: 4                # кристаллов в первой волне; +1 каждая следующая
+    max-anchors: 8
+    anchor-hp: 70             # ХП кристалла (стрела ≈ 6–9, меч ≈ 6–10)
+    attack-damage: 22         # базовый урон умений (огненный дождь = 1.0×, крыло = 0.6×); небесная броня вычитает свою защиту
+    # Дроп по вики «Мировые боссы»: 100% — лаки блок, 2 осколка души, 20 алмазных блоков; плюс ОДНО из семи (равные шансы).
+    guaranteed:
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_soul_shard, amount: 2}
+      - {vanilla: DIAMOND_BLOCK, amount: 20}
+    one-of:
+      - {item: mat_legendary_attack_catalyst, amount: 1}
+      - {item: mat_legendary_defense_catalyst, amount: 1}
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_mercury_3, amount: 1}
+      - {item: mat_mercury_bath, amount: 9}
+      - {item: mat_metallic_crystal_4, amount: 3}
+      - {item: mat_ionic_crystal_4, amount: 3}
+  wither_king:
+    name: "§8§lИссушающий Король"
+    entity: WITHER
+    fight: wither
+    speed: 0.6
+    follow-range: 70
+    arena: true
+    health: 3000
+    armor: 0
+    interval-hours: 3
+    lifetime-minutes: 35
+    warn-minutes: 10
+    loot-to: last-hit
+    coins-base: 150000
+    coins-per-era: 30000
+    shield-mult: 0.1
+    stun-mult: 10.0
+    stun-seconds: 18
+    hp-per-player: 0.35
+    anchors: 3                # стражей душ в первой волне
+    max-anchors: 7
+    anchor-hp: 90
+    attack-damage: 20
+    # Дроп по вики «Мировые боссы»: 100% — лаки блок, 2 осколка души, 20 алмазных блоков; плюс ОДНО из семи (равные шансы).
+    guaranteed:
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_soul_shard, amount: 2}
+      - {vanilla: DIAMOND_BLOCK, amount: 20}
+    one-of:
+      - {item: mat_legendary_attack_catalyst, amount: 1}
+      - {item: mat_legendary_defense_catalyst, amount: 1}
+      - {vanilla: GOLD_BLOCK, amount: 1, name: "§6Лаки блок"}
+      - {item: mat_mercury_3, amount: 1}
+      - {item: mat_mercury_bath, amount: 9}
+      - {item: mat_metallic_crystal_4, amount: 3}
+      - {item: mat_ionic_crystal_4, amount: 3}

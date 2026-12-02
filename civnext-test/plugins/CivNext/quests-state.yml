@@ -1,0 +1,145 @@
+done:
+  town:dildo:
+  - t_culture2
+  - t_market
+  - t_defenders
+  - t_school
+  - t_library
+  - t_tile
+  - t_monument
+  - t_faith
+  - t_culture4
+  town:swag:
+  - t_culture2
+  - t_market
+  - t_school
+  - t_library
+  - t_tile
+  - t_monument
+  - t_faith
+  - t_culture4
+  town:zalupa:
+  - t_culture2
+  - t_market
+  - t_school
+  - t_library
+  - t_tile
+  - t_monument
+  - t_faith
+  - t_culture4
+  town:war: []
+  civ:zlaupka:
+  - c_era2
+  - c_techs15
+  - c_towns3
+  - c_techs3
+  - c_treasury
+  - c_capitol
+  res:311f717c-6e67-3bb9-82a8-3101e0ef7b95:
+  - r_rich
+  - r_home
+  town:aaa:
+  - t_culture2
+  - t_library
+  - t_tile
+  - t_monument
+  - t_faith
+buffs:
+- scope: town:dildo
+  quest: t_monument
+  stat: HAPPINESS
+  add: 1.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:swag
+  quest: t_monument
+  stat: HAPPINESS
+  add: 1.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:dildo
+  quest: t_faith
+  stat: HAPPINESS
+  add: 2.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:swag
+  quest: t_faith
+  stat: HAPPINESS
+  add: 2.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: civ:zlaupka
+  quest: c_towns3
+  stat: HAPPINESS
+  add: 2.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:zalupa
+  quest: t_monument
+  stat: HAPPINESS
+  add: 1.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:zalupa
+  quest: t_faith
+  stat: HAPPINESS
+  add: 2.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:aaa
+  quest: t_monument
+  stat: HAPPINESS
+  add: 1.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:aaa
+  quest: t_faith
+  stat: HAPPINESS
+  add: 2.0
+  pct: 0.0
+  hours: 0.0
+  until: 0
+- scope: town:dildo
+  quest: t_culture4
+  stat: CULTURE
+  add: 0.0
+  pct: 3.0
+  hours: 0.0
+  until: 0
+- scope: town:swag
+  quest: t_culture4
+  stat: CULTURE
+  add: 0.0
+  pct: 3.0
+  hours: 0.0
+  until: 0
+- scope: town:zalupa
+  quest: t_culture4
+  stat: CULTURE
+  add: 0.0
+  pct: 3.0
+  hours: 0.0
+  until: 0
+counters:
+  town:dildo:
+    mobs: 30.0
+  civ:zlaupka:
+    mobs: 30.0
+baseline:
+  town:dildo:
+    mobs:25: 0.0
+  town:swag:
+    mobs:25: 0.0
+  town:zalupa:
+    mobs:25: 0.0
+  town:aaa:
+    mobs:25: 0.0

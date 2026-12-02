@@ -1,0 +1,45 @@
+# Зачарования: Библиотека (вики VimeWorld «Библиотека») и эксклюзивные чары чудес света.
+# kind: vanilla — настоящее зачарование (enchant — ключ Minecraft), custom — свойство предмета CivNext (метка civnext:ench):
+#   soulbound — вещь остаётся у владельца после смерти; crit — 15% шанс +3 урона; root — 15% шанс замедлить цель на 15%
+#   (не чаще раза в 5.5 с на игрока); water-walk — ходьба по воде; smite-boss — +1 урон по боссам.
+# applies: sword, tool (кирка/топор/лопата/мотыга), bow, armor, boots, rod, any.
+# Библиотека: setup — плата города за «выставление» чара (списывается из казны, когда мэр включает его),
+#             price — цена одного применения (платит игрок в казну города); lib-level — с какого уровня библиотеки.
+library:
+  max-active: 4
+  shopping-center-discount: 0.5          # Торговый центр: стоимость зачарований −50%
+  default-fee: 5                         # пошлина для НЕ жителей города, % (вики: 5–15)
+  levels:                                # улучшение библиотеки: монеты, молоточки, технология
+    - {level: 2, cost: 5000, hammers: 1000, tech: tech_artillery}
+    - {level: 3, cost: 10000, hammers: 2000, tech: tech_efficiency}
+    - {level: 4, cost: 15000, hammers: 3000, tech: tech_assembly_line}
+  enchants:
+    looting_1: {name: "Добыча I", kind: vanilla, enchant: looting, level: 1, applies: [sword], lib-level: 1, setup: 125, price: 50}
+    efficiency_1: {name: "Эффективность I", kind: vanilla, enchant: efficiency, level: 1, applies: [tool], lib-level: 1, setup: 75, price: 15}
+    looting_2: {name: "Добыча II", kind: vanilla, enchant: looting, level: 2, applies: [sword], lib-level: 2, setup: 375, price: 250}
+    efficiency_2: {name: "Эффективность II", kind: vanilla, enchant: efficiency, level: 2, applies: [tool], lib-level: 2, setup: 500, price: 74}
+    soulbound: {name: "SoulBound", kind: custom, enchant: soulbound, level: 1, applies: [any], lib-level: 2, setup: 25000, price: 60000}
+    fortune_1: {name: "Удача I", kind: vanilla, enchant: fortune, level: 1, applies: [tool], lib-level: 2, setup: 1500, price: 750}
+    silk_touch_1: {name: "Шёлковое касание I", kind: vanilla, enchant: silk_touch, level: 1, applies: [tool], lib-level: 2, setup: 2500, price: 1000}
+    efficiency_3: {name: "Эффективность III", kind: vanilla, enchant: efficiency, level: 3, applies: [tool], lib-level: 3, setup: 870, price: 200}
+    efficiency_4: {name: "Эффективность IV", kind: vanilla, enchant: efficiency, level: 4, applies: [tool], lib-level: 3, setup: 2500, price: 750}
+    lure_1: {name: "Приманка I", kind: vanilla, enchant: lure, level: 1, applies: [rod], lib-level: 3, setup: 4500, price: 900}
+    efficiency_5: {name: "Эффективность V", kind: vanilla, enchant: efficiency, level: 5, applies: [tool], lib-level: 4, setup: 3750, price: 1500}
+    feather_falling_1: {name: "Невесомость I", kind: vanilla, enchant: feather_falling, level: 1, applies: [boots], lib-level: 4, setup: 2500, price: 5000}
+
+# Эксклюзивные чары чудес — покупают участники цивилизации-владельца (окно чуда), платёж идёт в казну цивилизации.
+# Цены Ангкор-Вата и Национального колледжа — по вики; огненные — по оригиналу (enchantments.yml); Древо Жизни — цена не указана,
+# принято 100 000.
+wonders:
+  w_great_library:
+    - {id: fire_aspect_2, name: "Заговор огня II", kind: vanilla, enchant: fire_aspect, level: 2, applies: [sword], price: 50000}
+    - {id: fire_protection_3, name: "Огнеупорность III", kind: vanilla, enchant: fire_protection, level: 3, applies: [armor], price: 25000}
+    - {id: flame_1, name: "Горящая стрела I", kind: vanilla, enchant: flame, level: 1, applies: [bow], price: 50000}
+  w_angkor_wat:
+    - {id: water_walk, name: "Водная ходьба", kind: custom, enchant: water-walk, level: 1, applies: [boots], price: 250000}
+    - {id: crit_attack, name: "Критическая атака", kind: custom, enchant: crit, level: 1, applies: [sword], price: 125000}
+  w_tree_of_life:
+    - {id: root, name: "Корни", kind: custom, enchant: root, level: 1, applies: [sword], price: 100000}
+  nw_national_college:
+    - {id: feather_falling_2, name: "Невесомость II", kind: vanilla, enchant: feather_falling, level: 2, applies: [boots], price: 20000}
+    - {id: smite_boss, name: "Небесная кара I", kind: custom, enchant: smite-boss, level: 1, applies: [sword], price: 8000}

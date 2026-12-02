@@ -1,0 +1,189 @@
+# Задания CivNext: прогресс считается сам (ничего «принимать» не нужно), награда выдаётся автоматически.
+# scope: res — личное (награда — монеты жителю), town — задание города (награда — казна города и баффы города),
+#        civ — задание цивилизации (казна цивилизации и баффы ВСЕХ её городов).
+# needs — задания, которые нужно выполнить раньше (цепочка). objectives — цели (все сразу):
+#   build <id[,id…]> — построено зданий (любых из списка) не меньше n; structures — всего зданий в городе; wonders — чудес света;
+#   research <id> — технология изучена; techs — изучено технологий; era — эра цивилизации; culture — уровень культуры города;
+#   residents — жителей в городе; treasury — монет в казне (города или цивилизации); towns — городов в цивилизации;
+#   home — у жителя есть город или лагерь; happiness — счастье города (%); mobs — убито кастомных мобов жителями (счётчик с момента выдачи задания); coins — монет у жителя.
+# reward: coins — в казну (для res — жителю); buffs: stat (hammers beakers culture coins growth happiness), pct (%) и/или add (прибавка),
+#   hours — на сколько игровых часов (0 — навсегда). text — как показать награду.
+quests:
+  # ------------------------------------------------------------------ личные (новичок)
+  - id: r_home
+    scope: res
+    name: "Свой дом"
+    icon: OAK_DOOR
+    desc: "Вступите в город или основайте свой. Начните с §f/res§7 → «Лагерь» и «Город», либо поговорите с Проводником."
+    objectives: [{type: home, n: 1}]
+    reward: {coins: 500, text: "500 монет"}
+  - id: r_rich
+    scope: res
+    name: "Первый капитал"
+    icon: GOLD_INGOT
+    needs: [r_home]
+    desc: "Накопите 5 000 монет на личном счёте: руда обменивается на монеты в банке, а мобы приносят награду за убийство."
+    objectives: [{type: coins, n: 5000}]
+    reward: {coins: 1000, text: "1 000 монет"}
+
+  # ------------------------------------------------------------------ город
+  - id: t_library
+    scope: town
+    name: "Библиотека знаний"
+    icon: BOOKSHELF
+    desc: "Постройте Библиотеку: она даёт науку и открывает чары. Наука нужна, чтобы изучать технологии."
+    objectives: [{type: build, arg: library, n: 1}]
+    reward: {coins: 3000, buffs: [{stat: beakers, pct: 10, hours: 48}], text: "+10% науки города на 48 ч, 3 000 монет в казну"}
+  - id: t_monument
+    scope: town
+    name: "Гордость города"
+    icon: STONE_BRICKS
+    needs: [t_library]
+    desc: "Поставьте Монумент — он поднимает счастье и культуру. Счастье влияет на ВСЕ доходы города."
+    objectives: [{type: build, arg: monument, n: 1}]
+    reward: {coins: 2000, buffs: [{stat: happiness, add: 1, hours: 0}], text: "+1 счастье города навсегда, 2 000 монет"}
+  - id: t_residents
+    scope: town
+    name: "Народ прибывает"
+    icon: PLAYER_HEAD
+    needs: [t_library]
+    desc: "Пригласите друзей: в городе должно жить не меньше 3 человек (§f/t invite <ник>§7)."
+    objectives: [{type: residents, n: 3}]
+    reward: {buffs: [{stat: culture, pct: 5, hours: 72}], text: "+5% культуры города на 72 ч"}
+  - id: t_culture2
+    scope: town
+    name: "Культурный рост"
+    icon: PAINTING
+    needs: [t_monument]
+    desc: "Доведите уровень культуры города до 2: он растёт от накопленной культуры (Монумент, Ратуша, храмы)."
+    objectives: [{type: culture, n: 2}]
+    reward: {coins: 4000, buffs: [{stat: hammers, pct: 10, hours: 48}], text: "+10% молоточков города на 48 ч"}
+  - id: t_market
+    scope: town
+    name: "Торговая площадь"
+    icon: EMERALD
+    needs: [t_culture2]
+    desc: "Постройте Рынок: он даёт доход в сутки и нужен для банковских услуг."
+    objectives: [{type: build, arg: market, n: 1}]
+    reward: {buffs: [{stat: coins, pct: 8, hours: 72}], text: "+8% монет города на 72 ч"}
+  - id: t_faith
+    scope: town
+    name: "Вера и покой"
+    icon: BELL
+    needs: [t_culture2]
+    desc: "Постройте Церковь, Храм или Собор: они дают счастье и религию. Без счастья доходы падают."
+    objectives: [{type: build, arg: "church,temple,cathedral,altar", n: 1}]
+    reward: {coins: 3000, buffs: [{stat: happiness, add: 2, hours: 0}], text: "+2 счастья города навсегда"}
+  - id: t_school
+    scope: town
+    name: "Школа мудрости"
+    icon: WRITABLE_BOOK
+    needs: [t_market]
+    desc: "Школа и Университет дают много науки: 90 и 80 очков плюс бонус за жителей."
+    objectives: [{type: build, arg: "school,university", n: 1}]
+    reward: {buffs: [{stat: beakers, pct: 10, hours: 72}], text: "+10% науки города на 72 ч"}
+  - id: t_tile
+    scope: town
+    name: "Хозяйство"
+    icon: WHEAT
+    needs: [t_culture2]
+    desc: "Постройте здание местности: Ферму, Коттедж, Лесопилку, Шахту, Карьер или Каменоломню — по биомам вашей земли (совет — у Управляющего)."
+    objectives: [{type: build, arg: "farm,cottage,sawmill,mine,quarry,stone_quarry,pasture,plantation,windmill", n: 1}]
+    reward: {coins: 2500, buffs: [{stat: growth, pct: 15, hours: 72}], text: "+15% растительности на 72 ч"}
+  - id: t_culture4
+    scope: town
+    name: "Расцвет"
+    icon: NETHER_STAR
+    needs: [t_faith, t_school]
+    desc: "Уровень культуры 4: граница города растёт, откроются постройки посильнее."
+    objectives: [{type: culture, n: 4}]
+    reward: {coins: 8000, buffs: [{stat: culture, pct: 3, hours: 0}], text: "+3% культуры города навсегда"}
+  - id: t_bank
+    scope: town
+    name: "Финансист"
+    icon: GOLD_BLOCK
+    needs: [t_market]
+    desc: "Банк меняет руду на монеты выгоднее и открывает ставки обмена."
+    objectives: [{type: build, arg: bank, n: 1}]
+    reward: {buffs: [{stat: coins, pct: 10, hours: 96}], text: "+10% монет города на 96 ч"}
+  - id: t_defenders
+    scope: town
+    name: "Защитники"
+    icon: IRON_SWORD
+    needs: [t_library]
+    desc: "Убейте 25 мобов жителями города — они мешают строить и добывать."
+    objectives: [{type: mobs, n: 25}]
+    reward: {coins: 2000, buffs: [{stat: hammers, pct: 5, hours: 48}], text: "+5% молоточков на 48 ч"}
+  - id: t_wonder
+    scope: town
+    name: "Чудо в городе"
+    icon: BEACON
+    needs: [t_culture4]
+    desc: "Постройте любое чудо света: оно усиливает всю цивилизацию."
+    objectives: [{type: wonders, n: 1}]
+    reward: {buffs: [{stat: culture, pct: 5, hours: 0}], text: "+5% культуры города навсегда"}
+
+  # ------------------------------------------------------------------ цивилизация
+  - id: c_techs3
+    scope: civ
+    name: "Первые открытия"
+    icon: ENCHANTING_TABLE
+    desc: "Изучите 3 технологии: выберите исследование в Капитолии (/civ research — всё дерево по эрам)."
+    objectives: [{type: techs, n: 3}]
+    reward: {coins: 5000, buffs: [{stat: beakers, pct: 10, hours: 48}], text: "+10% науки всех городов на 48 ч"}
+  - id: c_capitol
+    scope: civ
+    name: "Сердце державы"
+    icon: WHITE_BANNER
+    needs: [c_techs3]
+    desc: "Постройте Капитолий — центр управления цивилизацией."
+    objectives: [{type: build, arg: capitol, n: 1}]
+    reward: {buffs: [{stat: beakers, pct: 5, hours: 72}], text: "+5% науки всех городов на 72 ч"}
+  - id: c_towns3
+    scope: civ
+    name: "Союз городов"
+    icon: MAP
+    needs: [c_capitol]
+    desc: "В цивилизации должно быть 3 города."
+    objectives: [{type: towns, n: 3}]
+    reward: {buffs: [{stat: happiness, add: 2, hours: 0}], text: "+2 счастья всех городов навсегда"}
+  - id: c_era2
+    scope: civ
+    name: "Средневековье"
+    icon: SHIELD
+    needs: [c_techs3]
+    desc: "Достигните Средневековья (эра 2): изучите технологии 1-й и 2-й эры."
+    objectives: [{type: era, n: 2}]
+    reward: {buffs: [{stat: culture, pct: 10, hours: 96}], text: "+10% культуры всех городов на 96 ч"}
+  - id: c_treasury
+    scope: civ
+    name: "Полная казна"
+    icon: CHEST
+    needs: [c_capitol]
+    desc: "Накопите в казне цивилизации 100 000 монет (налоги, взносы, банк)."
+    objectives: [{type: treasury, n: 100000}]
+    reward: {buffs: [{stat: coins, pct: 5, hours: 72}], text: "+5% монет всех городов на 72 ч"}
+  - id: c_techs15
+    scope: civ
+    name: "Век науки"
+    icon: KNOWLEDGE_BOOK
+    needs: [c_era2]
+    desc: "Изучите 15 технологий."
+    objectives: [{type: techs, n: 15}]
+    reward: {coins: 20000, buffs: [{stat: beakers, pct: 10, hours: 96}], text: "+10% науки всех городов на 96 ч"}
+  - id: c_portal
+    scope: civ
+    name: "Взгляд в небо"
+    icon: END_PORTAL_FRAME
+    needs: [c_era2]
+    desc: "Постройте Портал в Мир Боссов (для входа нужен полный небесный комплект)."
+    objectives: [{type: build, arg: portal, n: 1}]
+    reward: {buffs: [{stat: hammers, pct: 5, hours: 72}], text: "+5% молоточков всех городов на 72 ч"}
+  - id: c_wonders2
+    scope: civ
+    name: "Хранители чудес"
+    icon: NETHER_STAR
+    needs: [c_era2]
+    desc: "Постройте 2 чуда света в городах цивилизации."
+    objectives: [{type: wonders, n: 2}]
+    reward: {buffs: [{stat: culture, pct: 10, hours: 168}], text: "+10% культуры всех городов на неделю"}

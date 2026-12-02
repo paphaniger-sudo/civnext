@@ -1,0 +1,43 @@
+# ======================= CivNext =======================
+clock:
+  # Скорость игрового времени при запуске. 1 = реальное время.
+  # Для тестов удобно: 60 (1 мин = 1 час), 1440 (1 мин = 1 сутки). Меняется командой /cvdev time speed.
+  start-speed: 1.0
+  # true — сохранять скорость, выставленную командой, между рестартами (удобно на тестовом сервере)
+  keep-speed-after-restart: false
+  # максимум срабатываний одного таймера за одну промотку (защита сервера)
+  max-catch-up: 10000
+  real-save-interval-seconds: 300
+
+economy:
+  # базовые значения, пока нет зданий-источников
+  base-culture-per-hour: 10
+  base-coins-per-hour: 0
+
+foundation:
+  # OP может ставить здания на невалидный фундамент через /cvdev place <id> force
+  ops-may-ignore: true
+
+paste:
+  # сколько блоков шаблона ставить за тик (капитолий ~370k блоков)
+  blocks-per-tick: 20000
+
+templates:
+  theme: default
+
+# Предгенерация мира: квадрат size×size блоков вокруг (0,0) генерируется заранее (от центра к краям), а цвета чанков пишутся в карту.
+# Тестовая карта — 6000, основная — 20000. По краю ставится граница мира. Прогресс сохраняется и продолжается после перезапуска.
+worldgen:
+  pregen:
+    enabled: true
+    size: 6000
+    world: world
+    concurrent: 24
+    border: true
+  # зоны биомов (плагин CivNextGen, действует на новый мир): count/radius = 0 — авто от размера карты
+  biomes:
+    enabled: true
+    spawn-safe: 200
+    badlands: {count: 0, radius: 0}
+    mega-taiga: {count: 0, radius: 0}
+    ice-spikes: {count: 0, radius: 0}

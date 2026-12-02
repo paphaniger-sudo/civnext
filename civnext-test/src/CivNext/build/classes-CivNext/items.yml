@@ -1,0 +1,2620 @@
+# СГЕНЕРИРОВАНО tools/gen_items.py из materials.yml оригинального CivCraft.
+# Правьте генератор (или добавьте свой файл поверх — см. README), а не этот файл.
+#
+# Ингредиент: id предмета CivNext (mat_…) или материал 1.21; «A|B|C» — любой из списка.
+# shapeless: {ингредиент: число слотов}; shape + keys — фигурный рецепт (можно отражать).
+
+settings:
+  tungsten-ore: {min: 0, max: 1, max-fortune: 3}
+
+# ванильные рецепты, которые убираются (предметы доступны только через крафты CivNext)
+removed-vanilla-recipes: [IRON_SWORD, WOODEN_SWORD, STONE_SWORD, DIAMOND_SWORD, GOLDEN_SWORD, IRON_CHESTPLATE, ENCHANTING_TABLE, BOW, LEATHER_HELMET, LEATHER_CHESTPLATE, LEATHER_LEGGINGS, LEATHER_BOOTS, IRON_HELMET, IRON_LEGGINGS, IRON_BOOTS, CHAINMAIL_HELMET, CHAINMAIL_CHESTPLATE, CHAINMAIL_LEGGINGS, CHAINMAIL_BOOTS, GOLDEN_HELMET, GOLDEN_CHESTPLATE, GOLDEN_LEGGINGS, GOLDEN_BOOTS, DIAMOND_HELMET, DIAMOND_CHESTPLATE, DIAMOND_LEGGINGS, DIAMOND_BOOTS, ENDER_EYE, BEACON, HOPPER, GOLDEN_APPLE, IRON_PICKAXE, STONE_PICKAXE, DIAMOND_PICKAXE, GOLDEN_PICKAXE, IRON_SHOVEL, GOLDEN_SHOVEL, DIAMOND_SHOVEL, IRON_AXE, GOLDEN_AXE, DIAMOND_AXE, TNT, ENDER_CHEST, SLIME_BLOCK, ARMOR_STAND, NETHER_WART_BLOCK, NETHERITE_SWORD, NETHERITE_HELMET, NETHERITE_CHESTPLATE, NETHERITE_LEGGINGS, NETHERITE_BOOTS, NETHERITE_PICKAXE, NETHERITE_AXE, NETHERITE_SHOVEL, CROSSBOW, MACE, SHIELD, ENCHANTED_GOLDEN_APPLE]
+
+categories:
+  special: {name: "Особые предметы", icon: OAK_DOOR}
+  t1_materials: {name: "Материалы T1", icon: LEATHER}
+  t2_materials: {name: "Материалы T2", icon: OAK_STAIRS}
+  t3_materials: {name: "Материалы T3", icon: STONE_BRICKS}
+  t4_materials: {name: "Материалы T4", icon: NETHER_BRICK}
+  gear_t1: {name: "Снаряжение T1", icon: IRON_SWORD}
+  gear_t2: {name: "Снаряжение T2", icon: CHAINMAIL_CHESTPLATE}
+  gear_t3: {name: "Снаряжение T3", icon: GOLDEN_SWORD}
+  gear_t4: {name: "Снаряжение T4", icon: DIAMOND_SWORD}
+  tools: {name: "Инструменты", icon: IRON_PICKAXE}
+  catalyst_t1: {name: "Катализаторы T1", icon: BOOK}
+  catalyst_t2: {name: "Катализаторы T2", icon: WRITTEN_BOOK}
+  catalyst_t3: {name: "Катализаторы T3", icon: WRITTEN_BOOK}
+  catalyst_t4: {name: "Катализаторы T4", icon: BLAZE_ROD}
+  eggs_t1: {name: "Яйца T1", icon: CHICKEN_SPAWN_EGG}
+  eggs_t2: {name: "Яйца T2", icon: PIG_SPAWN_EGG}
+  eggs_t3: {name: "Яйца T3", icon: COW_SPAWN_EGG}
+  eggs_t4: {name: "Яйца T4", icon: SHEEP_SPAWN_EGG}
+  misc: {name: "Прочее", icon: HOPPER}
+  fish_t1: {name: "Рыба T1", icon: COD}
+  fish_t2: {name: "Рыба T2", icon: SALMON}
+  fish_t3: {name: "Рыба T3", icon: TROPICAL_FISH}
+  fish_t4: {name: "Рыба T4", icon: PUFFERFISH}
+  fishing_junk: {name: "Улов-мусор", icon: SEAGRASS}
+
+items:
+  mat_carved_leather:
+    name: "T1 Резная кожа"
+    material: "LEATHER"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"LEATHER": 9}
+  mat_refined_stone:
+    name: "T1 Изысканный камень"
+    material: "STONE"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"COBBLESTONE": 9}
+      - shapeless: {"GRANITE": 9}
+      - shapeless: {"DIORITE": 9}
+      - shapeless: {"ANDESITE": 9}
+  mat_refined_feathers:
+    name: "T1 Уплотнённое перо"
+    material: "QUARTZ"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"FEATHER": 9}
+  mat_crafted_string:
+    name: "T1 Кручёная нить"
+    material: "STRING"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"STRING": 9}
+  mat_refined_slime:
+    name: "T1 Изысканная слизь"
+    material: "SLIME_BALL"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"mat_vanilla_slime": 2}
+  mat_crafted_reeds:
+    name: "T1 Отборный тростник"
+    material: "SUGAR_CANE"
+    category: "t1_materials"
+    tier: 1
+    trade-value: 0.5
+    recipes:
+      - shapeless: {"SUGAR_CANE": 9}
+  mat_crafted_sticks:
+    name: "T1 Обработанные палочки"
+    material: "STICK"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"STICK": 9}
+  mat_refined_sulphur:
+    name: "T1 Очищенная сера"
+    material: "GUNPOWDER"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"GUNPOWDER": 9}
+  mat_compacted_sand:
+    name: "T1 Спрессованный песок"
+    material: "CHISELED_SANDSTONE"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"SAND|RED_SAND": 9}
+  mat_forged_clay:
+    name: "T1 Глина"
+    material: "BRICK"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"CLAY_BALL": 9}
+  mat_refined_sugar:
+    name: "T1 Рафинированный сахар"
+    material: "SUGAR"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"SUGAR": 9}
+  mat_refined_wart:
+    name: "T1 Очищенный адский нарост"
+    material: "NETHER_WART"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"NETHER_WART": 9}
+  mat_forged_chromium:
+    name: "T1 Кованый хром"
+    material: "IRON_INGOT"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"mat_chromium_ore": 9}
+  mat_forged_tungsten:
+    name: "T1 Кованый вольфрам"
+    material: "EMERALD_BLOCK"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"mat_tungsten_ore": 9}
+  mat_refined_wood:
+    name: "T1 Изысканная древесина"
+    material: "OAK_SLAB"
+    category: "t1_materials"
+    tier: 1
+    recipes:
+      - shapeless: {"OAK_LOG|SPRUCE_LOG|BIRCH_LOG|JUNGLE_LOG": 9}
+  mat_tungsten_ore:
+    name: "Вольфрамовая руда"
+    material: "FIRE_CHARGE"
+    category: "t1_materials"
+    tier: 0
+    trade-value: 0.5
+    components:
+      no-right-click: true
+  mat_chromium_ore:
+    name: "Хромовая руда"
+    material: "GHAST_TEAR"
+    category: "t1_materials"
+    tier: 0
+    trade-value: 0.1
+  mat_crafted_leather:
+    name: "T2 Выделанная кожа"
+    material: "DEAD_BUSH"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_carved_leather": 1, "mat_crafted_string": 1}
+  mat_decorative_jewels:
+    name: "T2 Драгоценное украшение"
+    material: "NETHER_WART"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"DIAMOND_BLOCK": 2}
+  mat_crushed_stone:
+    name: "T2 Дроблёный камень"
+    material: "SMOOTH_STONE_SLAB"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_refined_stone": 9}
+  mat_jewelry_grade_gold:
+    name: "T2 Золотые драгоценности"
+    material: "GOLDEN_APPLE"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1400.0
+    recipes:
+      - shapeless: {"GOLD_BLOCK": 9}
+  mat_milled_lumber:
+    name: "T2 Пиленая древесина"
+    material: "OAK_STAIRS"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_refined_wood": 9}
+  mat_woven_mesh_patch:
+    name: "T2 Плетёная сетка"
+    material: "FILLED_MAP"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_crafted_string": 3, "mat_crafted_reeds": 3, "mat_refined_slime": 1}
+  mat_steel_ingot:
+    name: "T2 Стальной слиток"
+    material: "IRON_INGOT"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 400.0
+    recipes:
+      - shapeless: {"IRON_BLOCK": 3, "COAL_BLOCK": 3, "mat_refined_sulphur": 1}
+  mat_varnish:
+    name: "T2 Лак"
+    material: "EXPERIENCE_BOTTLE"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_refined_slime": 1, "mat_refined_sugar": 1, "mat_refined_wart": 2}
+  mat_sticky_resin:
+    name: "T2 Липкая смола"
+    material: "GLASS_BOTTLE"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_refined_slime": 2, "mat_refined_sugar": 1, "BOWL": 1}
+  mat_clay_molding:
+    name: "T2 Формовочная глина"
+    material: "BRICKS"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_forged_clay": 3, "mat_crafted_reeds": 2, "mat_crafted_sticks": 3}
+  mat_chromium_ingot:
+    name: "T2 Хромовый слиток"
+    material: "NETHER_STAR"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 2.0
+    recipes:
+      - shapeless: {"mat_forged_chromium": 2, "mat_refined_sulphur": 2, "COAL_BLOCK": 3, "DIAMOND": 1}
+  mat_aged_wood_stave:
+    name: "T2 Выдержанная заготовка"
+    material: "STICK"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    recipes:
+      - shapeless: {"mat_crafted_sticks": 3, "mat_crafted_reeds": 2, "mat_crafted_string": 2}
+  mat_woven_threading:
+    name: "T2 Плетёная нить"
+    material: "LEAD"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 1.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_crafted_string": 4, "mat_refined_slime": 1}
+  mat_steel_sword_blade:
+    name: "T2 Стальной клинок"
+    material: "IRON_INGOT"
+    category: "t2_materials"
+    tier: 2
+    recipes:
+      - shapeless: {"mat_steel_ingot": 2, "mat_clay_steel_cast": 1}
+  mat_steel_sword_hilt:
+    name: "T2 Стальная рукоять"
+    material: "STICK"
+    category: "t2_materials"
+    tier: 2
+    recipes:
+      - shapeless: {"mat_steel_ingot": 2, "mat_varnish": 2, "mat_leather_straps": 2, "mat_sticky_resin": 1}
+  mat_steel_plate:
+    name: "T2 Стальная пластина"
+    material: "HEAVY_WEIGHTED_PRESSURE_PLATE"
+    category: "t2_materials"
+    tier: 2
+    trade-value: 400.0
+    recipes:
+      - shapeless: {"mat_steel_ingot": 1, "mat_varnish": 1, "mat_clay_molding": 1}
+  mat_leather_straps:
+    name: "T3 Кожаные ремни"
+    material: "DEAD_BUSH"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_crafted_leather": 3, "mat_varnish": 2}
+  mat_clay_steel_cast:
+    name: "T3 Глиняная форма для стали"
+    material: "FURNACE_MINECART"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_clay_molding": 2, "mat_sticky_resin": 1, "mat_crafted_sticks": 2, "mat_crafted_reeds": 2}
+  mat_reinforced_braid:
+    name: "T3 Усиленная оплётка"
+    material: "STRING"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_woven_threading": 2, "mat_sticky_resin": 2, "mat_varnish": 1}
+  mat_carbide_steel_ingot:
+    name: "T3 Слиток карбидной стали"
+    material: "FLINT"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 800.0
+    recipes:
+      - shapeless: {"mat_steel_ingot": 2, "mat_chromium_ingot": 1, "mat_varnish": 1}
+  mat_longbow_stave:
+    name: "T3 Заготовка длинного лука"
+    material: "STICK"
+    category: "t3_materials"
+    tier: 3
+    recipes:
+      - shapeless: {"mat_aged_wood_stave": 1, "mat_sticky_resin": 1}
+  mat_feathered_lining:
+    name: "T3 Перьевая подкладка"
+    material: "FEATHER"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_woven_mesh_patch": 4, "mat_refined_feathers": 2, "mat_leather_straps": 3}
+  mat_carbide_molding:
+    name: "T3 Карбидная форма"
+    material: "CAULDRON"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_clay_molding": 2, "mat_varnish": 2, "mat_sticky_resin": 1}
+  mat_smithy_resin:
+    name: "T3 Кузнечная смола"
+    material: "MAGMA_CREAM"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_sticky_resin": 2, "mat_refined_sulphur": 2, "COAL_BLOCK": 1}
+  mat_tungsten_ingot:
+    name: "T3 Вольфрамовый слиток"
+    material: "ENDER_PEARL"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_forged_tungsten": 5, "mat_chromium_ingot": 2, "COAL_BLOCK": 2}
+  mat_clay_tungsten_casting:
+    name: "T3 Глиняная форма для вольфрама"
+    material: "ENDER_PEARL"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_clay_molding": 2, "mat_sticky_resin": 1, "mat_crafted_reeds": 2}
+  mat_masonry_mortar:
+    name: "T3 Строительная смесь"
+    material: "BRICKS"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_sticky_resin": 2, "mat_clay_molding": 2}
+  mat_royal_crown:
+    name: "Корона"
+    material: "GOLDEN_HELMET"
+    category: "special"
+    tier: 0
+    components:
+      no-durability: true
+    recipes:
+      - shapeless: {"mat_jewelry_grade_gold": 3, "mat_decorative_jewels": 2, "mat_proof_of_leadership": 1}
+  mat_proof_of_leadership:
+    name: "Доказательство лидерства"
+    material: "CLOCK"
+    category: "special"
+    tier: 0
+    components:
+      tagged: true
+    recipes:
+      - shapeless: {"mat_badge_of_leadership": 4}
+  mat_badge_of_leadership:
+    name: "Знак лидерства"
+    material: "NAME_TAG"
+    category: "special"
+    tier: 0
+    components:
+      tagged: true
+    recipes:
+      - shapeless: {"mat_token_of_leadership": 6}
+  mat_token_of_leadership:
+    name: "Жетон лидерства"
+    material: "GHAST_TEAR"
+    category: "special"
+    tier: 0
+    components:
+      tagged: true
+  mat_chieftains_headdress:
+    name: "Шапка вождя"
+    material: "CHAINMAIL_HELMET"
+    category: "special"
+    tier: 0
+    components:
+      no-durability: true
+    recipes:
+      - shapeless: {"mat_refined_feathers": 2, "mat_carved_leather": 2}
+  mat_compacted_stone:
+    name: "T3 Уплотнённый камень"
+    material: "STONE_BRICKS"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 5.0
+    recipes:
+      - shapeless: {"mat_crushed_stone": 9}
+  mat_carbide_steel_sword_hilt:
+    name: "T3 Рукоять из карбидной стали"
+    material: "STICK"
+    category: "t3_materials"
+    tier: 3
+    recipes:
+      - shapeless: {"mat_clay_steel_cast": 1, "mat_smithy_resin": 1, "mat_carbide_steel_ingot": 1, "mat_reinforced_braid": 1}
+  mat_carbide_steel_sword_blade:
+    name: "T3 Клинок из карбидной стали"
+    material: "IRON_INGOT"
+    category: "t3_materials"
+    tier: 3
+    recipes:
+      - shapeless: {"mat_clay_steel_cast": 1, "mat_carbide_steel_ingot": 4, "mat_smithy_resin": 2}
+  mat_carbide_steel_plate:
+    name: "T3 Пластина из карбидной стали"
+    material: "IRON_INGOT"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 800.0
+    recipes:
+      - shapeless: {"mat_sticky_resin": 2, "mat_clay_molding": 1, "mat_carbide_steel_ingot": 1}
+  mat_artisan_leather:
+    name: "T4 Кожа мастера"
+    material: "DEAD_BUSH"
+    category: "t4_materials"
+    tier: 4
+    trade-value: 10.0
+    recipes:
+      - shapeless: {"mat_leather_straps": 2, "mat_reinforced_braid": 2}
+  mat_tungsten_plate:
+    name: "T4 Вольфрамовая пластина"
+    material: "NETHER_BRICK"
+    category: "t4_materials"
+    tier: 4
+    trade-value: 10.0
+    recipes:
+      - shapeless: {"mat_clay_tungsten_casting": 1, "mat_smithy_resin": 2, "mat_tungsten_ingot": 1}
+  mat_tungsten_sword_blade:
+    name: "T4 Вольфрамовый клинок"
+    material: "DIAMOND_BLOCK"
+    category: "t4_materials"
+    tier: 4
+    recipes:
+      - shapeless: {"mat_clay_tungsten_casting": 3, "mat_smithy_resin": 3, "mat_tungsten_ingot": 3}
+  mat_tungsten_sword_hilt:
+    name: "T4 Вольфрамовая рукоять"
+    material: "STICK"
+    category: "t4_materials"
+    tier: 4
+    recipes:
+      - shapeless: {"mat_clay_tungsten_casting": 2, "mat_smithy_resin": 2, "mat_tungsten_ingot": 2, "mat_artisan_leather": 2}
+  mat_composite_bow_stave:
+    name: "T4 Композитная заготовка лука"
+    material: "STICK"
+    category: "t4_materials"
+    tier: 4
+    recipes:
+      - shapeless: {"mat_longbow_stave": 2, "mat_leather_straps": 2, "mat_reinforced_braid": 2}
+  mat_composite_bow_string:
+    name: "T4 Композитная тетива"
+    material: "STRING"
+    category: "t4_materials"
+    tier: 4
+    recipes:
+      - shapeless: {"mat_smithy_resin": 3, "mat_reinforced_braid": 3}
+  mat_cannon_wheel:
+    name: "T4 Колесо пушки"
+    material: "ACACIA_STAIRS"
+    category: "t3_materials"
+    tier: 4
+    trade-value: 10.0
+    recipes:
+      - shapeless: {"mat_milled_lumber": 9}
+  mat_cannon_barrel_part:
+    name: "T4 Часть ствола пушки"
+    material: "BLACK_CARPET"
+    category: "t3_materials"
+    tier: 4
+    trade-value: 10.0
+    recipes:
+      - shape: ["ppp", "ppp", " p "]
+        keys: {"p": "mat_steel_ingot"}
+  mat_found_civ:
+    name: "Флаг основания провинции"
+    material: "BLAZE_ROD"
+    category: "special"
+    tier: 0
+    components:
+      found-civilization: true
+    recipes:
+      - shape: ["srs", "sss", "mmm"]
+        keys: {"m": "mat_masonry_mortar", "r": "mat_royal_crown", "s": "mat_compacted_stone"}
+  mat_found_camp:
+    name: "Дверь лагеря"
+    material: "OAK_DOOR"
+    category: "special"
+    tier: 0
+    components:
+      found-camp: true
+    recipes:
+      - shape: [" h ", "lll", "ccc"]
+        keys: {"l": "mat_milled_lumber", "c": "COAL_BLOCK", "h": "mat_chieftains_headdress"}
+  mat_found_warcamp:
+    name: "Военный лагерь"
+    material: "BEDROCK"
+    category: "special"
+    tier: 0
+    components:
+      found-warcamp: true
+    recipes:
+      - shape: ["lll", "cmc", "ccc"]
+        keys: {"m": "mat_masonry_mortar", "l": "mat_milled_lumber", "c": "mat_compacted_stone"}
+  mat_build_cannon:
+    name: "Военная пушка"
+    material: "HOPPER"
+    category: "special"
+    tier: 0
+    components:
+      build-cannon: true
+      no-right-click: true
+    recipes:
+      - shape: ["ppp", "ppp", "wpw"]
+        keys: {"p": "mat_cannon_barrel_part", "w": "mat_cannon_wheel"}
+  mat_wood_sword:
+    name: "Тренировочный меч"
+    material: "WOODEN_SWORD"
+    category: "gear_t1"
+    tier: 1
+    components:
+      attack: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" p ", " p ", " s "]
+        keys: {"p": "OAK_PLANKS|SPRUCE_PLANKS|BIRCH_PLANKS|JUNGLE_PLANKS|ACACIA_PLANKS|DARK_OAK_PLANKS|MANGROVE_PLANKS|CHERRY_PLANKS|PALE_OAK_PLANKS|BAMBOO_PLANKS|CRIMSON_PLANKS|WARPED_PLANKS", "s": "STICK"}
+  mat_leather_helmet:
+    name: "Кожаный шлем"
+    material: "LEATHER_HELMET"
+    category: "gear_t1"
+    tier: 1
+    components:
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+    recipes:
+      - shape: ["lll", "l l", "   "]
+        keys: {"l": "LEATHER"}
+  mat_leather_chestplate:
+    name: "Кожаная куртка"
+    material: "LEATHER_CHESTPLATE"
+    category: "gear_t1"
+    tier: 1
+    components:
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+    recipes:
+      - shape: ["l l", "lll", "lll"]
+        keys: {"l": "LEATHER"}
+  mat_leather_leggings:
+    name: "Кожаные штаны"
+    material: "LEATHER_LEGGINGS"
+    category: "gear_t1"
+    tier: 1
+    components:
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+    recipes:
+      - shape: ["lll", "l l", "l l"]
+        keys: {"l": "LEATHER"}
+  mat_leather_boots:
+    name: "Кожаные мокасины"
+    material: "LEATHER_BOOTS"
+    category: "gear_t1"
+    tier: 1
+    components:
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+    recipes:
+      - shape: ["   ", "l l", "l l"]
+        keys: {"l": "LEATHER"}
+  mat_refined_leather_helmet:
+    name: "Шапка из изысканной кожи"
+    material: "LEATHER_HELMET"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_leather_refinement"]
+    components:
+      defense: 0.5
+      leather-color: "AB8618"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["ccc", "c c", "   "]
+        keys: {"c": "mat_carved_leather"}
+  mat_refined_leather_chestplate:
+    name: "Нагрудник из изысканной кожи"
+    material: "LEATHER_CHESTPLATE"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_leather_refinement"]
+    components:
+      defense: 2.0
+      leather-color: "AB8618"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["c c", "ccc", "ccc"]
+        keys: {"c": "mat_carved_leather"}
+  mat_refined_leather_leggings:
+    name: "Поножи из изысканной кожи"
+    material: "LEATHER_LEGGINGS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_leather_refinement"]
+    components:
+      defense: 1.0
+      leather-color: "AB8618"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["ccc", "c c", "c c"]
+        keys: {"c": "mat_carved_leather"}
+  mat_refined_leather_boots:
+    name: "Мокасины из изысканной кожи"
+    material: "LEATHER_BOOTS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_leather_refinement"]
+    components:
+      defense: 0.5
+      leather-color: "AB8618"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["   ", "c c", "c c"]
+        keys: {"c": "mat_carved_leather"}
+  mat_hardened_leather_helmet:
+    name: "Шапка из дублёной кожи"
+    material: "LEATHER_HELMET"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_tanning"]
+    components:
+      defense: 1.5
+      leather-color: "339933"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["lll", "l l", "   "]
+        keys: {"l": "mat_leather_straps"}
+  mat_hardened_leather_chestplate:
+    name: "Куртка из дублёной кожи"
+    material: "LEATHER_CHESTPLATE"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_tanning"]
+    components:
+      defense: 4.0
+      leather-color: "339933"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["l l", "lll", "lll"]
+        keys: {"l": "mat_leather_straps"}
+  mat_hardened_leather_leggings:
+    name: "Штаны из дублёной кожи"
+    material: "LEATHER_LEGGINGS"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_tanning"]
+    components:
+      defense: 1.5
+      leather-color: "339933"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["lll", "l l", "l l"]
+        keys: {"l": "mat_leather_straps"}
+  mat_hardened_leather_boots:
+    name: "Мокасины из дублёной кожи"
+    material: "LEATHER_BOOTS"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_tanning"]
+    components:
+      defense: 2.0
+      leather-color: "339933"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["   ", "l l", "l l"]
+        keys: {"l": "mat_leather_straps"}
+  mat_composite_leather_helmet:
+    name: "Шапка из композитной кожи"
+    material: "LEATHER_HELMET"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_composites"]
+    components:
+      defense: 3.0
+      leather-color: "FF0000"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["aaa", "a a", "   "]
+        keys: {"a": "mat_artisan_leather"}
+  mat_composite_leather_chestplate:
+    name: "Куртка из композитной кожи"
+    material: "LEATHER_CHESTPLATE"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_composites"]
+    components:
+      defense: 6.0
+      leather-color: "FF0000"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["a a", "aaa", "aaa"]
+        keys: {"a": "mat_artisan_leather"}
+  mat_composite_leather_leggings:
+    name: "Штаны из композитной кожи"
+    material: "LEATHER_LEGGINGS"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_composites"]
+    components:
+      defense: 3.5
+      leather-color: "FF0000"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["aaa", "a a", "a a"]
+        keys: {"a": "mat_artisan_leather"}
+  mat_composite_leather_boots:
+    name: "Мокасины из композитной кожи"
+    material: "LEATHER_BOOTS"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_composites"]
+    components:
+      defense: 2.5
+      leather-color: "FF0000"
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      no-cauldron-wash: true
+      armor-class: "light"
+    recipes:
+      - shape: ["   ", "a a", "a a"]
+        keys: {"a": "mat_artisan_leather"}
+  mat_hunting_bow:
+    name: "Охотничий лук"
+    material: "BOW"
+    category: "gear_t1"
+    tier: 1
+    craft-without-tech: true
+    no-tech-multiplier: 0.75
+    techs: ["tech_archery"]
+    components:
+      ranged-attack: 16.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sw ", "s w", "sw "]
+        keys: {"s": "STRING", "w": "STICK"}
+  mat_recurve_bow:
+    name: "Рекурсивный лук"
+    material: "BOW"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_fletching"]
+    components:
+      ranged-attack: 24.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sa ", "s a", "sa "]
+        keys: {"a": "mat_aged_wood_stave", "s": "mat_crafted_string"}
+  mat_longbow:
+    name: "Длинный лук"
+    material: "BOW"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_tillering"]
+    components:
+      ranged-attack: 30.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["bl ", "b l", "bl "]
+        keys: {"l": "mat_longbow_stave", "b": "mat_reinforced_braid"}
+  mat_marksmen_bow:
+    name: "Лук снайпера"
+    material: "BOW"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_laminates"]
+    components:
+      ranged-attack: 36.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sc ", "s c", "sc "]
+        keys: {"c": "mat_composite_bow_stave", "s": "mat_composite_bow_string"}
+  mat_stone_sword:
+    name: "Каменный нож"
+    material: "STONE_SWORD"
+    category: "gear_t1"
+    tier: 1
+    components:
+      attack: 8.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" c ", " c ", " s "]
+        keys: {"c": "COBBLESTONE", "s": "STICK"}
+  mat_iron_sword:
+    name: "Железный короткий меч"
+    material: "IRON_SWORD"
+    category: "gear_t1"
+    tier: 1
+    techs: ["tech_metal_casting"]
+    components:
+      attack: 12.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" i ", " i ", " s "]
+        keys: {"i": "IRON_INGOT", "s": "STICK"}
+  mat_iron_helmet:
+    name: "Железный шлем"
+    material: "IRON_HELMET"
+    category: "gear_t1"
+    tier: 1
+    techs: ["tech_blacksmithing"]
+    components:
+      defense: 0.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["iii", "i i", "   "]
+        keys: {"i": "IRON_INGOT"}
+  mat_iron_chestplate:
+    name: "Железный нагрудник"
+    material: "IRON_CHESTPLATE"
+    category: "gear_t1"
+    tier: 1
+    techs: ["tech_blacksmithing"]
+    components:
+      defense: 1.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["i i", "iii", "iii"]
+        keys: {"i": "IRON_INGOT"}
+  mat_iron_leggings:
+    name: "Железные поножи"
+    material: "IRON_LEGGINGS"
+    category: "gear_t1"
+    tier: 1
+    techs: ["tech_blacksmithing"]
+    components:
+      defense: 0.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["iii", "i i", "i i"]
+        keys: {"i": "IRON_INGOT"}
+  mat_iron_boots:
+    name: "Железные ботинки"
+    material: "IRON_BOOTS"
+    category: "gear_t1"
+    tier: 1
+    techs: ["tech_blacksmithing"]
+    components:
+      defense: 0.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["   ", "i i", "i i"]
+        keys: {"i": "IRON_INGOT"}
+  mat_steel_helmet:
+    name: "Стальной шлем"
+    material: "CHAINMAIL_HELMET"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      defense: 2.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["sss", "s s", "   "]
+        keys: {"s": "mat_steel_plate"}
+  mat_steel_boots:
+    name: "Стальные штурмовые ботинки"
+    material: "CHAINMAIL_BOOTS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      defense: 2.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["   ", "s s", "s s"]
+        keys: {"s": "mat_steel_plate"}
+  mat_steel_chestplate:
+    name: "Стальной нагрудник"
+    material: "CHAINMAIL_CHESTPLATE"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      defense: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["s s", "sss", "sss"]
+        keys: {"s": "mat_steel_plate"}
+  mat_steel_leggings:
+    name: "Стальные поножи"
+    material: "CHAINMAIL_LEGGINGS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      defense: 2.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["sss", "s s", "s s"]
+        keys: {"s": "mat_steel_plate"}
+  mat_steel_sword:
+    name: "Стальной длинный меч"
+    material: "IRON_SWORD"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_sword_smithing"]
+    components:
+      attack: 18.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" b ", " b ", " h "]
+        keys: {"b": "mat_steel_sword_blade", "h": "mat_steel_sword_hilt"}
+  mat_carbide_steel_sword:
+    name: "Меч из карбидной стали"
+    material: "GOLDEN_SWORD"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_folded_steel"]
+    components:
+      attack: 24.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" b ", " b ", " h "]
+        keys: {"b": "mat_carbide_steel_sword_blade", "h": "mat_carbide_steel_sword_hilt"}
+  mat_carbide_steel_helmet:
+    name: "Шлем из карбидной стали"
+    material: "GOLDEN_HELMET"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_chemical_bonding"]
+    components:
+      defense: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["ccc", "c c", "   "]
+        keys: {"c": "mat_carbide_steel_plate"}
+  mat_carbide_steel_chestplate:
+    name: "Нагрудник из карбидной стали"
+    material: "GOLDEN_CHESTPLATE"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_chemical_bonding"]
+    components:
+      defense: 4.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["c c", "ccc", "ccc"]
+        keys: {"c": "mat_carbide_steel_plate"}
+  mat_carbide_steel_leggings:
+    name: "Поножи из карбидной стали"
+    material: "GOLDEN_LEGGINGS"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_chemical_bonding"]
+    components:
+      defense: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["ccc", "c c", "c c"]
+        keys: {"c": "mat_carbide_steel_plate"}
+  mat_carbide_steel_boots:
+    name: "Ботинки из карбидной стали"
+    material: "GOLDEN_BOOTS"
+    category: "gear_t3"
+    tier: 3
+    techs: ["tech_chemical_bonding"]
+    components:
+      defense: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["   ", "c c", "c c"]
+        keys: {"c": "mat_carbide_steel_plate"}
+  mat_tungsten_sword:
+    name: "Вольфрамовый палаш"
+    material: "DIAMOND_SWORD"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_tempering"]
+    components:
+      attack: 34.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" b ", " b ", " h "]
+        keys: {"b": "mat_tungsten_sword_blade", "h": "mat_tungsten_sword_hilt"}
+  mat_tungsten_boots:
+    name: "Вольфрамовые ботинки"
+    material: "DIAMOND_BOOTS"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_forging"]
+    components:
+      defense: 4.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["   ", "t t", "t t"]
+        keys: {"t": "mat_tungsten_plate"}
+  mat_tungsten_chestplate:
+    name: "Вольфрамовый нагрудник"
+    material: "DIAMOND_CHESTPLATE"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_forging"]
+    components:
+      defense: 5.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["t t", "ttt", "ttt"]
+        keys: {"t": "mat_tungsten_plate"}
+  mat_tungsten_leggings:
+    name: "Вольфрамовые поножи"
+    material: "DIAMOND_LEGGINGS"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_forging"]
+    components:
+      defense: 4.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["ttt", "t t", "t t"]
+        keys: {"t": "mat_tungsten_plate"}
+  mat_tungsten_helmet:
+    name: "Вольфрамовый шлем"
+    material: "DIAMOND_HELMET"
+    category: "gear_t4"
+    tier: 4
+    techs: ["tech_forging"]
+    components:
+      defense: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "heavy"
+    recipes:
+      - shape: ["ttt", "t t", "   "]
+        keys: {"t": "mat_tungsten_plate"}
+  mat_metallic_crystal_fragment_1:
+    name: "Осколок обычного металлического кристалла"
+    material: "GHAST_TEAR"
+    category: "t1_materials"
+    tier: 0
+    recipes:
+      - shapeless: {"mat_chromium_ore": 2, "IRON_INGOT": 2}
+  mat_metallic_crystal_1:
+    name: "T1 Обычный металлический кристалл"
+    material: "NETHER_STAR"
+    category: "t1_materials"
+    tier: 1
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_metallic_crystal_fragment_1": 9}
+  mat_metallic_crystal_fragment_2:
+    name: "Осколок необычного металлического кристалла"
+    material: "GHAST_TEAR"
+    category: "t2_materials"
+    tier: 0
+    recipes:
+      - shapeless: {"mat_forged_chromium": 1, "IRON_BLOCK": 1}
+  mat_metallic_crystal_2:
+    name: "T2 Необычный металлический кристалл"
+    material: "NETHER_STAR"
+    category: "t2_materials"
+    tier: 2
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_metallic_crystal_fragment_2": 9}
+  mat_metallic_crystal_fragment_3:
+    name: "Осколок редкого металлического кристалла"
+    material: "GHAST_TEAR"
+    category: "t3_materials"
+    tier: 0
+    recipes:
+      - shapeless: {"mat_forged_chromium": 2, "IRON_BLOCK": 2}
+  mat_metallic_crystal_3:
+    name: "T3 Редкий металлический кристалл"
+    material: "NETHER_STAR"
+    category: "t3_materials"
+    tier: 3
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_metallic_crystal_fragment_3": 9}
+  mat_metallic_crystal_fragment_4:
+    name: "Осколок легендарного металлического кристалла"
+    material: "GHAST_TEAR"
+    category: "t4_materials"
+    tier: 0
+    recipes:
+      - shapeless: {"mat_forged_chromium": 3, "IRON_BLOCK": 6}
+  mat_metallic_crystal_4:
+    name: "T4 Легендарный металлический кристалл"
+    material: "NETHER_STAR"
+    category: "t4_materials"
+    tier: 4
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_metallic_crystal_fragment_4": 9}
+  mat_ionic_crystal_fragment_1:
+    name: "Осколок обычного ионного кристалла"
+    material: "BLAZE_POWDER"
+    category: "t1_materials"
+    tier: 0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_tungsten_ore": 2, "GOLD_INGOT": 2}
+  mat_ionic_crystal_1:
+    name: "T1 Обычный ионный кристалл"
+    material: "MAGMA_CREAM"
+    category: "t1_materials"
+    tier: 1
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_ionic_crystal_fragment_1": 9}
+  mat_ionic_crystal_fragment_2:
+    name: "Осколок необычного ионного кристалла"
+    material: "BLAZE_POWDER"
+    category: "t2_materials"
+    tier: 0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_forged_tungsten": 1, "GOLD_BLOCK": 1}
+  mat_ionic_crystal_2:
+    name: "T2 Необычный ионный кристалл"
+    material: "MAGMA_CREAM"
+    category: "t2_materials"
+    tier: 2
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_ionic_crystal_fragment_2": 9}
+  mat_ionic_crystal_fragment_3:
+    name: "Осколок редкого ионного кристалла"
+    material: "BLAZE_POWDER"
+    category: "t3_materials"
+    tier: 0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_forged_tungsten": 2, "GOLD_BLOCK": 2}
+  mat_ionic_crystal_3:
+    name: "T3 Редкий ионный кристалл"
+    material: "MAGMA_CREAM"
+    category: "t3_materials"
+    tier: 3
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_ionic_crystal_fragment_3": 9}
+  mat_ionic_crystal_fragment_4:
+    name: "Осколок легендарного ионного кристалла"
+    material: "BLAZE_POWDER"
+    category: "t4_materials"
+    tier: 0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_forged_tungsten": 3, "GOLD_BLOCK": 3}
+  mat_ionic_crystal_4:
+    name: "T4 Легендарный ионный кристалл"
+    material: "MAGMA_CREAM"
+    category: "t4_materials"
+    tier: 4
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_ionic_crystal_fragment_4": 9}
+  mat_creeper_egg:
+    name: "Яйцо крипера"
+    material: "CREEPER_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "GUNPOWDER", "c": "mat_ionic_crystal_fragment_1"}
+  mat_creeper_egg_2:
+    name: "Яйцо крипера T2"
+    material: "CREEPER_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_creeper_egg", "c": "mat_ionic_crystal_1"}
+  mat_creeper_egg_3:
+    name: "Яйцо крипера T3"
+    material: "CREEPER_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_creeper_egg_2", "c": "mat_ionic_crystal_2"}
+  mat_creeper_egg_4:
+    name: "Яйцо крипера T4"
+    material: "CREEPER_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_creeper_egg_3", "c": "mat_ionic_crystal_4"}
+  mat_skeleton_egg:
+    name: "Яйцо скелета"
+    material: "SKELETON_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "BONE", "c": "mat_ionic_crystal_fragment_1"}
+  mat_skeleton_egg_2:
+    name: "Яйцо скелета T2"
+    material: "SKELETON_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_skeleton_egg", "c": "mat_ionic_crystal_1"}
+  mat_skeleton_egg_3:
+    name: "Яйцо скелета T3"
+    material: "SKELETON_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_skeleton_egg_2", "c": "mat_ionic_crystal_2"}
+  mat_skeleton_egg_4:
+    name: "Яйцо скелета T4"
+    material: "SKELETON_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"e": "mat_skeleton_egg_3", "c": "mat_ionic_crystal_3"}
+  mat_spider_egg:
+    name: "Яйцо паука"
+    material: "SPIDER_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "SPIDER_EYE", "c": "mat_metallic_crystal_fragment_1"}
+  mat_spider_egg_2:
+    name: "Яйцо паука T2"
+    material: "SPIDER_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_spider_egg"}
+  mat_spider_egg_3:
+    name: "Яйцо паука T3"
+    material: "SPIDER_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_spider_egg_2"}
+  mat_spider_egg_4:
+    name: "Яйцо паука T4"
+    material: "SPIDER_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_spider_egg_3"}
+  mat_zombie_egg:
+    name: "Яйцо зомби"
+    material: "ZOMBIE_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "ROTTEN_FLESH", "c": "mat_metallic_crystal_fragment_1"}
+  mat_zombie_egg_2:
+    name: "Яйцо зомби T2"
+    material: "ZOMBIE_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_zombie_egg"}
+  mat_zombie_egg_3:
+    name: "Яйцо зомби T3"
+    material: "ZOMBIE_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_zombie_egg_2"}
+  mat_zombie_egg_4:
+    name: "Яйцо зомби T4"
+    material: "ZOMBIE_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_zombie_egg_3"}
+  mat_slime_egg:
+    name: "Яйцо слизня"
+    material: "SLIME_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "mat_vanilla_slime", "c": "mat_metallic_crystal_fragment_1"}
+  mat_slime_egg_2:
+    name: "Яйцо слизня T2"
+    material: "SLIME_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_slime_egg"}
+  mat_slime_egg_3:
+    name: "Яйцо слизня T3"
+    material: "SLIME_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_slime_egg_2"}
+  mat_slime_egg_4:
+    name: "Яйцо слизня T4"
+    material: "SLIME_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_slime_egg_3"}
+  mat_enderman_egg:
+    name: "Яйцо эндермена"
+    material: "ENDERMAN_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: [" t ", "tct", " t "]
+        keys: {"t": "mat_ender_pearl", "c": "mat_ionic_crystal_fragment_1"}
+  mat_enderman_egg_2:
+    name: "Яйцо эндермена T2"
+    material: "ENDERMAN_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_1", "e": "mat_enderman_egg"}
+  mat_enderman_egg_3:
+    name: "Яйцо эндермена T3"
+    material: "ENDERMAN_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 2500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_2", "e": "mat_enderman_egg_2"}
+  mat_enderman_egg_4:
+    name: "Яйцо эндермена T4"
+    material: "ENDERMAN_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 5000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_3", "e": "mat_enderman_egg_3"}
+  mat_pig_egg:
+    name: "Яйцо свиньи"
+    material: "PIG_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "COOKED_PORKCHOP", "c": "mat_ionic_crystal_fragment_1"}
+  mat_pig_egg_2:
+    name: "Яйцо свиньи T2"
+    material: "PIG_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 50.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_1", "e": "mat_pig_egg"}
+  mat_pig_egg_3:
+    name: "Яйцо свиньи T3"
+    material: "PIG_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_2", "e": "mat_pig_egg_2"}
+  mat_pig_egg_4:
+    name: "Яйцо свиньи T4"
+    material: "PIG_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 1000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_3", "e": "mat_pig_egg_3"}
+  mat_cow_egg:
+    name: "Яйцо коровы"
+    material: "COW_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "COOKED_BEEF", "c": "mat_ionic_crystal_fragment_1"}
+  mat_cow_egg_2:
+    name: "Яйцо коровы T2"
+    material: "COW_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 50.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_1", "e": "mat_cow_egg"}
+  mat_cow_egg_3:
+    name: "Яйцо коровы T3"
+    material: "COW_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_2", "e": "mat_cow_egg_2"}
+  mat_cow_egg_4:
+    name: "Яйцо коровы T4"
+    material: "COW_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 1000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_ionic_crystal_3", "e": "mat_cow_egg_3"}
+  mat_sheep_egg:
+    name: "Яйцо овцы"
+    material: "SHEEP_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "COOKED_MUTTON", "c": "mat_metallic_crystal_fragment_1"}
+  mat_sheep_egg_2:
+    name: "Яйцо овцы T2"
+    material: "SHEEP_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 50.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_sheep_egg"}
+  mat_sheep_egg_3:
+    name: "Яйцо овцы T3"
+    material: "SHEEP_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_sheep_egg_2"}
+  mat_sheep_egg_4:
+    name: "Яйцо овцы T4"
+    material: "SHEEP_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 1000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_sheep_egg_3"}
+  mat_chicken_egg:
+    name: "Яйцо курицы"
+    material: "CHICKEN_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "COOKED_CHICKEN", "c": "mat_metallic_crystal_fragment_1"}
+  mat_chicken_egg_2:
+    name: "Яйцо курицы T2"
+    material: "CHICKEN_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 50.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_chicken_egg"}
+  mat_chicken_egg_3:
+    name: "Яйцо курицы T3"
+    material: "CHICKEN_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_chicken_egg_2"}
+  mat_chicken_egg_4:
+    name: "Яйцо курицы T4"
+    material: "CHICKEN_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 1000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_chicken_egg_3"}
+  mat_rabbit_egg:
+    name: "Яйцо кролика"
+    material: "RABBIT_SPAWN_EGG"
+    category: "eggs_t1"
+    tier: 1
+    trade-value: 10.0
+    recipes:
+      - shape: ["ttt", "tct", "ttt"]
+        keys: {"t": "COOKED_RABBIT", "c": "mat_metallic_crystal_fragment_1"}
+  mat_rabbit_egg_2:
+    name: "Яйцо кролика T2"
+    material: "RABBIT_SPAWN_EGG"
+    category: "eggs_t2"
+    tier: 2
+    trade-value: 50.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_1", "e": "mat_rabbit_egg"}
+  mat_rabbit_egg_3:
+    name: "Яйцо кролика T3"
+    material: "RABBIT_SPAWN_EGG"
+    category: "eggs_t3"
+    tier: 3
+    trade-value: 500.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_2", "e": "mat_rabbit_egg_2"}
+  mat_rabbit_egg_4:
+    name: "Яйцо кролика T4"
+    material: "RABBIT_SPAWN_EGG"
+    category: "eggs_t4"
+    tier: 4
+    trade-value: 1000.0
+    recipes:
+      - shape: [" c ", "cec", " c "]
+        keys: {"c": "mat_metallic_crystal_3", "e": "mat_rabbit_egg_3"}
+  mat_mercury:
+    name: "T1 Меркурий"
+    material: "MELON_SEEDS"
+    category: "t1_materials"
+    tier: 1
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"EMERALD_BLOCK": 9}
+  mat_mercury_bath:
+    name: "T2 Меркурий"
+    material: "ENDER_PEARL"
+    category: "t2_materials"
+    tier: 2
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_mercury": 9}
+  mat_industrial_diamond:
+    name: "T2 Технический алмаз"
+    material: "DIAMOND"
+    category: "t2_materials"
+    tier: 2
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"DIAMOND_BLOCK": 3}
+  mat_common_attack_catalyst:
+    name: "Обычный катализатор атаки"
+    material: "BOOK"
+    category: "catalyst_t1"
+    tier: 1
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_iron_sword", "mat_hunting_bow"], "chance": 50.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_metallic_crystal_1", "d": "DIAMOND_BLOCK", "m": "mat_mercury_bath"}
+  mat_common_defense_catalyst:
+    name: "Обычный катализатор защиты"
+    material: "BOOK"
+    category: "catalyst_t1"
+    tier: 1
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_iron_chestplate", "mat_iron_leggings", "mat_iron_helmet", "mat_iron_boots", "mat_leather_chestplate", "mat_leather_boots", "mat_leather_leggings", "mat_leather_helmet"], "chance": 66.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_ionic_crystal_1", "d": "DIAMOND_BLOCK", "m": "mat_mercury_bath"}
+  mat_uncommon_attack_catalyst:
+    name: "Необычный катализатор атаки"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t2"
+    tier: 2
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_steel_sword", "mat_recurve_bow"], "chance": 50.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", " d ", "mmm"]
+        keys: {"c": "mat_metallic_crystal_2", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  mat_uncommon_defense_catalyst:
+    name: "Необычный катализатор защиты"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t2"
+    tier: 2
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_steel_chestplate", "mat_steel_leggings", "mat_steel_helmet", "mat_steel_boots", "mat_refined_leather_helmet", "mat_refined_leather_chestplate", "mat_refined_leather_leggings", "mat_refined_leather_boots"], "chance": 66.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", " d ", "mmm"]
+        keys: {"c": "mat_ionic_crystal_2", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  mat_rare_attack_catalyst:
+    name: "Редкий катализатор атаки"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t3"
+    tier: 3
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_carbide_steel_sword", "mat_longbow"], "chance": 50.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_metallic_crystal_3", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  mat_rare_defense_catalyst:
+    name: "Редкий катализатор защиты"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t3"
+    tier: 3
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_carbide_steel_chestplate", "mat_carbide_steel_leggings", "mat_carbide_steel_helmet", "mat_carbide_steel_boots", "mat_hardened_leather_helmet", "mat_hardened_leather_chestplate", "mat_hardened_leather_leggings", "mat_hardened_leather_boots"], "chance": 66.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_ionic_crystal_3", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  mat_legendary_attack_catalyst:
+    name: "Легендарный катализатор атаки"
+    material: "BLAZE_ROD"
+    category: "catalyst_t4"
+    tier: 4
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_tungsten_sword", "mat_marksmen_bow"], "chance": 50.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "ddd", "mmm"]
+        keys: {"c": "mat_metallic_crystal_4", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  mat_legendary_defense_catalyst:
+    name: "Легендарный катализатор защиты"
+    material: "BLAZE_ROD"
+    category: "catalyst_t4"
+    tier: 4
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_tungsten_chestplate", "mat_tungsten_leggings", "mat_tungsten_helmet", "mat_tungsten_boots", "mat_composite_leather_helmet", "mat_composite_leather_chestplate", "mat_composite_leather_leggings", "mat_composite_leather_boots"], "chance": 66.0, "amount": 1.0}
+    recipes:
+      - shape: ["ccc", "ddd", "mmm"]
+        keys: {"c": "mat_ionic_crystal_4", "d": "mat_industrial_diamond", "m": "mat_mercury_bath"}
+  # Мифические катализаторы: рецепт обычного катализатора того же тира, но с T3 Меркурием; точат со 100% шансом
+  mat_mythic_attack_catalyst_1:
+    name: "Мифический катализатор атаки T1"
+    material: "BOOK"
+    category: "catalyst_t1"
+    tier: 1
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_iron_sword", "mat_hunting_bow"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_metallic_crystal_1", "d": "DIAMOND_BLOCK", "m": "mat_mercury_3"}
+  mat_mythic_defense_catalyst_1:
+    name: "Мифический катализатор защиты T1"
+    material: "BOOK"
+    category: "catalyst_t1"
+    tier: 1
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_iron_chestplate", "mat_iron_leggings", "mat_iron_helmet", "mat_iron_boots", "mat_leather_chestplate", "mat_leather_boots", "mat_leather_leggings", "mat_leather_helmet"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_ionic_crystal_1", "d": "DIAMOND_BLOCK", "m": "mat_mercury_3"}
+  mat_mythic_attack_catalyst_2:
+    name: "Мифический катализатор атаки T2"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t2"
+    tier: 2
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_steel_sword", "mat_recurve_bow"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", " d ", "mmm"]
+        keys: {"c": "mat_metallic_crystal_2", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_mythic_defense_catalyst_2:
+    name: "Мифический катализатор защиты T2"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t2"
+    tier: 2
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_steel_chestplate", "mat_steel_leggings", "mat_steel_helmet", "mat_steel_boots", "mat_refined_leather_helmet", "mat_refined_leather_chestplate", "mat_refined_leather_leggings", "mat_refined_leather_boots"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", " d ", "mmm"]
+        keys: {"c": "mat_ionic_crystal_2", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_mythic_attack_catalyst_3:
+    name: "Мифический катализатор атаки T3"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t3"
+    tier: 3
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_carbide_steel_sword", "mat_longbow"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_metallic_crystal_3", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_mythic_defense_catalyst_3:
+    name: "Мифический катализатор защиты T3"
+    material: "WRITTEN_BOOK"
+    category: "catalyst_t3"
+    tier: 3
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_carbide_steel_chestplate", "mat_carbide_steel_leggings", "mat_carbide_steel_helmet", "mat_carbide_steel_boots", "mat_hardened_leather_helmet", "mat_hardened_leather_chestplate", "mat_hardened_leather_leggings", "mat_hardened_leather_boots"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "d d", "mmm"]
+        keys: {"c": "mat_ionic_crystal_3", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_mythic_attack_catalyst_4:
+    name: "Мифический катализатор атаки T4"
+    material: "BLAZE_ROD"
+    category: "catalyst_t4"
+    tier: 4
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "attack", "items": ["mat_tungsten_sword", "mat_marksmen_bow"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "ddd", "mmm"]
+        keys: {"c": "mat_metallic_crystal_4", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_mythic_defense_catalyst_4:
+    name: "Мифический катализатор защиты T4"
+    material: "BLAZE_ROD"
+    category: "catalyst_t4"
+    tier: 4
+    shiny: true
+    components:
+      no-right-click: true
+      catalyst: {"type": "defense", "items": ["mat_tungsten_chestplate", "mat_tungsten_leggings", "mat_tungsten_helmet", "mat_tungsten_boots", "mat_composite_leather_helmet", "mat_composite_leather_chestplate", "mat_composite_leather_leggings", "mat_composite_leather_boots"], "chance": 100.0, "amount": 1.0, "mythic": true}
+    recipes:
+      - shape: ["ccc", "ddd", "mmm"]
+        keys: {"c": "mat_ionic_crystal_4", "d": "mat_industrial_diamond", "m": "mat_mercury_3"}
+  mat_tutorial_book:
+    name: "Справочник CivCraft"
+    material: "BOOK"
+    category: "misc"
+    tier: 0
+    components:
+      tutorial-book: true
+  mat_vanilla_hopper:
+    name: "Воронка"
+    material: "HOPPER"
+    category: "misc"
+    tier: 0
+    techs: ["tech_machinery"]
+    components:
+      allow-block-place: true
+    recipes:
+      - shape: ["s s", "scs", " s "]
+        keys: {"s": "mat_steel_ingot", "c": "CHEST"}
+  mat_ender_pearl:
+    name: "Жемчуг Эндера"
+    material: "ENDER_PEARL"
+    category: "t1_materials"
+    tier: 0
+    accepts-vanilla: true
+    components:
+      no-right-click: true
+  mat_vanilla_slime:
+    name: "T1 Сгусток слизи"
+    material: "SLIME_BALL"
+    category: "t1_materials"
+    tier: 1
+    accepts-vanilla: true
+    recipes:
+      - shapeless: {"mat_refined_sugar": 3, "BONE": 2}
+  mat_vanilla_sticky_piston:
+    name: "Липкий поршень"
+    material: "STICKY_PISTON"
+    category: "misc"
+    tier: 0
+    vanilla-result: true
+    recipes:
+      - shape: ["   ", " s ", " p "]
+        keys: {"s": "mat_vanilla_slime", "p": "PISTON"}
+  mat_vanilla_magma_cream:
+    name: "Сгусток магмы"
+    material: "MAGMA_CREAM"
+    category: "misc"
+    tier: 0
+    vanilla-result: true
+    recipes:
+      - shapeless: {"mat_vanilla_slime": 1, "BLAZE_POWDER": 1}
+  mat_vanilla_lead:
+    name: "Поводок"
+    material: "LEAD"
+    category: "misc"
+    tier: 0
+    vanilla-result: true
+    amount: 2
+    recipes:
+      - shape: ["ss ", "sl ", "  s"]
+        keys: {"l": "mat_vanilla_slime", "s": "STRING"}
+  mat_vanilla_stone_pickaxe:
+    name: "Каменная кирка"
+    material: "STONE_PICKAXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 100.0
+    recipes:
+      - shape: ["mmm", " s ", " s "]
+        keys: {"s": "STICK", "m": "COBBLESTONE"}
+  mat_vanilla_iron_pickaxe:
+    name: "Железная кирка"
+    material: "IRON_PICKAXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 1000.0
+    recipes:
+      - shape: ["mmm", " s ", " s "]
+        keys: {"s": "STICK", "m": "IRON_INGOT"}
+  mat_vanilla_gold_pickaxe:
+    name: "Золотая кирка"
+    material: "GOLDEN_PICKAXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 500.0
+    recipes:
+      - shape: ["mmm", " s ", " s "]
+        keys: {"s": "STICK", "m": "GOLD_INGOT"}
+  mat_vanilla_diamond_pickaxe:
+    name: "Алмазная кирка"
+    material: "DIAMOND_PICKAXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 2000.0
+    recipes:
+      - shape: ["mmm", " s ", " s "]
+        keys: {"s": "STICK", "m": "DIAMOND"}
+  mat_vanilla_iron_shovel:
+    name: "Железная лопата"
+    material: "IRON_SHOVEL"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 200.0
+    recipes:
+      - shape: [" m ", " s ", " s "]
+        keys: {"s": "STICK", "m": "IRON_INGOT"}
+  mat_vanilla_gold_shovel:
+    name: "Золотая лопата"
+    material: "GOLDEN_SHOVEL"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 100.0
+    recipes:
+      - shape: [" m ", " s ", " s "]
+        keys: {"s": "STICK", "m": "GOLD_INGOT"}
+  mat_vanilla_diamond_shovel:
+    name: "Алмазная лопата"
+    material: "DIAMOND_SHOVEL"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 500.0
+    recipes:
+      - shape: [" m ", " s ", " s "]
+        keys: {"s": "STICK", "m": "DIAMOND"}
+  mat_vanilla_iron_axe:
+    name: "Железный топор"
+    material: "IRON_AXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 400.0
+    recipes:
+      - shape: ["mm ", "ms ", " s "]
+        keys: {"s": "STICK", "m": "IRON_INGOT"}
+  mat_vanilla_gold_axe:
+    name: "Золотой топор"
+    material: "GOLDEN_AXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 200.0
+    recipes:
+      - shape: ["mm ", "ms ", " s "]
+        keys: {"s": "STICK", "m": "GOLD_INGOT"}
+  mat_vanilla_diamond_axe:
+    name: "Алмазный топор"
+    material: "DIAMOND_AXE"
+    category: "tools"
+    tier: 0
+    components:
+      attack: 0.5
+      repair-cost: 1000.0
+    recipes:
+      - shape: ["mm ", "ms ", " s "]
+        keys: {"s": "STICK", "m": "DIAMOND"}
+  mat_vanilla_iron_hoe:
+    name: "Железная мотыга"
+    material: "IRON_HOE"
+    category: "tools"
+    tier: 0
+    vanilla-result: true
+    components:
+      attack: 0.5
+      repair-cost: 400.0
+    recipes:
+      - shape: ["mm ", " s ", " s "]
+        keys: {"s": "STICK", "m": "IRON_INGOT"}
+  mat_vanilla_gold_hoe:
+    name: "Золотая мотыга"
+    material: "GOLDEN_HOE"
+    category: "tools"
+    tier: 0
+    vanilla-result: true
+    components:
+      attack: 0.5
+      repair-cost: 200.0
+    recipes:
+      - shape: ["mm ", " s ", " s "]
+        keys: {"s": "STICK", "m": "GOLD_INGOT"}
+  mat_vanilla_diamond_hoe:
+    name: "Алмазная мотыга"
+    material: "DIAMOND_HOE"
+    category: "tools"
+    tier: 0
+    vanilla-result: true
+    components:
+      attack: 0.5
+      repair-cost: 500.0
+    recipes:
+      - shape: ["mm ", " s ", " s "]
+        keys: {"s": "STICK", "m": "DIAMOND"}
+  mat_vanilla_dispenser:
+    name: "Раздатчик"
+    material: "DISPENSER"
+    category: "misc"
+    tier: 0
+    vanilla-result: true
+    recipes:
+      - shape: ["ccc", "cbc", "crc"]
+        keys: {"r": "REDSTONE", "b": "mat_hunting_bow", "c": "COBBLESTONE"}
+  mat_vanilla_tnt:
+    name: "Динамит"
+    material: "TNT"
+    category: "misc"
+    tier: 0
+    vanilla-result: true
+    techs: ["tech_advanced_artillery"]
+    components:
+      allow-block-place: true
+    recipes:
+      - shapeless: {"mat_refined_sulphur": 2, "mat_compacted_sand": 1}
+  mat_vanilla_ender_chest:
+    name: "Эндер-сундук"
+    material: "ENDER_CHEST"
+    category: "misc"
+    tier: 0
+    components:
+      allow-block-place: true
+    recipes:
+      - shape: ["lpl", "pcp", "lpl"]
+        keys: {"p": "mat_tungsten_plate", "l": "mat_artisan_leather", "c": "CHEST"}
+  mat_pond_scum:
+    name: "Тина"
+    material: "GREEN_DYE"
+    category: "fishing_junk"
+    tier: 0
+    trade-value: 0.1
+    components:
+      no-right-click: true
+  mat_tangled_string:
+    name: "Спутанная леска"
+    material: "COBWEB"
+    category: "fishing_junk"
+    tier: 0
+    trade-value: 0.1
+    components:
+      no-right-click: true
+  mat_seaweed:
+    name: "Водоросли"
+    material: "SHORT_GRASS"
+    category: "fishing_junk"
+    tier: 0
+    trade-value: 0.1
+    components:
+      no-right-click: true
+  mat_minnows:
+    name: "Мальки"
+    material: "MELON_SEEDS"
+    category: "fishing_junk"
+    tier: 0
+    trade-value: 0.5
+    components:
+      no-right-click: true
+  mat_tadpole:
+    name: "Головастик"
+    material: "SPIDER_EYE"
+    category: "fishing_junk"
+    tier: 0
+    trade-value: 0.2
+    components:
+      no-right-click: true
+  mat_fish_brown_trout:
+    name: "Кумжа"
+    material: "COD"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_brook_trout:
+    name: "Ручьевая форель"
+    material: "SALMON"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_cutthroat_trout:
+    name: "Форель Кларка"
+    material: "SALMON"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_rainbow_trout:
+    name: "Радужная форель"
+    material: "SALMON"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_atlantic_striped_bass:
+    name: "Полосатый окунь"
+    material: "COOKED_COD"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_pacific_ocean_perch:
+    name: "Тихоокеанский окунь"
+    material: "SALMON"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_acadian_redfish:
+    name: "Морской окунь"
+    material: "TROPICAL_FISH"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_widow_rockfish:
+    name: "Вдовий окунь"
+    material: "COD"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_atlantic_surfclam:
+    name: "Спизула"
+    material: "SUGAR"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_ocean_quahog:
+    name: "Исландская циприна"
+    material: "GUNPOWDER"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_northern_quahog:
+    name: "Меркенария"
+    material: "CLAY_BALL"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_geoduck:
+    name: "Панопея"
+    material: "RABBIT_FOOT"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_atlantic_cod:
+    name: "Атлантическая треска"
+    material: "COOKED_COD"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_pacific_cod:
+    name: "Тихоокеанская треска"
+    material: "SALMON"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_lingcod:
+    name: "Лингкод"
+    material: "COOKED_SALMON"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_sablefish:
+    name: "Угольная рыба"
+    material: "COD"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_arrowtooth_flounder:
+    name: "Стрелозубый палтус"
+    material: "PUFFERFISH"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_summer_flounder:
+    name: "Летняя камбала"
+    material: "PUFFERFISH"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_winter_flounder:
+    name: "Зимняя камбала"
+    material: "PUFFERFISH"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_yellowtail_flounder:
+    name: "Желтохвостая камбала"
+    material: "PUFFERFISH"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_gag_grouper:
+    name: "Групер"
+    material: "SALMON"
+    category: "fish_t1"
+    tier: 1
+    shiny: true
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_red_grouper:
+    name: "Красный групер"
+    material: "TROPICAL_FISH"
+    category: "fish_t2"
+    tier: 2
+    shiny: true
+    trade-value: 10.0
+    components:
+      no-right-click: true
+  mat_fish_black_sea_bass:
+    name: "Чёрный морской окунь"
+    material: "COD"
+    category: "fish_t3"
+    tier: 3
+    shiny: true
+    trade-value: 250.0
+    components:
+      no-right-click: true
+  mat_fish_wreckfish:
+    name: "Полиприон"
+    material: "COOKED_COD"
+    category: "fish_t4"
+    tier: 4
+    shiny: true
+    trade-value: 2500.0
+    components:
+      no-right-click: true
+  mat_fish_fish:
+    name: "Рыба"
+    material: "COD"
+    category: "fish_t1"
+    tier: 1
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_salmon:
+    name: "Лосось"
+    material: "SALMON"
+    category: "fish_t1"
+    tier: 1
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_clownfish:
+    name: "Рыба-клоун"
+    material: "TROPICAL_FISH"
+    category: "fish_t1"
+    tier: 1
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_fish_pufferfish:
+    name: "Иглобрюх"
+    material: "PUFFERFISH"
+    category: "fish_t1"
+    tier: 1
+    trade-value: 5.0
+    components:
+      no-right-click: true
+  mat_mercury_3:
+    name: "T3 Меркурий"
+    material: "ENDER_EYE"
+    category: "t3_materials"
+    tier: 3
+    trade-value: 200.0
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_mercury_bath": 9}
+  # Небесная долина (Мир Боссов): с 20.10 сет и оружие — уровня T2-брони, чтобы на боссов ходили с раннего времени развития.
+  # Скорость брони — как у лёгкого сета Т4 (speed-tier: 4 → +5% за часть), хотя сет теперь Т2.
+  # Исследование — Металлургия (как у стальной брони), материалы — T2 (стальные пластины + хромовый слиток / кусочки стального меча / лук из выдержанной заготовки).
+  mat_sky_helmet:
+    name: "Небесный шлем"
+    material: "NETHERITE_HELMET"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-defense: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+      speed-tier: 4
+    recipes:
+      - shape: ["sss", "scs", "   "]
+        keys: {"s": "mat_steel_plate", "c": "mat_chromium_ingot"}
+  mat_sky_chestplate:
+    name: "Небесный нагрудник"
+    material: "NETHERITE_CHESTPLATE"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-defense: 4.5
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+      speed-tier: 4
+    recipes:
+      - shape: ["scs", "sss", "sss"]
+        keys: {"s": "mat_steel_plate", "c": "mat_chromium_ingot"}
+  mat_sky_leggings:
+    name: "Небесные поножи"
+    material: "NETHERITE_LEGGINGS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-defense: 4.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+      speed-tier: 4
+    recipes:
+      - shape: ["sss", "scs", "s s"]
+        keys: {"s": "mat_steel_plate", "c": "mat_chromium_ingot"}
+  mat_sky_boots:
+    name: "Небесные ботинки"
+    material: "NETHERITE_BOOTS"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-defense: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+      armor-class: "light"
+      speed-tier: 4
+    recipes:
+      - shape: ["   ", "scs", "s s"]
+        keys: {"s": "mat_steel_plate", "c": "mat_chromium_ingot"}
+  mat_sky_sword:
+    name: "Небесный клинок"
+    material: "NETHERITE_SWORD"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-attack: 10.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: [" b ", "cbc", " h "]
+        keys: {"b": "mat_steel_sword_blade", "h": "mat_steel_sword_hilt", "c": "mat_chromium_ingot"}
+  mat_sky_bow:
+    name: "Небесный лук"
+    material: "BOW"
+    category: "gear_t2"
+    tier: 2
+    techs: ["tech_alloys"]
+    components:
+      sky-ranged-attack: 20.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sa ", "scs", "sa "]
+        keys: {"a": "mat_aged_wood_stave", "s": "mat_crafted_string", "c": "mat_chromium_ingot"}
+  mat_settler:
+    name: "Поселенец"
+    material: "IRON_DOOR"
+    category: "special"
+    tier: 0
+    components:
+      found-town: true
+      no-right-click: true
+  # Броня Души (по просьбе владельца — текстура незеритовой брони; ванильную защиту/прочность/отбрасывание незерита снимает ItemRegistry).
+  # (вики «Вооружение»): слитки делаются из формы и осколка души, формы — в Бараках, осколок падает с босса.
+  # +6 сердец за полный сет, постоянная Регенерация I, урон > 3,5 снижается вдвое, потолок урона от игроков (см. SoulArmorListener).
+  # Защита (defense) вики не называет: 6 за часть = 24 за сет (выше вольфрамового Т4 = 18) — Ruffian Lesser (15) такой сет почти не пробивает.
+  # Количество осколков/пластин и стоимость формы вики не называет — значения подобраны по образцу вольфрамовой брони (24 слитка на сет).
+  mat_soul_shard:
+    name: "Осколок души"
+    material: "ECHO_SHARD"
+    category: "t4_materials"
+    tier: 4
+    shiny: true
+    components:
+      no-right-click: true
+  mat_soul_mold:
+    name: "Форма для слитка души"
+    material: "BRICK"
+    category: "t4_materials"
+    tier: 4
+    components:
+      no-right-click: true
+  mat_soul_ingot:
+    name: "Слиток души"
+    material: "NETHERITE_INGOT"
+    category: "t4_materials"
+    tier: 4
+    shiny: true
+    components:
+      no-right-click: true
+    recipes:
+      - shapeless: {"mat_soul_mold": 1, "mat_soul_shard": 1}
+  mat_soul_helmet:
+    name: "Шлем души"
+    material: "NETHERITE_HELMET"
+    category: "gear_t4"
+    tier: 4
+    components:
+      defense: 6.0
+      armor-class: "soul"
+      soul-health: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sss", "s s", "   "]
+        keys: {"s": "mat_soul_ingot"}
+  mat_soul_chestplate:
+    name: "Нагрудник души"
+    material: "NETHERITE_CHESTPLATE"
+    category: "gear_t4"
+    tier: 4
+    components:
+      defense: 6.0
+      armor-class: "soul"
+      soul-health: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["s s", "sss", "sss"]
+        keys: {"s": "mat_soul_ingot"}
+  mat_soul_leggings:
+    name: "Поножи души"
+    material: "NETHERITE_LEGGINGS"
+    category: "gear_t4"
+    tier: 4
+    components:
+      defense: 6.0
+      armor-class: "soul"
+      soul-health: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["sss", "s s", "s s"]
+        keys: {"s": "mat_soul_ingot"}
+  mat_soul_boots:
+    name: "Ботинки души"
+    material: "NETHERITE_BOOTS"
+    category: "gear_t4"
+    tier: 4
+    components:
+      defense: 6.0
+      armor-class: "soul"
+      soul-health: 3.0
+      no-vanilla-durability: true
+      durability-on-death: 0.1
+    recipes:
+      - shape: ["   ", "s s", "s s"]
+        keys: {"s": "mat_soul_ingot"}

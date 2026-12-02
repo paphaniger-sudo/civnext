@@ -1,0 +1,78 @@
+# Предметы CivNext сверх оригинала (вики VimeWorld): юниты, артефакты, компоненты ракет, свитки руин, пчеловодство.
+# Подмешиваются к items.yml при загрузке (tools/gen_items.py их не трогает). Свой plugins/CivNext/items_extra.yml заменяет этот.
+
+items:
+  # ---- юниты Бараков
+  mat_spy:
+    name: "Шпион"
+    material: "SPYGLASS"
+    category: "special"
+    components:
+      spy-unit: true
+      no-right-click: true
+  mat_cannon:
+    name: "Пушка"
+    material: "DISPENSER"
+    category: "special"
+    components:
+      cannon-unit: true
+  mat_prophet:
+    name: "Пророк"
+    material: "TOTEM_OF_UNDYING"
+    category: "special"
+    components:
+      prophet-unit: true
+      no-right-click: true
+
+  # ---- артефакты (вики «Артефакты»); делаются в Бараках при Таверне и изучении
+  mat_art_nanoplast: {name: "Нанопласты", material: "NETHERITE_SCRAP", category: "special", components: {artifact: nanoplast, no-right-click: true}}
+  mat_art_invis_hat: {name: "Шапка-невидимка", material: "LEATHER_HELMET", category: "special", components: {artifact: invis_hat, no-right-click: true}}
+  mat_art_killer_brand: {name: "Клеймо убийцы", material: "WITHER_ROSE", category: "special", components: {artifact: killer_brand, no-right-click: true}}
+  mat_art_rabbit_feet: {name: "Кроличьи лапки", material: "RABBIT_FOOT", category: "special", components: {artifact: rabbit_feet, no-right-click: true}}
+  mat_art_travel_boots: {name: "Сапоги путешествий", material: "LEATHER_BOOTS", category: "special", components: {artifact: travel_boots, no-right-click: true}}
+  mat_art_miner_talisman: {name: "Талисман шахтёра", material: "EMERALD", category: "special", components: {artifact: miner_talisman, no-right-click: true}}
+  mat_art_witch_trick: {name: "Уловка ведьмы", material: "FERMENTED_SPIDER_EYE", category: "special", components: {artifact: witch_trick, no-right-click: true}}
+  mat_art_diver: {name: "Водолаз", material: "TURTLE_HELMET", category: "special", components: {artifact: diver, no-right-click: true}}
+  mat_art_glutton_cache: {name: "Тайник обжоры", material: "BUNDLE", category: "special", components: {artifact: glutton_cache, no-right-click: true}}
+  mat_art_engineer: {name: "Инженер", material: "PISTON", category: "special", components: {artifact: engineer, no-right-click: true}}
+  mat_art_conqueror: {name: "Захватчик", material: "OBSIDIAN", category: "special", components: {artifact: conqueror, no-right-click: true}}
+  mat_art_fortified_tools: {name: "Укреплённые инструменты", material: "ANVIL", category: "special", components: {artifact: fortified_tools, no-right-click: true}}
+  mat_art_archer: {name: "Лучник", material: "SPECTRAL_ARROW", category: "special", components: {artifact: archer, no-right-click: true}}
+  mat_art_dragon_scale: {name: "Чешуя дракона", material: "DRAGON_BREATH", category: "special", components: {artifact: dragon_scale, no-right-click: true}}
+
+  # ---- космос (вики «Космические миссии»); компоненты делаются на Заводе
+  mat_electronics: {name: "Электроника", material: "COMPARATOR", category: "special"}
+  mat_rocket_satellite: {name: "Спутник", material: "BEACON", category: "special", components: {rocket: satellite}}
+  mat_rocket_fuel_tanks: {name: "Топливные баки", material: "CAULDRON", category: "special", components: {rocket: fuel_tanks}}
+  mat_rocket_engines: {name: "Двигатели", material: "BLAST_FURNACE", category: "special", components: {rocket: engines}}
+  mat_rocket_lander: {name: "Посадочный модуль", material: "DAYLIGHT_DETECTOR", category: "special", components: {rocket: lander}}
+  mat_rocket_station: {name: "Орбитальная станция", material: "END_ROD", category: "special", components: {rocket: station}}
+  mat_rocket_habitat: {name: "Жилой модуль", material: "BARREL", category: "special", components: {rocket: habitat}}
+  mat_rocket_reflector: {name: "Солнечный отражатель", material: "GOLD_BLOCK", category: "special", components: {rocket: reflector}}
+  mat_rocket_equipment: {name: "Аппаратура", material: "OBSERVER", category: "special", components: {rocket: equipment}}
+  mat_rocket_sail: {name: "Солнечный парус", material: "WHITE_BANNER", category: "special", components: {rocket: sail}}
+  mat_rocket_provisions: {name: "Провизия", material: "CHEST", category: "special", components: {rocket: provisions}}
+  mat_rocket_warp_core: {name: "Warp-ядро", material: "END_CRYSTAL", category: "special", components: {rocket: warp_core}}
+  mat_rocket_warp_engine: {name: "Warp-двигатель", material: "RESPAWN_ANCHOR", category: "special", components: {rocket: warp_engine}}
+  mat_rocket_gondolas: {name: "Гондолы", material: "MINECART", category: "special", components: {rocket: gondolas}}
+
+  # ---- свитки руин (вики «Руины»)
+  mat_scroll_tech: {name: "Свиток Технологии", material: "PAPER", category: "special", components: {scroll: tech, no-right-click: true}}
+  mat_scroll_bank: {name: "Свиток Банковского дела", material: "PAPER", category: "special", components: {scroll: bank, no-right-click: true}}
+  mat_scroll_settler: {name: "Свиток Поселенца", material: "PAPER", category: "special", components: {scroll: settler, no-right-click: true}}
+  mat_scroll_town: {name: "Свиток Городского дела", material: "PAPER", category: "special", components: {scroll: town, no-right-click: true}}
+  mat_scroll_art: {name: "Свиток Шедевров Искусства", material: "PAPER", category: "special", components: {scroll: art, no-right-click: true}}
+  mat_scroll_build: {name: "Свиток Строительного дела", material: "PAPER", category: "special", components: {scroll: build, no-right-click: true}}
+
+  # ---- пчеловодство (вики «Пчеловодство»)
+  mat_hive_frame:
+    name: "Рамка"
+    material: "OAK_TRAPDOOR"
+    category: "special"
+    recipes:
+      - shape: ["lll", "lwl", "lll"]
+        keys: {"l": "OAK_LEAVES|BIRCH_LEAVES|SPRUCE_LEAVES|JUNGLE_LEAVES|ACACIA_LEAVES|DARK_OAK_LEAVES", "w": "mat_refined_wood"}
+  mat_honey: {name: "Мёд", material: "HONEY_BOTTLE", category: "special"}
+  mat_wax: {name: "Воск", material: "HONEYCOMB", category: "special"}
+  mat_propolis: {name: "Прополис", material: "ORANGE_DYE", category: "special"}
+  mat_pollen: {name: "Пыльца", material: "YELLOW_DYE", category: "special"}

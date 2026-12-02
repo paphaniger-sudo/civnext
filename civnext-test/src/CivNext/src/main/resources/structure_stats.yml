@@ -1,0 +1,118 @@
+# СГЕНЕРИРОВАНО tools/gen_structure_stats.py из карточек построек вики VimeWorld.
+# cost — монет из казны города, upkeep — в сутки, hammers — молоточков на постройку,
+# limit — сколько можно построить (0 — без ограничения) на город/цивилизацию (limit-scope).
+# tech / requires — требуемые технология и здание (русские названия с вики).
+stats:
+  camp: {"cost": 0, "upkeep": 96, "hp": 70, "limit-scope": "town", "size": "2x2"}
+  town_hall: {"cost": 50000, "upkeep": 0, "hammers": 600, "hp": 6, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Для создания нужен Поселенец", "size": "2x2"}
+  capitol: {"cost": 125000, "upkeep": 0, "hammers": 600, "hp": 8, "points": 6000, "limit": 1, "limit-scope": "town", "size": "4x4"}
+  scout_tower: {"cost": 15000, "upkeep": 800, "hammers": 1500, "hp": 500, "points": 3000, "limit": 3, "limit-scope": "town", "tech": "Строительство", "size": "1x1"}
+  arrow_tower: {"cost": 50000, "upkeep": 1500, "hammers": 2500, "hp": 500, "points": 4650, "limit": 6, "limit-scope": "town", "tech": "Артиллерия", "size": "1x1"}
+  cannon_tower: {"cost": 250000, "upkeep": 5000, "hammers": 5000, "hp": 1000, "points": 10000, "limit": 1, "limit-scope": "town", "tech": "Баллистика", "size": "1x1"}
+  tesla_tower: {"cost": 350000, "upkeep": 4500, "hammers": 7500, "hp": 1000, "points": 20000, "limit": 1, "limit-scope": "town", "tech": "Электричество", "size": "1x1"}
+  scout_ship: {"cost": 15000, "upkeep": 800, "hammers": 1500, "hp": 500, "points": 3000, "limit": 3, "limit-scope": "town", "tech": "Строительство", "requires": "Верфь", "size": "2x1"}
+  arrow_ship: {"cost": 50000, "upkeep": 1500, "hammers": 2500, "hp": 250, "points": 4650, "limit": 6, "limit-scope": "town", "tech": "Артиллерия", "requires": "Верфь", "size": "2x1"}
+  cannon_ship: {"cost": 250000, "upkeep": 5000, "hammers": 5000, "hp": 500, "points": 10000, "limit": 1, "limit-scope": "town", "tech": "Баллистика", "requires": "Верфь", "size": "2x1"}
+  tesla_ship: {"cost": 350000, "upkeep": 4500, "hammers": 7500, "hp": 500, "points": 20000, "limit": 1, "limit-scope": "town", "tech": "Электричество", "size": "1x1"}
+  airship: {"cost": 300000, "upkeep": 5000, "hammers": 5500, "hp": 1000, "points": 17500, "limit": 1, "limit-scope": "town", "tech": "Инженерия", "size": "2x1"}
+  military_base: {"cost": 400000, "upkeep": 5000, "hammers": 10000, "hp": 5000, "points": 30000, "limit": 1, "limit-scope": "town", "tech": "Военная наука", "requires": "Лаборатория", "size": "3x3"}
+  military_lab: {"cost": 500000, "upkeep": 15000, "hammers": 50000, "hp": 1000, "points": 40000, "limit": 1, "limit-scope": "town", "tech": "Технология будущего", "requires": "Лаборатория", "size": "2x2"}
+  bank: {"cost": 2250, "upkeep": 100, "hammers": 1200, "hp": 200, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "1x1"}
+  barracks: {"cost": 15000, "upkeep": 1000, "hammers": 1500, "hp": 700, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Арсенал", "size": "2x2"}
+  trommel: {"cost": 5000, "upkeep": 1000, "hammers": 800, "hp": 200, "points": 1500, "limit": 2, "limit-scope": "town", "tech": "Шахты", "size": "1x1"}
+  monument: {"cost": 15000, "upkeep": 1500, "hammers": 2000, "hp": 250, "points": 1500, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "1x1"}
+  cathedral: {"cost": 5000, "upkeep": 500, "hammers": 1000, "hp": 100, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "2x2"}
+  granary: {"cost": 2500, "upkeep": 1500, "hammers": 500, "hp": 500, "points": 2000, "limit": 3, "limit-scope": "town", "tech": "Керамика", "size": "1x1"}
+  arsenal: {"cost": 25000, "upkeep": 1000, "hammers": 2500, "hp": 500, "points": 2000, "limit": 1, "limit-scope": "town", "tech": "Архитектура", "requires": "Бараки", "size": "2x2"}
+  grocer: {"cost": 1500, "upkeep": 150, "hammers": 900, "hp": 200, "points": 2500, "limit": 1, "limit-scope": "town", "tech": "Охота", "size": "1x1"}
+  library: {"cost": 5000, "upkeep": 500, "hammers": 1500, "hp": 250, "points": 5000, "limit": 1, "limit-scope": "town", "tech": "Производительность", "size": "1x1"}
+  shipyard: {"cost": 35000, "upkeep": 1500, "hammers": 2000, "hp": 300, "points": 7000, "limit": 1, "limit-scope": "town", "tech": "Мореплавание", "size": "2x2"}
+  blacksmith: {"cost": 32000, "upkeep": 2000, "hammers": 1500, "hp": 350, "points": 10000, "limit": 4, "limit-scope": "civ", "tech": "Кузница", "size": "1x2"}
+  store: {"cost": 15000, "upkeep": 1500, "hammers": 700, "hp": 300, "points": 2000, "limit": 1, "limit-scope": "town", "tech": "Керамика", "size": "1x1"}
+  lighthouse: {"cost": 50000, "upkeep": 1000, "hammers": 3000, "hp": 500, "points": 5000, "limit": 1, "limit-scope": "town", "tech": "Навигация", "requires": "Верфь", "size": "1x1"}
+  portal: {"cost": 25000, "upkeep": 250, "hammers": 1000, "hp": 200, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Металлургия", "size": "1x1"}
+  temple: {"cost": 32500, "upkeep": 2500, "hammers": 2250, "hp": 250, "points": 4700, "limit": 1, "limit-scope": "town", "tech": "Церковь", "requires": "Церковь", "size": "2x2"}
+  church: {"cost": 15000, "upkeep": 1000, "hammers": 2000, "hp": 250, "points": 2000, "limit": 1, "limit-scope": "town", "tech": "Церковь", "size": "1x2"}
+  stadium: {"cost": 30000, "upkeep": 2000, "hammers": 1000, "hp": 500, "points": 15000, "limit": 1, "limit-scope": "town", "tech": "Налоги", "size": "2x2"}
+  sewer: {"cost": 45000, "upkeep": 650, "hammers": 4500, "hp": 1475, "points": 3670, "limit": 1, "limit-scope": "town", "tech": "Эффективность", "size": "1x1"}
+  hotel: {"cost": 100000, "upkeep": 5000, "hammers": 5000, "hp": 2500, "points": 6000, "limit": 1, "limit-scope": "town", "tech": "Коммерция", "size": "2x2"}
+  market: {"cost": 50000, "upkeep": 1000, "hammers": 2000, "hp": 500, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Деньги", "size": "2x2"}
+  world_market: {"cost": 10000, "upkeep": 1250, "hammers": 2600, "hp": 200, "points": 3500, "limit": 1, "limit-scope": "town", "tech": "Коммерция", "size": "1x1"}
+  wall: {"cost": 100, "upkeep": 300, "hammers": 0, "hp": 15, "points": 50, "limit": 0, "limit-scope": "town", "tech": "Баллистика", "size": "1x6x1"}
+  fortified_wall: {"cost": 500, "upkeep": 1000, "hammers": 0, "hp": 75, "points": 50, "limit": 0, "limit-scope": "town", "tech": "Инженерия", "requires": "Бараки", "size": "3x10x3"}
+  university: {"cost": 25000, "upkeep": 1000, "hammers": 3000, "hp": 500, "points": 8000, "limit": 1, "limit-scope": "town", "tech": "Образование", "size": "1x1"}
+  road_station: {"cost": 175000, "upkeep": 1500, "hammers": 4750, "hp": 1000, "points": 2500, "limit": 1, "limit-scope": "town", "tech": "Машиностроение", "size": "1x2"}
+  gunpowder_workshop: {"cost": 75000, "upkeep": 5000, "hammers": 5000, "hp": 500, "points": 5000, "limit": 1, "limit-scope": "town", "tech": "Инженерия", "size": "1x1"}
+  ore_washer: {"cost": 75000, "upkeep": 1000, "hammers": 2500, "hp": 500, "points": 1500, "limit": 1, "limit-scope": "town", "tech": "Машиностроение", "size": "2x1"}
+  tavern: {"cost": 50000, "upkeep": 15000, "hammers": 3000, "hp": 1000, "points": 16000, "limit": 1, "limit-scope": "town", "tech": "Монополия", "size": "2x2"}
+  shopping_center: {"cost": 125000, "upkeep": 3000, "hammers": 3000, "hp": 2000, "points": 4000, "limit": 1, "limit-scope": "town", "tech": "Монополия", "size": "3x5"}
+  stock_exchange: {"cost": 100000, "upkeep": 1500, "hammers": 7500, "hp": 750, "points": 7500, "limit": 1, "limit-scope": "town", "tech": "Экономика", "size": "1x1"}
+  school: {"cost": 90000, "upkeep": 1500, "hammers": 5000, "hp": 500, "points": 8000, "limit": 1, "limit-scope": "town", "tech": "Научный метод", "requires": "Университет", "size": "1x1"}
+  castle: {"cost": 50000, "upkeep": 5000, "hammers": 2500, "hp": 700, "points": 1500, "limit": 1, "limit-scope": "town", "tech": "Республика", "requires": "Бараки", "size": "2x2"}
+  museum: {"cost": 75000, "upkeep": 1000, "hammers": 3600, "hp": 1000, "points": 8000, "limit": 1, "limit-scope": "town", "tech": "Археология", "size": "2x1"}
+  factory: {"cost": 100000, "upkeep": 15000, "hammers": 15000, "hp": 1000, "points": 5000, "limit": 2, "limit-scope": "civ", "tech": "Инновации", "size": "3x2"}
+  broadcast_tower: {"cost": 200000, "upkeep": 10000, "hammers": 10000, "hp": 1000, "points": 25000, "limit": 1, "limit-scope": "town", "tech": "Радио", "size": "1x1"}
+  theatre: {"cost": 175000, "upkeep": 1000, "hammers": 7500, "hp": 1000, "points": 16000, "limit": 1, "limit-scope": "town", "tech": "Искусство", "size": "2x2"}
+  research_lab: {"cost": 100000, "upkeep": 2000, "hammers": 10000, "hp": 1000, "points": 10000, "limit": 1, "limit-scope": "town", "tech": "Криогеника", "requires": "Школа", "size": "1x1"}
+  farm: {"cost": 2500, "upkeep": 500, "hammers": 800, "hp": 100, "points": 1000, "limit": 0, "limit-scope": "town", "tech": "Фермерство", "size": "1x1"}
+  quarry: {"cost": 10000, "upkeep": 1500, "hammers": 5000, "hp": 100, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Механизмы", "size": "1x1"}
+  cottage: {"cost": 5000, "upkeep": 1000, "hammers": 1400, "hp": 100, "points": 1000, "limit": 0, "limit-scope": "town", "tech": "Архитектура", "size": "1x1"}
+  sawmill: {"cost": 40000, "upkeep": 800, "hammers": 1000, "hp": 500, "points": 2000, "limit": 1, "limit-scope": "town", "tech": "Загонная охота", "size": "1x1"}
+  windmill: {"cost": 25000, "upkeep": 2500, "hammers": 3000, "hp": 350, "points": 5000, "limit-scope": "town", "tech": "Механизмы", "size": "1x1"}
+  mob_grinder: {"cost": 10000, "upkeep": 1500, "hammers": 7500, "hp": 200, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Загонная Охота", "size": "1x1"}
+  apiary: {"cost": 7500, "upkeep": 500, "hammers": 1000, "hp": 300, "points": 2000, "limit-scope": "town", "tech": "Пчеловодство", "size": "1x1"}
+  pasture: {"cost": 2500, "upkeep": 500, "hammers": 1000, "hp": 500, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Охота", "size": "2x2"}
+  fish_hatchery: {"cost": 10000, "upkeep": 5000, "hammers": 5000, "hp": 100, "points": 3000, "limit": 0, "limit-scope": "town", "tech": "Механизмы", "size": "1x1"}
+  fishing_boat: {"cost": 25000, "upkeep": 500, "hammers": 2000, "hp": 500, "points": 3000, "limit": 0, "limit-scope": "town", "tech": "Торговля", "requires": "Верфь", "size": "1x1"}
+  beehive: {"cost": 1500, "upkeep": 500, "hammers": 500, "hp": 100, "points": 250, "limit-scope": "town", "tech": "Пчеловодство", "requires": "Пасека", "size": "1x1"}
+  mine: {"cost": 25000, "upkeep": 1500, "hammers": 900, "hp": 300, "points": 6200, "limit": 0, "limit-scope": "town", "tech": "Производительность", "size": "1x1"}
+  trade_outpost: {"cost": 25000, "upkeep": 500, "hammers": 2000, "hp": 500, "points": 3000, "limit": 0, "limit-scope": "town", "tech": "Торговля", "size": "1x1"}
+  plantation: {"cost": 25000, "upkeep": 1000, "hammers": 1500, "hp": 500, "points": 2000, "limit": 0, "limit-scope": "town", "tech": "Ферментация", "size": "1x1"}
+  ore_mine: {"cost": 50000, "upkeep": 2000, "hammers": 2000, "hp": 500, "points": 4000, "limit": 0, "limit-scope": "town", "tech": "Эффективность", "size": "1x1"}
+  trade_ship: {"cost": 50000, "upkeep": 1000, "hammers": 2000, "hp": 500, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Навигация", "requires": "Верфь", "size": "1x2"}
+  plant: {"cost": 100000, "upkeep": 10000, "hammers": 7500, "hp": 1500, "points": 3550, "limit": 1, "limit-scope": "town", "tech": "Конвейерная сборка", "size": "3x3"}
+  silkworm_farm: {"cost": 35000, "upkeep": 5000, "hammers": 2500, "hp": 800, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Монополия", "size": "1x2"}
+  stone_quarry: {"cost": 250000, "upkeep": 20000, "hammers": 10000, "hp": 1000, "points": 15000, "limit": 1, "limit-scope": "town", "tech": "Машиностроение", "size": "2x2"}
+  oil_rig: {"cost": 250000, "upkeep": 5000, "hammers": 10000, "hp": 500, "points": 5000, "limit": 0, "limit-scope": "town", "tech": "Электричество", "size": "1x1"}
+  nuclear_plant: {"cost": 200000, "upkeep": 35000, "hammers": 35000, "hp": 1500, "points": 10000, "limit": 1, "limit-scope": "town", "tech": "Пластмассы", "size": "4x3"}
+  altar: {"cost": 32500, "upkeep": 2500, "hammers": 2250, "hp": 250, "points": 4700, "limit": 1, "limit-scope": "town", "tech": "Церковь", "requires": "Церковь", "size": "2x2"}
+  floating_gardens: {"cost": 25000, "upkeep": 1000, "hammers": 2500, "hp": 250, "points": 3500, "limit": 1, "limit-scope": "town", "tech": "Ферментация", "size": "2x2"}
+  cafe: {"cost": 35000, "upkeep": 1000, "hammers": 3500, "hp": 200, "points": 2500, "limit": 1, "limit-scope": "town", "tech": "Коммерция", "size": "1x1"}
+  cinema: {"cost": 175000, "upkeep": 1000, "hammers": 7500, "hp": 1000, "points": 16000, "limit": 1, "limit-scope": "town", "tech": "Искусство", "size": "2x2"}
+  academy: {"cost": 25000, "upkeep": 1000, "hammers": 3000, "hp": 500, "points": 8000, "limit": 1, "limit-scope": "town", "tech": "Образование", "size": "1x1"}
+  amphitheatre: {"cost": 30000, "upkeep": 2000, "hammers": 1000, "hp": 500, "points": 15000, "limit": 1, "limit-scope": "town", "tech": "Налоги", "size": "2x2"}
+  tomb: {"cost": 5000, "upkeep": 500, "hammers": 1000, "hp": 100, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "2x2"}
+  mosque: {"cost": 5000, "upkeep": 500, "hammers": 1000, "hp": 100, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "2x2"}
+  fortress: {"cost": 50000, "upkeep": 5000, "hammers": 2500, "hp": 1000, "points": 1500, "limit": 1, "limit-scope": "town", "tech": "Республика", "requires": "Бараки", "size": "2x2"}
+  chateau: {"cost": 50000, "upkeep": 2500, "hammers": 7500, "hp": 500, "points": 8000, "limit": 1, "limit-scope": "town", "tech": "Инженерия", "size": "2x2"}
+  dojo: {"cost": 15000, "upkeep": 1000, "hammers": 1500, "hp": 1000, "points": 3000, "limit": 1, "limit-scope": "town", "tech": "Арсенал", "size": "2x2"}
+  pagoda: {"cost": 5000, "upkeep": 500, "hammers": 1000, "hp": 100, "points": 1000, "limit": 1, "limit-scope": "town", "tech": "Религия", "size": "2x2"}
+  rice_field: {"cost": 2500, "upkeep": 500, "hammers": 800, "hp": 100, "points": 1000, "limit": 0, "limit-scope": "town", "tech": "Фермерство", "size": "1x1"}
+  w_pyramid: {"cost": 750000, "hammers": 450000, "hp": 5000, "points": 190000, "limit": 1, "limit-scope": "town", "tech": "Пирамида Хеопса (Архитектура + Механизмы + Мореплавание)", "size": "4x4"}
+  w_great_library: {"cost": 1000000, "hammers": 480000, "hp": 5000, "points": 220000, "limit": 1, "limit-scope": "town", "tech": "Александрийская библиотека (Инженерия + Алхимия)", "size": "4x4"}
+  w_hanging_gardens: {"cost": 1000000, "hammers": 500000, "hp": 5000, "points": 260000, "limit": 1, "limit-scope": "town", "tech": "Висячие сады (Коммерция + Механизмы)", "size": "4x4"}
+  w_colossus: {"cost": 1000000, "hammers": 600000, "hp": 5000, "points": 190000, "limit": 1, "limit-scope": "town", "tech": "Колосс Родосский (Национализм + Баллистика)", "size": "4x4"}
+  w_notre_dame: {"cost": 1750000, "hammers": 805000, "hp": 5000, "points": 275000, "limit": 1, "limit-scope": "town", "tech": "Нотр-Дам (Строительство + Мировая торговля)", "size": "4x4"}
+  w_chichen_itza: {"cost": 800000, "hammers": 550000, "hp": 5000, "points": 250000, "limit": 1, "limit-scope": "town", "tech": "Чичен-Ица (Все т3 изучения)", "size": "4x4"}
+  w_council_of_eight: {"cost": 7500000, "hammers": 1000000, "hp": 5000, "points": 350000, "limit": 1, "limit-scope": "town", "tech": "Совет Восьми (Электричество)", "size": "4x4"}
+  w_globe_theatre: {"cost": 800000, "hammers": 550000, "hp": 5000, "points": 250000, "limit": 1, "limit-scope": "town", "tech": "Глобус (Театр) (Национализм + Инженерия)", "size": "4x4"}
+  w_great_lighthouse: {"cost": 1000000, "hammers": 600000, "hp": 5000, "points": 250000, "limit": 1, "limit-scope": "town", "tech": "Александрийский Маяк (Инженерия + Экономика)", "size": "4x4"}
+  w_tree_of_life: {"cost": 1000000, "hammers": 650000, "hp": 5000, "points": 275000, "limit": 1, "limit-scope": "town", "tech": "Древо Жизни (Производительность + Загонная охота)", "size": "4x4"}
+  w_ingermanland: {"cost": 1500000, "hammers": 1000000, "hp": 3000, "points": 200000, "limit": 1, "limit-scope": "town", "tech": "Флагман Ингерманланд (Национализм)", "size": "3x6"}
+  w_angkor_wat: {"cost": 1000000, "hammers": 480000, "hp": 5000, "points": 275000, "limit": 1, "limit-scope": "town", "tech": "Ангкор-Ват (Инженерия + Образование)", "size": "5x5"}
+  w_burj_al_arab: {"cost": 1200000, "hammers": 650000, "hp": 5000, "points": 220000, "limit": 1, "limit-scope": "town", "tech": "Бурдж Аль Араб (Искусство)", "requires": "Отель во всех городах", "size": "4x4"}
+  w_world_bank: {"cost": 1500000, "hammers": 1000000, "hp": 5000, "points": 500000, "limit": 1, "limit-scope": "town", "tech": "Всемирный банк (Инновации)", "requires": "Фондовая биржа во всех городах (кроме захваченных) + 10 уровень банка в том городе, где стоит", "size": "4x4"}
+  w_world_university: {"cost": 1500000, "hammers": 600000, "hp": 5000, "points": 365000, "limit": 1, "limit-scope": "town", "tech": "Всемирный Университет (Республика + Биология)", "size": "4x4"}
+  w_himeji_castle: {"cost": 1000000, "hammers": 525000, "hp": 5000, "points": 300000, "limit": 1, "limit-scope": "town", "tech": "Замок Химедзи (Булатная сталь + Инженерия)", "size": "4x4"}
+  w_neuschwanstein: {"cost": 2500000, "hammers": 750000, "hp": 5000, "points": 350000, "limit": 1, "limit-scope": "town", "tech": "Замок Нойшванштайн (Археология)", "requires": "Замок", "size": "9x3"}
+  w_space_shuttle: {"cost": 1000000, "upkeep": 25000, "hammers": 625000, "hp": 5000, "points": 255000, "limit": 1, "limit-scope": "town", "tech": "Космический Шаттл (создается здесь)", "requires": "Завод", "size": "4x3"}
+  w_parthenon: {"cost": 750000, "hammers": 500000, "hp": 5000, "points": 175000, "limit": 1, "limit-scope": "town", "tech": "Парфенон (Церковь + Торговля)", "size": "4x5"}
+  w_statue_of_zeus: {"cost": 600000, "hammers": 400000, "hp": 5000, "points": 350000, "limit": 1, "limit-scope": "town", "tech": "Статуя Зевса (Архитектура + Механизмы + Литьё металлов)", "size": "4x4"}
+  w_statue_of_liberty: {"cost": 2500000, "hammers": 750000, "hp": 5000, "points": 260000, "limit": 1, "limit-scope": "town", "tech": "Статуя свободы (Все т4 изучения)", "size": "4x4"}
+  w_eiffel_tower: {"cost": 1500000, "hammers": 725000, "hp": 5000, "points": 350000, "limit": 1, "limit-scope": "town", "tech": "Эйфелева башня (Радио)", "size": "4x4"}
+  nw_colosseum: {"cost": 500000, "hammers": 250000, "hp": 2500, "points": 225000, "limit": 1, "limit-scope": "town", "tech": "Налоги", "requires": "Арена во всех городах", "size": "6x4"}
+  nw_foundry: {"cost": 750000, "hammers": 500000, "hp": 2500, "points": 150000, "limit": 1, "limit-scope": "town", "tech": "Машиностроение", "requires": "Каменоломня во всех городах", "size": "7x4"}
+  nw_international_port: {"cost": 1250000, "hammers": 650000, "hp": 5000, "points": 200000, "limit": 1, "limit-scope": "town", "tech": "Навигация", "requires": "Маяк во всех городах", "size": "4x4"}
+  nw_national_college: {"cost": 650000, "hammers": 450000, "hp": 2500, "points": 112000, "limit": 1, "limit-scope": "town", "tech": "Производительность", "requires": "Библиотека во всех городах", "size": "4x4"}
+  nw_east_india_company: {"cost": 1000000, "hammers": 650000, "hp": 2500, "points": 135000, "limit": 1, "limit-scope": "town", "tech": "Деньги", "requires": "Рынок во всех городах", "size": "4x4"}
+  nw_hermitage: {"cost": 1000000, "hammers": 600000, "hp": 2500, "points": 125000, "limit": 1, "limit-scope": "town", "tech": "Археология", "requires": "Музей во всех городах", "size": "5x5"}

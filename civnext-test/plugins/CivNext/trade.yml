@@ -1,0 +1,2762 @@
+last-reset: 1792332000000
+cells:
+- world:-3:-10
+- world:3:-2
+- world:3:-3
+- world:3:-4
+- world:3:-5
+- world:3:-1
+- world:3:-6
+- world:3:-7
+- world:3:-8
+- world:3:-9
+- world:3:0
+- world:3:1
+- world:3:2
+- world:3:3
+- world:3:4
+- world:3:5
+- world:3:6
+- world:-8:0
+- world:-6:-7
+- world:3:7
+- world:3:8
+- world:-6:-6
+- world:-6:-5
+- world:-8:2
+- world:3:9
+- world:-6:-4
+- world:-8:1
+- world:-8:4
+- world:-8:3
+- world:-8:6
+- world:-6:-9
+- world:-6:-8
+- world:-8:5
+- world:-8:8
+- world:-8:7
+- world:-8:9
+- world:-6:-3
+- world:-6:-2
+- world:-6:-1
+- world:4:0
+- world:4:1
+- world:4:2
+- world:4:3
+- world:4:4
+- world:4:5
+- world:-7:1
+- world:4:6
+- world:-7:0
+- world:4:7
+- world:4:8
+- world:-7:3
+- world:4:9
+- world:-7:2
+- world:-7:5
+- world:-7:4
+- world:-7:7
+- world:-7:6
+- world:-7:9
+- world:-7:8
+- world:-7:-8
+- world:-7:-7
+- world:-7:-6
+- world:-2:-10
+- world:-7:-5
+- world:-7:-9
+- world:-7:-4
+- world:-7:-3
+- world:-7:-2
+- world:-7:-1
+- world:5:0
+- world:5:1
+- world:5:2
+- world:5:3
+- world:-6:0
+- world:5:4
+- world:5:5
+- world:-6:2
+- world:-6:1
+- world:5:6
+- world:-6:4
+- world:5:7
+- world:5:8
+- world:-6:3
+- world:5:9
+- world:-6:6
+- world:-6:5
+- world:-6:8
+- world:-6:7
+- world:4:-4
+- world:-6:9
+- world:4:-3
+- world:4:-6
+- world:4:-5
+- world:4:-2
+- world:4:-1
+- world:4:-8
+- world:4:-7
+- world:4:-9
+- world:5:-5
+- world:5:-4
+- world:5:-7
+- world:5:-6
+- world:5:-1
+- world:5:-3
+- world:5:-2
+- world:5:-9
+- world:5:-8
+- world:6:0
+- world:6:1
+- world:-5:1
+- world:6:2
+- world:-5:0
+- world:6:3
+- world:-5:3
+- world:6:4
+- world:-5:2
+- world:6:5
+- world:-5:5
+- world:6:6
+- world:-5:4
+- world:6:7
+- world:-5:7
+- world:6:8
+- world:-8:-6
+- world:-5:6
+- world:-8:-7
+- world:6:9
+- world:-8:-8
+- world:-5:9
+- world:-8:-9
+- world:-5:8
+- world:-8:-2
+- world:-8:-3
+- world:-8:-4
+- world:-8:-5
+- world:-8:-1
+- world:-3:-9
+- world:-3:-2
+- world:-3:-1
+- world:-3:-4
+- world:-3:-3
+- world:-3:-6
+- world:-3:-5
+- world:1:-10
+- world:-3:-8
+- world:-3:-7
+- world:-1:-10
+- world:0:-2
+- world:0:-1
+- world:0:-6
+- world:0:-5
+- world:0:-4
+- world:0:-3
+- world:0:-9
+- world:0:-8
+- world:0:-7
+- world:1:-3
+- world:1:-2
+- world:8:-10
+- world:1:-1
+- world:1:-7
+- world:1:-6
+- world:1:-5
+- world:1:-4
+- world:1:-9
+- world:1:-8
+- world:0:2
+- world:0:3
+- world:0:4
+- world:0:5
+- world:0:6
+- world:0:7
+- world:0:8
+- world:0:9
+- world:-4:-4
+- world:-4:-5
+- world:-4:-2
+- world:-4:-3
+- world:-4:-8
+- world:-4:-9
+- world:-4:-6
+- world:-4:-7
+- world:-4:-1
+- world:0:0
+- world:0:1
+- world:1:1
+- world:1:2
+- world:1:3
+- world:1:4
+- world:1:5
+- world:9:-10
+- world:1:6
+- world:1:7
+- world:1:8
+- world:1:9
+- world:-10:-1
+- world:-10:-5
+- world:-10:-6
+- world:-10:-3
+- world:-10:-4
+- world:-10:-9
+- world:-10:-7
+- world:-10:-8
+- world:-5:-5
+- world:-5:-6
+- world:-5:-3
+- world:-5:-4
+- world:-5:-9
+- world:-8:-10
+- world:-5:-7
+- world:-5:-8
+- world:-5:-1
+- world:-5:-2
+- world:1:0
+- world:-10:-10
+- world:2:0
+- world:2:1
+- world:2:2
+- world:2:3
+- world:2:4
+- world:2:5
+- world:2:6
+- world:2:7
+- world:2:8
+- world:2:9
+- world:-9:1
+- world:-9:0
+- world:-9:3
+- world:-9:2
+- world:-9:5
+- world:-9:4
+- world:-9:7
+- world:2:-1
+- world:-9:6
+- world:2:-2
+- world:-9:9
+- world:2:-3
+- world:-9:8
+- world:2:-4
+- world:2:-9
+- world:2:-5
+- world:2:-6
+- world:2:-7
+- world:2:-8
+- world:8:-1
+- world:8:-2
+- world:3:-10
+- world:8:-9
+- world:8:-7
+- world:8:-8
+- world:8:-5
+- world:8:-6
+- world:8:-3
+- world:8:-4
+- world:-1:-8
+- world:-1:-7
+- world:-10:0
+- world:-1:-9
+- world:-10:2
+- world:-10:3
+- world:-10:4
+- world:-10:5
+- world:9:-3
+- world:9:-2
+- world:-1:-2
+- world:-1:-1
+- world:-1:-4
+- world:-1:-3
+- world:-1:-6
+- world:-1:-5
+- world:9:-8
+- world:9:-7
+- world:9:-6
+- world:9:-4
+- world:-10:6
+- world:-10:7
+- world:-7:-10
+- world:-2:-9
+- world:-2:-8
+- world:-2:-1
+- world:-2:-3
+- world:-2:-2
+- world:-2:-5
+- world:-2:-4
+- world:-2:-7
+- world:-2:-6
+- world:2:-10
+- world:-6:-10
+- world:-5:-10
+- world:-4:0
+- world:7:0
+- world:-4:2
+- world:7:1
+- world:-4:1
+- world:7:2
+- world:-4:4
+- world:7:3
+- world:-4:3
+- world:7:4
+- world:7:5
+- world:-4:6
+- world:-4:5
+- world:7:6
+- world:7:7
+- world:-4:8
+- world:-4:7
+- world:7:8
+- world:7:9
+- world:-4:9
+- world:-9:-7
+- world:-9:-8
+- world:-9:-9
+- world:-9:-3
+- world:-9:-4
+- world:-9:-5
+- world:-9:-6
+- world:-9:-1
+- world:-9:-2
+- world:-3:1
+- world:-3:0
+- world:8:0
+- world:-3:3
+- world:8:1
+- world:-3:2
+- world:8:2
+- world:-3:5
+- world:8:3
+- world:-3:4
+- world:-3:7
+- world:8:4
+- world:8:5
+- world:-3:6
+- world:8:6
+- world:-3:9
+- world:8:7
+- world:-3:8
+- world:8:8
+- world:8:9
+- world:6:-7
+- world:6:-8
+- world:6:-5
+- world:6:-6
+- world:6:-3
+- world:6:-4
+- world:6:-1
+- world:6:-2
+- world:6:-9
+- world:7:-1
+- world:7:-8
+- world:-4:-10
+- world:7:-9
+- world:7:-6
+- world:7:-7
+- world:7:-4
+- world:7:-5
+- world:7:-2
+- world:7:-3
+- world:-2:0
+- world:-2:2
+- world:-2:1
+- world:-2:4
+- world:9:0
+- world:-2:3
+- world:9:1
+- world:-2:6
+- world:9:2
+- world:-2:5
+- world:-2:8
+- world:-2:7
+- world:9:4
+- world:9:5
+- world:-2:9
+- world:9:6
+- world:9:7
+- world:9:8
+- world:5:-10
+- world:-1:1
+- world:-1:0
+- world:-1:3
+- world:-1:2
+- world:-1:5
+- world:-1:4
+- world:-1:7
+- world:-1:6
+- world:-1:9
+- world:-1:8
+points:
+  p1_-34_2416:
+    world: world
+    x: -34
+    y: 66
+    z: 2416
+    res: guarana
+    holder: post
+  p2_-2423_1073:
+    world: world
+    x: -2423
+    y: 96
+    z: 1073
+    res: saltpeter
+    holder: post
+  p3_-1087_-2442:
+    world: world
+    x: -1087
+    y: 90
+    z: -2442
+    res: coal
+    holder: post
+  p4_1136_-2444:
+    world: world
+    x: 1136
+    y: 63
+    z: -2444
+    res: sea_oil
+    holder: post
+  p5_2436_-2091:
+    world: world
+    x: 2436
+    y: 63
+    z: -2091
+    res: pearls
+    holder: post
+  p6_2442_-1703:
+    world: world
+    x: 2442
+    y: 63
+    z: -1703
+    res: sea_oil
+    holder: post
+  p7_2407_2461:
+    world: world
+    x: 2407
+    y: 63
+    z: 2461
+    res: sea_salt
+    holder: post
+  p8_-1548_-2477:
+    world: world
+    x: -1548
+    y: 63
+    z: -2477
+    res: tuna
+    holder: post
+  p9_1431_-2465:
+    world: world
+    x: 1431
+    y: 63
+    z: -2465
+    res: natural_gas
+    holder: post
+  p10_2477_1791:
+    world: world
+    x: 2477
+    y: 66
+    z: 1791
+    res: cocoa
+    holder: post
+  p11_-825_2478:
+    world: world
+    x: -825
+    y: 64
+    z: 2478
+    res: dyes
+    holder: post
+  p12_-1379_2479:
+    world: world
+    x: -1379
+    y: 82
+    z: 2479
+    res: berries
+    holder: post
+  p13_2486_-921:
+    world: world
+    x: 2486
+    y: 63
+    z: -921
+    res: sea_oil
+    holder: post
+  p14_2509_-2351:
+    world: world
+    x: 2509
+    y: 63
+    z: -2351
+    res: shrimp
+    holder: post
+  p15_-1120_2499:
+    world: world
+    x: -1120
+    y: 75
+    z: 2499
+    res: herbs
+    holder: post
+  p16_-2514_-1122:
+    world: world
+    x: -2514
+    y: 63
+    z: -1122
+    res: cloves
+    holder: post
+  p17_-552_2514:
+    world: world
+    x: -552
+    y: 111
+    z: 2514
+    res: jade
+    holder: post
+  p18_2584_-2288:
+    world: world
+    x: 2584
+    y: 63
+    z: -2288
+    res: sea_salt
+    holder: post
+  p19_-2028_2587:
+    world: world
+    x: -2028
+    y: 70
+    z: 2587
+    res: coal
+    holder: post
+  p20_-2597_1345:
+    world: world
+    x: -2597
+    y: 67
+    z: 1345
+    res: buckwheat
+    holder: post
+  p21_-2314_-2623:
+    world: world
+    x: -2314
+    y: 63
+    z: -2623
+    res: salmon
+    holder: post
+  p22_2610_2034:
+    world: world
+    x: 2610
+    y: 63
+    z: 2034
+    res: herbs
+    holder: post
+  p23_1324_2617:
+    world: world
+    x: 1324
+    y: 63
+    z: 2617
+    res: tuna
+    holder: post
+  p24_-2380_2609:
+    world: world
+    x: -2380
+    y: 72
+    z: 2609
+    res: corn
+    holder: post
+  p25_-2618_60:
+    world: world
+    x: -2618
+    y: 56
+    z: 60
+    res: crabs
+    holder: post
+  p26_372_-2631:
+    world: world
+    x: 372
+    y: 63
+    z: -2631
+    res: crabs
+    holder: post
+  p27_2628_2456:
+    world: world
+    x: 2628
+    y: 93
+    z: 2456
+    res: coffee
+    holder: post
+  p28_-1762_2630:
+    world: world
+    x: -1762
+    y: 64
+    z: 2630
+    res: tea
+    holder: post
+  p29_-2019_-2644:
+    world: world
+    x: -2019
+    y: 63
+    z: -2644
+    res: sea_salt
+    holder: post
+  p30_2653_83:
+    world: world
+    x: 2653
+    y: 96
+    z: 83
+    res: peat
+    holder: post
+  p31_-176_-144:
+    world: world
+    x: -176
+    y: 63
+    z: -144
+    res: tuna
+    holder: post
+  p32_-88_-393:
+    world: world
+    x: -88
+    y: 70
+    z: -393
+    res: silver
+    holder: post
+  p33_28_-382:
+    world: world
+    x: 28
+    y: 63
+    z: -382
+    res: salmon
+    holder: post
+  p34_-83_2645:
+    world: world
+    x: -83
+    y: 69
+    z: 2645
+    res: guarana
+    holder: post
+  p35_-2664_-1499:
+    world: world
+    x: -2664
+    y: 139
+    z: -1499
+    res: buckwheat
+    holder: post
+  p36_201_-2667:
+    world: world
+    x: 201
+    y: 79
+    z: -2667
+    res: copper
+    holder: post
+  p37_2659_-2163:
+    world: world
+    x: 2659
+    y: 63
+    z: -2163
+    res: whales
+    holder: post
+  p38_2668_-1710:
+    world: world
+    x: 2668
+    y: 73
+    z: -1710
+    res: poison_ivy
+    holder: post
+  p39_2659_1028:
+    world: world
+    x: 2659
+    y: 63
+    z: 1028
+    res: pearls
+    holder: post
+  p40_-2672_2020:
+    world: world
+    x: -2672
+    y: 78
+    z: 2020
+    res: cocoa
+    holder: post
+  p41_-2669_922:
+    world: world
+    x: -2669
+    y: 103
+    z: 922
+    res: limestone
+    holder: post
+  p42_-2610_-2678:
+    world: world
+    x: -2610
+    y: 96
+    z: -2678
+    res: peat
+    holder: post
+  p43_2683_-1200:
+    world: world
+    x: 2683
+    y: 63
+    z: -1200
+    res: tuna
+    holder: post
+  p44_2674_1512:
+    world: world
+    x: 2674
+    y: 70
+    z: 1512
+    res: wine
+    holder: post
+  p45_2329_2678:
+    world: world
+    x: 2329
+    y: 67
+    z: 2678
+    res: copper
+    holder: post
+  p46_-2677_2311:
+    world: world
+    x: -2677
+    y: 63
+    z: 2311
+    res: whales
+    holder: post
+  p47_-2673_1214:
+    world: world
+    x: -2673
+    y: 91
+    z: 1214
+    res: poison_ivy
+    holder: post
+  p48_-2697_-46:
+    world: world
+    x: -2697
+    y: 92
+    z: -46
+    res: sugar
+    holder: post
+  p49_-2693_-610:
+    world: world
+    x: -2693
+    y: 63
+    z: -610
+    res: natural_gas
+    holder: post
+  p50_-1097_-2691:
+    world: world
+    x: -1097
+    y: 89
+    z: -2691
+    res: copper
+    holder: post
+  p51_1842_-2689:
+    world: world
+    x: 1842
+    y: 65
+    z: -2689
+    res: porcelain
+    holder: post
+  p52_2099_-2691:
+    world: world
+    x: 2099
+    y: 63
+    z: -2691
+    res: grapes
+    holder: post
+  p53_2698_1786:
+    world: world
+    x: 2698
+    y: 74
+    z: 1786
+    res: porcelain
+    holder: post
+  p54_-106_-814:
+    world: world
+    x: -106
+    y: 63
+    z: -814
+    res: shrimp
+    holder: post
+  p55_1106_2697:
+    world: world
+    x: 1106
+    y: 63
+    z: 2697
+    res: pearls
+    holder: post
+  p56_849_2699:
+    world: world
+    x: 849
+    y: 82
+    z: 2699
+    res: saltpeter
+    holder: post
+  p57_-2598_2689:
+    world: world
+    x: -2598
+    y: 64
+    z: 2689
+    res: oil
+    holder: post
+  p58_-2717_-884:
+    world: world
+    x: -2717
+    y: 63
+    z: -884
+    res: saltpeter
+    holder: post
+  p59_-1499_-2706:
+    world: world
+    x: -1499
+    y: 98
+    z: -2706
+    res: coal
+    holder: post
+  p60_505_2704:
+    world: world
+    x: 505
+    y: 104
+    z: 2704
+    res: oil
+    holder: post
+  p61_819_-2729:
+    world: world
+    x: 819
+    y: 86
+    z: -2729
+    res: cotton
+    holder: post
+  p62_-2738_-2168:
+    world: world
+    x: -2738
+    y: 63
+    z: -2168
+    res: tobacco
+    holder: post
+  p63_-2749_-2290:
+    world: world
+    x: -2749
+    y: 64
+    z: -2290
+    res: hemlock
+    holder: post
+  p64_-1746_-2752:
+    world: world
+    x: -1746
+    y: 82
+    z: -2752
+    res: olives
+    holder: post
+  p65_-747_-2751:
+    world: world
+    x: -747
+    y: 85
+    z: -2751
+    res: grapes
+    holder: post
+  p66_-352_-2748:
+    world: world
+    x: -352
+    y: 63
+    z: -2748
+    res: royal_jelly
+    holder: post
+  p67_2129_2737:
+    world: world
+    x: 2129
+    y: 63
+    z: 2737
+    res: crabs
+    holder: post
+  p68_-600_-1488:
+    world: world
+    x: -600
+    y: 105
+    z: -1488
+    res: wax
+    holder: post
+  p69_-394_-1704:
+    world: world
+    x: -394
+    y: 110
+    z: -1704
+    res: oranges
+    holder: post
+  p70_-368_2762:
+    world: world
+    x: -368
+    y: 63
+    z: 2762
+    res: crabs
+    holder: post
+  p71_-695_2763:
+    world: world
+    x: -695
+    y: 64
+    z: 2763
+    res: limestone
+    holder: post
+  p72_-1361_2757:
+    world: world
+    x: -1361
+    y: 73
+    z: 2757
+    res: copper
+    holder: post
+  p73_-196_-2774:
+    world: world
+    x: -196
+    y: 64
+    z: -2774
+    res: copper
+    holder: post
+  p74_1499_-2778:
+    world: world
+    x: 1499
+    y: 73
+    z: -2778
+    res: grapes
+    holder: post
+  p75_2491_-2772:
+    world: world
+    x: 2491
+    y: 75
+    z: -2772
+    res: silver
+    holder: post
+  p76_-422_-2078:
+    world: world
+    x: -422
+    y: 72
+    z: -2078
+    res: coal
+    holder: post
+  p77_1735_2797:
+    world: world
+    x: 1735
+    y: 63
+    z: 2797
+    res: diamond
+    holder: post
+  p78_223_2796:
+    world: world
+    x: 223
+    y: 76
+    z: 2796
+    res: natural_gas
+    holder: post
+  p79_-616_-2423:
+    world: world
+    x: -616
+    y: 72
+    z: -2423
+    res: silver
+    holder: post
+  p80_2831_-363:
+    world: world
+    x: 2831
+    y: 70
+    z: -363
+    res: tea
+    holder: post
+  p81_-679_-2920:
+    world: world
+    x: -679
+    y: 71
+    z: -2920
+    res: truffles
+    holder: post
+  p82_-2848_-1891:
+    world: world
+    x: -2848
+    y: 67
+    z: -1891
+    res: buckwheat
+    holder: post
+  p83_2832_2625:
+    world: world
+    x: 2832
+    y: 64
+    z: 2625
+    res: diamond
+    holder: post
+  p84_2852_922:
+    world: world
+    x: 2852
+    y: 63
+    z: 922
+    res: shrimp
+    holder: post
+  p85_2909_-1759:
+    world: world
+    x: 2909
+    y: 63
+    z: -1759
+    res: salmon
+    holder: post
+  p86_2918_-2440:
+    world: world
+    x: 2918
+    y: 63
+    z: -2440
+    res: tuna
+    holder: post
+  p87_2915_-920:
+    world: world
+    x: 2915
+    y: 68
+    z: -920
+    res: aluminum
+    holder: post
+  p88_2927_1347:
+    world: world
+    x: 2927
+    y: 73
+    z: 1347
+    res: wine
+    holder: post
+  p89_1791_2917:
+    world: world
+    x: 1791
+    y: 63
+    z: 2917
+    res: natural_gas
+    holder: post
+  p90_-478_2912:
+    world: world
+    x: -478
+    y: 67
+    z: 2912
+    res: uranium
+    holder: post
+  p91_2942_-2939:
+    world: world
+    x: 2942
+    y: 58
+    z: -2939
+    res: horses
+    holder: post
+  p92_2933_-499:
+    world: world
+    x: 2933
+    y: 63
+    z: -499
+    res: coal
+    holder: post
+  p93_-2938_2446:
+    world: world
+    x: -2938
+    y: 63
+    z: 2446
+    res: saltpeter
+    holder: post
+  p94_-2948_-1694:
+    world: world
+    x: -2948
+    y: 93
+    z: -1694
+    res: guarana
+    holder: post
+  p95_-2953_-2179:
+    world: world
+    x: -2953
+    y: 86
+    z: -2179
+    res: silk
+    holder: post
+  p96_-2950_-2922:
+    world: world
+    x: -2950
+    y: 101
+    z: -2922
+    res: frankincense
+    holder: post
+  p97_241_2945:
+    world: world
+    x: 241
+    y: 94
+    z: 2945
+    res: peat
+    holder: post
+  p98_-2953_1999:
+    world: world
+    x: -2953
+    y: 63
+    z: 1999
+    res: pearls
+    holder: post
+  p99_-2957_746:
+    world: world
+    x: -2957
+    y: 86
+    z: 746
+    res: titanium
+    holder: post
+  p100_2972_369:
+    world: world
+    x: 2972
+    y: 63
+    z: 369
+    res: tuna
+    holder: post
+  p101_2972_2401:
+    world: world
+    x: 2972
+    y: 63
+    z: 2401
+    res: crabs
+    holder: post
+  p102_1518_2962:
+    world: world
+    x: 1518
+    y: 63
+    z: 2962
+    res: natural_gas
+    holder: post
+  p103_-1696_2975:
+    world: world
+    x: -1696
+    y: 67
+    z: 2975
+    res: wine
+    holder: post
+  p104_-2963_1878:
+    world: world
+    x: -2963
+    y: 63
+    z: 1878
+    res: shrimp
+    holder: post
+  p105_-2969_1490:
+    world: world
+    x: -2969
+    y: 64
+    z: 1490
+    res: cocoa
+    holder: post
+  p106_-2968_145:
+    world: world
+    x: -2968
+    y: 63
+    z: 145
+    res: pearls
+    holder: post
+  p107_-2984_-752:
+    world: world
+    x: -2984
+    y: 68
+    z: -752
+    res: corn
+    holder: post
+  p108_2986_76:
+    world: world
+    x: 2986
+    y: 72
+    z: 76
+    res: porcelain
+    holder: post
+  p109_2977_757:
+    world: world
+    x: 2977
+    y: 65
+    z: 757
+    res: diamond
+    holder: post
+  p110_2977_2789:
+    world: world
+    x: 2977
+    y: 63
+    z: 2789
+    res: dyes
+    holder: post
+  p111_-2265_-3001:
+    world: world
+    x: -2265
+    y: 71
+    z: -3001
+    res: truffles
+    holder: post
+  p112_2996_1629:
+    world: world
+    x: 2996
+    y: 63
+    z: 1629
+    res: tuna
+    holder: post
+  p113_-2519_2997:
+    world: world
+    x: -2519
+    y: 63
+    z: 2997
+    res: shrimp
+    holder: post
+  p114_-870_-2309:
+    world: world
+    x: -870
+    y: 74
+    z: -2309
+    res: jade
+    holder: post
+  p115_-543_-199:
+    world: world
+    x: -543
+    y: 125
+    z: -199
+    res: spice
+    holder: post
+  p116_-561_-348:
+    world: world
+    x: -561
+    y: 100
+    z: -348
+    res: uranium
+    holder: post
+  p117_-877_-191:
+    world: world
+    x: -877
+    y: 88
+    z: -191
+    res: titanium
+    holder: post
+  p118_-487_50:
+    world: world
+    x: -487
+    y: 131
+    z: 50
+    res: truffles
+    holder: post
+  p119_-686_50:
+    world: world
+    x: -686
+    y: 75
+    z: 50
+    res: leather
+    holder: post
+  p120_-796_-1640:
+    world: world
+    x: -796
+    y: 99
+    z: -1640
+    res: uranium
+    holder: post
+  p121_-875_-2018:
+    world: world
+    x: -875
+    y: 69
+    z: -2018
+    res: incense
+    holder: post
+  p122_-1069_-2020:
+    world: world
+    x: -1069
+    y: 80
+    z: -2020
+    res: oil
+    holder: post
+  p123_-1131_-1718:
+    world: world
+    x: -1131
+    y: 63
+    z: -1718
+    res: salmon
+    holder: post
+  p124_-1327_-1887:
+    world: world
+    x: -1327
+    y: 70
+    z: -1887
+    res: natural_gas
+    holder: post
+  p125_-1521_-2104:
+    world: world
+    x: -1521
+    y: 63
+    z: -2104
+    res: sea_salt
+    holder: post
+  p126_-1816_-2082:
+    world: world
+    x: -1816
+    y: 68
+    z: -2082
+    res: wine
+    holder: post
+  p127_-1834_-2359:
+    world: world
+    x: -1834
+    y: 85
+    z: -2359
+    res: cloves
+    holder: post
+  p128_-2091_-2077:
+    world: world
+    x: -2091
+    y: 63
+    z: -2077
+    res: wax
+    holder: post
+  p129_-2160_-2359:
+    world: world
+    x: -2160
+    y: 62
+    z: -2359
+    res: silver
+    holder: post
+  p130_-139_113:
+    world: world
+    x: -139
+    y: 63
+    z: 113
+    res: crabs
+    holder: post
+  p131_230_-234:
+    world: world
+    x: 230
+    y: 63
+    z: -234
+    res: tuna
+    holder: post
+  p132_181_288:
+    world: world
+    x: 181
+    y: 63
+    z: 288
+    res: crabs
+    holder: post
+  p133_130_581:
+    world: world
+    x: 130
+    y: 63
+    z: 581
+    res: pearls
+    holder: post
+  p134_554_-541:
+    world: world
+    x: 554
+    y: 63
+    z: -541
+    res: sea_salt
+    holder: post
+  p135_-461_547:
+    world: world
+    x: -461
+    y: 63
+    z: 547
+    res: shrimp
+    holder: post
+  p136_562_123:
+    world: world
+    x: 562
+    y: 63
+    z: 123
+    res: natural_gas
+    holder: post
+  p137_52_925:
+    world: world
+    x: 52
+    y: 64
+    z: 925
+    res: diamond
+    holder: post
+  p138_546_-722:
+    world: world
+    x: 546
+    y: 63
+    z: -722
+    res: salmon
+    holder: post
+  p139_-727_504:
+    world: world
+    x: -727
+    y: 80
+    z: 504
+    res: herbs
+    holder: post
+  p140_736_-97:
+    world: world
+    x: 736
+    y: 63
+    z: -97
+    res: whales
+    holder: post
+  p141_-754_-777:
+    world: world
+    x: -754
+    y: 68
+    z: -777
+    res: cocoa
+    holder: post
+  p142_111_-771:
+    world: world
+    x: 111
+    y: 63
+    z: -771
+    res: salmon
+    holder: post
+  p143_-539_892:
+    world: world
+    x: -539
+    y: 63
+    z: 892
+    res: crystal
+    holder: post
+  p144_804_-537:
+    world: world
+    x: 804
+    y: 63
+    z: -537
+    res: salmon
+    holder: post
+  p145_-875_796:
+    world: world
+    x: -875
+    y: 63
+    z: 796
+    res: crabs
+    holder: post
+  p146_873_-722:
+    world: world
+    x: 873
+    y: 63
+    z: -722
+    res: pearls
+    holder: post
+  p147_869_375:
+    world: world
+    x: 869
+    y: 63
+    z: 375
+    res: natural_gas
+    holder: post
+  p148_-367_-895:
+    world: world
+    x: -367
+    y: 71
+    z: -895
+    res: silver
+    holder: post
+  p149_887_796:
+    world: world
+    x: 887
+    y: 63
+    z: 796
+    res: sea_oil
+    holder: post
+  p150_898_53:
+    world: world
+    x: 898
+    y: 63
+    z: 53
+    res: tuna
+    holder: post
+  p151_611_929:
+    world: world
+    x: 611
+    y: 65
+    z: 929
+    res: corn
+    holder: post
+  p152_985_100:
+    world: world
+    x: 985
+    y: 63
+    z: 100
+    res: sea_salt
+    holder: post
+  p153_-1009_452:
+    world: world
+    x: -1009
+    y: 69
+    z: 452
+    res: grapes
+    holder: post
+  p154_-1033_-936:
+    world: world
+    x: -1033
+    y: 63
+    z: -936
+    res: tuna
+    holder: post
+  p155_-772_-1055:
+    world: world
+    x: -772
+    y: 79
+    z: -1055
+    res: royal_jelly
+    holder: post
+  p156_231_-1435:
+    world: world
+    x: 231
+    y: 71
+    z: -1435
+    res: frankincense
+    holder: post
+  p157_472_1045:
+    world: world
+    x: 472
+    y: 59
+    z: 1045
+    res: oranges
+    holder: post
+  p158_-1098_250:
+    world: world
+    x: -1098
+    y: 63
+    z: 250
+    res: crabs
+    holder: post
+  p159_1105_-225:
+    world: world
+    x: 1105
+    y: 63
+    z: -225
+    res: tuna
+    holder: post
+  p160_1124_701:
+    world: world
+    x: 1124
+    y: 63
+    z: 701
+    res: whales
+    holder: post
+  p161_-1039_-1149:
+    world: world
+    x: -1039
+    y: 63
+    z: -1149
+    res: crabs
+    holder: post
+  p162_-367_1137:
+    world: world
+    x: -367
+    y: 63
+    z: 1137
+    res: crabs
+    holder: post
+  p163_-1148_840:
+    world: world
+    x: -1148
+    y: 80
+    z: 840
+    res: silk
+    holder: post
+  p164_249_-1158:
+    world: world
+    x: 249
+    y: 63
+    z: -1158
+    res: leather
+    holder: post
+  p165_1089_-1160:
+    world: world
+    x: 1089
+    y: 67
+    z: -1160
+    res: saltpeter
+    holder: post
+  p166_214_1159:
+    world: world
+    x: 214
+    y: 63
+    z: 1159
+    res: natural_gas
+    holder: post
+  p167_-1172_-420:
+    world: world
+    x: -1172
+    y: 63
+    z: -420
+    res: natural_gas
+    holder: post
+  p168_1183_-569:
+    world: world
+    x: 1183
+    y: 63
+    z: -569
+    res: whales
+    holder: post
+  p169_1179_445:
+    world: world
+    x: 1179
+    y: 63
+    z: 445
+    res: tuna
+    holder: post
+  p170_-796_1174:
+    world: world
+    x: -796
+    y: 64
+    z: 1174
+    res: cotton
+    holder: post
+  p171_-1053_1176:
+    world: world
+    x: -1053
+    y: 67
+    z: 1176
+    res: silver
+    holder: post
+  p172_480_-1211:
+    world: world
+    x: 480
+    y: 69
+    z: -1211
+    res: limestone
+    holder: post
+  p173_-1231_-266:
+    world: world
+    x: -1231
+    y: 63
+    z: -266
+    res: shrimp
+    holder: post
+  p174_-436_-1231:
+    world: world
+    x: -436
+    y: 63
+    z: -1231
+    res: horses
+    holder: post
+  p175_688_-1243:
+    world: world
+    x: 688
+    y: 64
+    z: -1243
+    res: crystal
+    holder: post
+  p176_691_1237:
+    world: world
+    x: 691
+    y: 66
+    z: 1237
+    res: rice
+    holder: post
+  p177_1248_1120:
+    world: world
+    x: 1248
+    y: 73
+    z: 1120
+    res: corn
+    holder: post
+  p178_452_-1312:
+    world: world
+    x: 452
+    y: 64
+    z: -1312
+    res: ivory
+    holder: post
+  p179_-1346_-148:
+    world: world
+    x: -1346
+    y: 63
+    z: -148
+    res: sea_oil
+    holder: post
+  p180_-848_-1367:
+    world: world
+    x: -848
+    y: 63
+    z: -1367
+    res: pearls
+    holder: post
+  p181_670_-1392:
+    world: world
+    x: 670
+    y: 66
+    z: -1392
+    res: peat
+    holder: post
+  p182_709_1386:
+    world: world
+    x: 709
+    y: 63
+    z: 1386
+    res: sea_salt
+    holder: post
+  p183_-925_1386:
+    world: world
+    x: -925
+    y: 64
+    z: 1386
+    res: frankincense
+    holder: post
+  p184_-1425_-526:
+    world: world
+    x: -1425
+    y: 63
+    z: -526
+    res: natural_gas
+    holder: post
+  p185_-1440_-738:
+    world: world
+    x: -1440
+    y: 64
+    z: -738
+    res: cocoa
+    holder: post
+  p186_-1367_-1433:
+    world: world
+    x: -1367
+    y: 17
+    z: -1433
+    res: grapes
+    holder: post
+  p187_1436_-463:
+    world: world
+    x: 1436
+    y: 63
+    z: -463
+    res: whales
+    holder: post
+  p188_483_1439:
+    world: world
+    x: 483
+    y: 64
+    z: 1439
+    res: cocoa
+    holder: post
+  p189_984_1445:
+    world: world
+    x: 984
+    y: 65
+    z: 1445
+    res: ivory
+    holder: post
+  p190_-1447_1380:
+    world: world
+    x: -1447
+    y: 71
+    z: 1380
+    res: grapes
+    holder: post
+  p191_-1455_1198:
+    world: world
+    x: -1455
+    y: 63
+    z: 1198
+    res: salmon
+    holder: post
+  p192_1462_-1029:
+    world: world
+    x: 1462
+    y: 63
+    z: -1029
+    res: pearls
+    holder: post
+  p193_1457_694:
+    world: world
+    x: 1457
+    y: 63
+    z: 694
+    res: shrimp
+    holder: post
+  p194_-1471_417:
+    world: world
+    x: -1471
+    y: 69
+    z: 417
+    res: herbs
+    holder: post
+  p195_-445_1482:
+    world: world
+    x: -445
+    y: 69
+    z: 1482
+    res: natural_gas
+    holder: post
+  p196_1492_-70:
+    world: world
+    x: 1492
+    y: 63
+    z: -70
+    res: pearls
+    holder: post
+  p197_-1495_144:
+    world: world
+    x: -1495
+    y: 70
+    z: 144
+    res: sugar
+    holder: post
+  p198_-1516_-1141:
+    world: world
+    x: -1516
+    y: 63
+    z: -1141
+    res: salmon
+    holder: post
+  p199_1084_-1510:
+    world: world
+    x: 1084
+    y: 103
+    z: -1510
+    res: truffles
+    holder: post
+  p200_1510_207:
+    world: world
+    x: 1510
+    y: 63
+    z: 207
+    res: sea_salt
+    holder: post
+  p201_1514_1215:
+    world: world
+    x: 1514
+    y: 63
+    z: 1215
+    res: tuna
+    holder: post
+  p202_-989_-1522:
+    world: world
+    x: -989
+    y: 75
+    z: -1522
+    res: ivory
+    holder: post
+  p203_1532_1364:
+    world: world
+    x: 1532
+    y: 67
+    z: 1364
+    res: titanium
+    holder: post
+  p204_-1521_710:
+    world: world
+    x: -1521
+    y: 85
+    z: 710
+    res: wine
+    holder: post
+  p205_1540_-1374:
+    world: world
+    x: 1540
+    y: 63
+    z: -1374
+    res: shrimp
+    holder: post
+  p206_-169_1540:
+    world: world
+    x: -169
+    y: 70
+    z: 1540
+    res: poison_ivy
+    holder: post
+  p207_1556_-736:
+    world: world
+    x: 1556
+    y: 77
+    z: -736
+    res: diamond
+    holder: post
+  p208_-1192_1564:
+    world: world
+    x: -1192
+    y: 64
+    z: 1564
+    res: diamond
+    holder: post
+  p209_-1648_-1200:
+    world: world
+    x: -1648
+    y: 64
+    z: -1200
+    res: truffles
+    holder: post
+  p210_-168_-1646:
+    world: world
+    x: -168
+    y: 63
+    z: -1646
+    res: whales
+    holder: post
+  p211_893_1635:
+    world: world
+    x: 893
+    y: 105
+    z: 1635
+    res: horses
+    holder: post
+  p212_109_1645:
+    world: world
+    x: 109
+    y: 69
+    z: 1645
+    res: marble
+    holder: post
+  p213_-1662_-907:
+    world: world
+    x: -1662
+    y: 76
+    z: -907
+    res: coffee
+    holder: post
+  p214_-1653_-1316:
+    world: world
+    x: -1653
+    y: 63
+    z: -1316
+    res: tuna
+    holder: post
+  p215_530_-1657:
+    world: world
+    x: 530
+    y: 63
+    z: -1657
+    res: sea_salt
+    holder: post
+  p216_-818_1649:
+    world: world
+    x: -818
+    y: 64
+    z: 1649
+    res: titanium
+    holder: post
+  p217_1670_-1375:
+    world: world
+    x: 1670
+    y: 63
+    z: -1375
+    res: whales
+    holder: post
+  p218_1676_-537:
+    world: world
+    x: 1676
+    y: 76
+    z: -537
+    res: diamond
+    holder: post
+  p219_-1678_610:
+    world: world
+    x: -1678
+    y: 68
+    z: 610
+    res: olives
+    holder: post
+  p220_1694_-259:
+    world: world
+    x: 1694
+    y: 63
+    z: -259
+    res: whales
+    holder: post
+  p221_1175_1687:
+    world: world
+    x: 1175
+    y: 94
+    z: 1687
+    res: silk
+    holder: post
+  p222_1532_-1699:
+    world: world
+    x: 1532
+    y: 63
+    z: -1699
+    res: natural_gas
+    holder: post
+  p223_373_1716:
+    world: world
+    x: 373
+    y: 92
+    z: 1716
+    res: rice
+    holder: post
+  p224_-154_1714:
+    world: world
+    x: -154
+    y: 63
+    z: 1714
+    res: whales
+    holder: post
+  p225_1733_753:
+    world: world
+    x: 1733
+    y: 64
+    z: 753
+    res: berries
+    holder: post
+  p226_1747_460:
+    world: world
+    x: 1747
+    y: 63
+    z: 460
+    res: shrimp
+    holder: post
+  p227_1749_1687:
+    world: world
+    x: 1749
+    y: 79
+    z: 1687
+    res: porcelain
+    holder: post
+  p228_-459_1774:
+    world: world
+    x: -459
+    y: 67
+    z: 1774
+    res: peat
+    holder: post
+  p229_-1741_-1790:
+    world: world
+    x: -1741
+    y: 107
+    z: -1790
+    res: frankincense
+    holder: post
+  p230_-1372_1777:
+    world: world
+    x: -1372
+    y: 64
+    z: 1777
+    res: grapes
+    holder: post
+  p231_-1788_759:
+    world: world
+    x: -1788
+    y: 65
+    z: 759
+    res: cotton
+    holder: post
+  p232_-1800_-519:
+    world: world
+    x: -1800
+    y: 63
+    z: -519
+    res: shrimp
+    holder: post
+  p233_1799_1097:
+    world: world
+    x: 1799
+    y: 65
+    z: 1097
+    res: uranium
+    holder: post
+  p234_46_-1827:
+    world: world
+    x: 46
+    y: 67
+    z: -1827
+    res: frankincense
+    holder: post
+  p235_866_-1833:
+    world: world
+    x: 866
+    y: 63
+    z: -1833
+    res: sea_salt
+    holder: post
+  p236_1827_1343:
+    world: world
+    x: 1827
+    y: 90
+    z: 1343
+    res: marble
+    holder: post
+  p237_-1121_1824:
+    world: world
+    x: -1121
+    y: 63
+    z: 1824
+    res: hemlock
+    holder: post
+  p238_-1856_1200:
+    world: world
+    x: -1856
+    y: 80
+    z: 1200
+    res: berries
+    holder: post
+  p239_1863_-1807:
+    world: world
+    x: 1863
+    y: 63
+    z: -1807
+    res: sea_oil
+    holder: post
+  p240_-1863_89:
+    world: world
+    x: -1863
+    y: 63
+    z: 89
+    res: pearls
+    holder: post
+  p241_-1881_-60:
+    world: world
+    x: -1881
+    y: 63
+    z: -60
+    res: crabs
+    holder: post
+  p242_1874_-1206:
+    world: world
+    x: 1874
+    y: 63
+    z: -1206
+    res: sea_salt
+    holder: post
+  p243_1886_72:
+    world: world
+    x: 1886
+    y: 63
+    z: 72
+    res: salmon
+    holder: post
+  p244_1522_1879:
+    world: world
+    x: 1522
+    y: 74
+    z: 1879
+    res: aluminum
+    holder: post
+  p245_-1865_1881:
+    world: world
+    x: -1865
+    y: 71
+    z: 1881
+    res: sugar
+    holder: post
+  p246_1892_-929:
+    world: world
+    x: 1892
+    y: 63
+    z: -929
+    res: salmon
+    holder: post
+  p247_-1952_1755:
+    world: world
+    x: -1952
+    y: 68
+    z: 1755
+    res: wine
+    holder: post
+  p248_1954_-160:
+    world: world
+    x: 1954
+    y: 63
+    z: -160
+    res: oranges
+    holder: post
+  p249_-1957_1367:
+    world: world
+    x: -1957
+    y: 76
+    z: 1367
+    res: oranges
+    holder: post
+  p250_848_-1982:
+    world: world
+    x: 848
+    y: 63
+    z: -1982
+    res: pearls
+    holder: post
+  p251_1979_740:
+    world: world
+    x: 1979
+    y: 72
+    z: 740
+    res: jade
+    holder: post
+  p252_-1103_1973:
+    world: world
+    x: -1103
+    y: 65
+    z: 1973
+    res: limestone
+    holder: post
+  p253_461_-1993:
+    world: world
+    x: 461
+    y: 72
+    z: -1993
+    res: oranges
+    holder: post
+  p254_1988_-1701:
+    world: world
+    x: 1988
+    y: 63
+    z: -1701
+    res: sea_oil
+    holder: post
+  p255_586_1993:
+    world: world
+    x: 586
+    y: 103
+    z: 1993
+    res: corn
+    holder: post
+  p256_31_-2002:
+    world: world
+    x: 31
+    y: 64
+    z: -2002
+    res: papyrus
+    holder: post
+  p257_2009_-544:
+    world: world
+    x: 2009
+    y: 79
+    z: -544
+    res: tea
+    holder: post
+  p258_2003_1702:
+    world: world
+    x: 2003
+    y: 77
+    z: 1702
+    res: herbs
+    holder: post
+  p259_1757_2013:
+    world: world
+    x: 1757
+    y: 108
+    z: 2013
+    res: papyrus
+    holder: post
+  p260_-2005_610:
+    world: world
+    x: -2005
+    y: 97
+    z: 610
+    res: jade
+    holder: post
+  p261_2016_-1455:
+    world: world
+    x: 2016
+    y: 63
+    z: -1455
+    res: crabs
+    holder: post
+  p262_2020_185:
+    world: world
+    x: 2020
+    y: 71
+    z: 185
+    res: leather
+    holder: post
+  p263_2028_510:
+    world: world
+    x: 2028
+    y: 64
+    z: 510
+    res: herbs
+    holder: post
+  p264_761_2024:
+    world: world
+    x: 761
+    y: 123
+    z: 2024
+    res: silver
+    holder: post
+  p265_-1344_2023:
+    world: world
+    x: -1344
+    y: 61
+    z: 2023
+    res: incense
+    holder: post
+  p266_1679_-2056:
+    world: world
+    x: 1679
+    y: 71
+    z: -2056
+    res: corn
+    holder: post
+  p267_1203_2060:
+    world: world
+    x: 1203
+    y: 125
+    z: 2060
+    res: saltpeter
+    holder: post
+  p268_-2075_1008:
+    world: world
+    x: -2075
+    y: 81
+    z: 1008
+    res: saltpeter
+    holder: post
+  p269_2082_-1111:
+    world: world
+    x: 2082
+    y: 63
+    z: -1111
+    res: sea_salt
+    holder: post
+  p270_2090_-785:
+    world: world
+    x: 2090
+    y: 63
+    z: -785
+    res: natural_gas
+    holder: post
+  p271_1457_-2097:
+    world: world
+    x: 1457
+    y: 71
+    z: -2097
+    res: cotton
+    holder: post
+  p272_-2115_-1352:
+    world: world
+    x: -2115
+    y: 74
+    z: -1352
+    res: copper
+    holder: post
+  p273_-2141_-288:
+    world: world
+    x: -2141
+    y: 90
+    z: -288
+    res: copper
+    holder: post
+  p274_1206_-2143:
+    world: world
+    x: 1206
+    y: 63
+    z: -2143
+    res: shrimp
+    holder: post
+  p275_-1758_2143:
+    world: world
+    x: -1758
+    y: 63
+    z: 2143
+    res: pearls
+    holder: post
+  p276_2151_2144:
+    world: world
+    x: 2151
+    y: 71
+    z: 2144
+    res: coffee
+    holder: post
+  p277_-2155_2037:
+    world: world
+    x: -2155
+    y: 69
+    z: 2037
+    res: herbs
+    holder: post
+  p278_-2166_-1059:
+    world: world
+    x: -2166
+    y: 63
+    z: -1059
+    res: crabs
+    holder: post
+  p279_-454_2162:
+    world: world
+    x: -454
+    y: 69
+    z: 2162
+    res: leather
+    holder: post
+  p280_-2207_-505:
+    world: world
+    x: -2207
+    y: 66
+    z: -505
+    res: rice
+    holder: post
+  p281_-104_-2204:
+    world: world
+    x: -104
+    y: 110
+    z: -2204
+    res: aluminum
+    holder: post
+  p282_2037_-2202:
+    world: world
+    x: 2037
+    y: 63
+    z: -2202
+    res: natural_gas
+    holder: post
+  p283_2200_1032:
+    world: world
+    x: 2200
+    y: 63
+    z: 1032
+    res: shrimp
+    holder: post
+  p284_-2208_892:
+    world: world
+    x: -2208
+    y: 65
+    z: 892
+    res: coal
+    holder: post
+  p285_-2215_-686:
+    world: world
+    x: -2215
+    y: 63
+    z: -686
+    res: natural_gas
+    holder: post
+  p286_-822_2212:
+    world: world
+    x: -822
+    y: 63
+    z: 2212
+    res: crabs
+    holder: post
+  p287_604_2271:
+    world: world
+    x: 604
+    y: 103
+    z: 2271
+    res: hemlock
+    holder: post
+  p288_-26_-2277:
+    world: world
+    x: -26
+    y: 63
+    z: -2277
+    res: tuna
+    holder: post
+  p289_2273_-1457:
+    world: world
+    x: 2273
+    y: 63
+    z: -1457
+    res: whales
+    holder: post
+  p290_1513_2287:
+    world: world
+    x: 1513
+    y: 104
+    z: 2287
+    res: saltpeter
+    holder: post
+  p291_1125_2277:
+    world: world
+    x: 1125
+    y: 89
+    z: 2277
+    res: guarana
+    holder: post
+  p292_-2312_-701:
+    world: world
+    x: -2312
+    y: 63
+    z: -701
+    res: crabs
+    holder: post
+  p293_2304_-565:
+    world: world
+    x: 2304
+    y: 77
+    z: -565
+    res: poison_ivy
+    holder: post
+  p294_2083_2313:
+    world: world
+    x: 2083
+    y: 107
+    z: 2313
+    res: dyes
+    holder: post
+  p295_183_2315:
+    world: world
+    x: 183
+    y: 63
+    z: 2315
+    res: natural_gas
+    holder: post
+  p296_2322_-288:
+    world: world
+    x: 2322
+    y: 63
+    z: -288
+    res: salmon
+    holder: post
+  p297_2329_823:
+    world: world
+    x: 2329
+    y: 79
+    z: 823
+    res: crystal
+    holder: post
+  p298_-2321_1739:
+    world: world
+    x: -2321
+    y: 79
+    z: 1739
+    res: oranges
+    holder: post
+  p299_-2388_-1733:
+    world: world
+    x: -2388
+    y: 109
+    z: -1733
+    res: hemlock
+    holder: post
+  p300_2397_382:
+    world: world
+    x: 2397
+    y: 98
+    z: 382
+    res: papyrus
+    holder: post
+  p301_-2406_-2154:
+    world: world
+    x: -2406
+    y: 87
+    z: -2154
+    res: corn
+    holder: post
+  p302_-2390_2409:
+    world: world
+    x: -2390
+    y: 64
+    z: 2409
+    res: jade
+    holder: post
+  p303_1881_2431:
+    world: world
+    x: 1881
+    y: 130
+    z: 2431
+    res: cotton
+    holder: post
+  p304_-2022_2425:
+    world: world
+    x: -2022
+    y: 63
+    z: 2425
+    res: pearls
+    holder: post
+  p305_228_-2442:
+    world: world
+    x: 228
+    y: 65
+    z: -2442
+    res: herbs
+    holder: post
+  p306_-2450_-1430:
+    world: world
+    x: -2450
+    y: 93
+    z: -1430
+    res: royal_jelly
+    holder: post
+  p307_-2464_1399:
+    world: world
+    x: -2464
+    y: 82
+    z: 1399
+    res: sugar
+    holder: post
+  p308_-2452_821:
+    world: world
+    x: -2452
+    y: 67
+    z: 821
+    res: cocoa
+    holder: post
+  p309_1661_-2477:
+    world: world
+    x: 1661
+    y: 63
+    z: -2477
+    res: pearls
+    holder: post
+  p310_2473_1557:
+    world: world
+    x: 2473
+    y: 72
+    z: 1557
+    res: poison_ivy
+    holder: post
+  p311_2483_-1155:
+    world: world
+    x: 2483
+    y: 63
+    z: -1155
+    res: sea_oil
+    holder: post
+  p312_707_2486:
+    world: world
+    x: 707
+    y: 148
+    z: 2486
+    res: peat
+    holder: post
+  p313_-2509_-32:
+    world: world
+    x: -2509
+    y: 57
+    z: -32
+    res: corn
+    holder: post
+  p314_-2505_-595:
+    world: world
+    x: -2505
+    y: 63
+    z: -595
+    res: pearls
+    holder: post
+  p315_2507_105:
+    world: world
+    x: 2507
+    y: 74
+    z: 105
+    res: marble
+    holder: post
+  p316_2502_1956:
+    world: world
+    x: 2502
+    y: 99
+    z: 1956
+    res: saltpeter
+    holder: post
+  p317_2029_-2527:
+    world: world
+    x: 2029
+    y: 63
+    z: -2527
+    res: salmon
+    holder: post
+  p318_2535_1255:
+    world: world
+    x: 2535
+    y: 71
+    z: 1255
+    res: tea
+    holder: post
+  p319_-2160_-2910:
+    world: world
+    x: -2160
+    y: 95
+    z: -2910
+    res: buckwheat
+    holder: post
+  p320_351_2925:
+    world: world
+    x: 351
+    y: 110
+    z: 2925
+    res: silk
+    holder: post
+  p321_-2931_-1482:
+    world: world
+    x: -2931
+    y: 76
+    z: -1482
+    res: peat
+    holder: post
+  p322_2783_-2943:
+    world: world
+    x: 2783
+    y: 63
+    z: -2943
+    res: crabs
+    holder: post
+  p323_-1402_2933:
+    world: world
+    x: -1402
+    y: 63
+    z: 2933
+    res: sea_oil
+    holder: post
+  p324_-2955_-2742:
+    world: world
+    x: -2955
+    y: 66
+    z: -2742
+    res: crystal
+    holder: post
+  p325_-1791_-2960:
+    world: world
+    x: -1791
+    y: 63
+    z: -2960
+    res: truffles
+    holder: post
+  p326_-100_-2947:
+    world: world
+    x: -100
+    y: 86
+    z: -2947
+    res: wine
+    holder: post
+  p327_2844_2945:
+    world: world
+    x: 2844
+    y: 63
+    z: 2945
+    res: shrimp
+    holder: post
+  p328_-2965_-29:
+    world: world
+    x: -2965
+    y: 87
+    z: -29
+    res: rice
+    holder: post
+  p329_-1416_-2967:
+    world: world
+    x: -1416
+    y: 64
+    z: -2967
+    res: buckwheat
+    holder: post
+  p330_1685_-2977:
+    world: world
+    x: 1685
+    y: 63
+    z: -2977
+    res: herbs
+    holder: post
+  p331_-3005_-2364:
+    world: world
+    x: -3005
+    y: 63
+    z: -2364
+    res: crabs
+    holder: post
+  p332_-686_2992:
+    world: world
+    x: -686
+    y: 76
+    z: 2992
+    res: hemlock
+    holder: post
+  p333_-2917_991:
+    world: world
+    x: -2917
+    y: 64
+    z: 991
+    res: marble
+    holder: post
+  p334_1054_-2941:
+    world: world
+    x: 1054
+    y: 107
+    z: -2941
+    res: coffee
+    holder: post
+  p335_845_2966:
+    world: world
+    x: 845
+    y: 75
+    z: 2966
+    res: silk
+    holder: post
+  p336_-1055_2968:
+    world: world
+    x: -1055
+    y: 63
+    z: 2968
+    res: royal_jelly
+    holder: post
+  p337_2977_-1135:
+    world: world
+    x: 2977
+    y: 66
+    z: -1135
+    res: guarana
+    holder: post
+  p338_779_-3000:
+    world: world
+    x: 779
+    y: 102
+    z: -3000
+    res: dyes
+    holder: post
+  p339_-2178_3006:
+    world: world
+    x: -2178
+    y: 72
+    z: 3006
+    res: incense
+    holder: post

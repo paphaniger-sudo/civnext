@@ -1,0 +1,6 @@
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\CivNextGen.java
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\Noise.java
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\Zone.java
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\ZonedBiomeProvider.java
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\ZonePlanner.java
+C:\mc\civnext-test\src\CivNext\src\gen\java\dev\civnext\gen\ZoneSettings.java

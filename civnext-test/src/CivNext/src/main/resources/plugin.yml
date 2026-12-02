@@ -1,0 +1,58 @@
+name: CivNext
+version: '0.1.0-SNAPSHOT'
+main: dev.civnext.paper.CivNextPlugin
+api-version: '26.2'
+description: CivCraft-подобный режим цивилизаций (VimeWorld-правила)
+softdepend: [WorldEdit, FastAsyncWorldEdit, OldCombatMechanics, ViaVersion]
+commands:
+  cvdev:
+    description: Инструменты тестирования CivNext
+    usage: /cvdev help
+    permission: civnext.dev
+  res:
+    description: Житель — окно, книга рецептов, настройки
+    aliases: [resident]
+  camp:
+    description: Лагерь
+  t:
+    description: Город
+    aliases: [town]
+  civ:
+    description: Провинция / цивилизация
+    aliases: [civilization, c]
+  plot:
+    description: Участок города
+    aliases: [p]
+  wiki:
+    description: Вики CivNext — справочник по механикам
+    aliases: [вики]
+  here:
+    description: Что за земля под ногами
+  dungeon:
+    description: "Подземелье (Канализация): выход наверх"
+  boss:
+    description: Мир Боссов — статус и выход
+  civmap:
+    description: Ссылка на веб-карту мира
+    aliases: [cmap]
+  build:
+    description: Постройки города
+    aliases: [b]
+  auction:
+    description: Аукцион игроков — лоты за свою цену
+    aliases: [ah, auc]
+  money:
+    description: Баланс
+  pay:
+    description: Перевести монеты игроку
+  accept:
+    description: Принять приглашение
+  deny:
+    description: Отклонить приглашение
+permissions:
+  civnext.dev:
+    description: Доступ к /cvdev
+    default: op
+  civnext.bypass:
+    description: Игнорировать приват, защиту построек и требования исследований
+    default: op

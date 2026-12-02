@@ -1,0 +1,3413 @@
+clock:
+  game-time: 6419546680
+  speed: 1.0
+  paused: false
+  timers:
+    camp_hourly: 6422400000
+    construction_minute: 6419580000
+    mining_minute: 6419580000
+    research_minute: 6419580000
+    barracks_minute: 6419580000
+    civ_daily: 6420219738
+    economy_hourly: 6422400000
+    structures_regen: 6419580000
+    structures_foundation: 6422400000
+war:
+  active: false
+  since: 0
+towns:
+  Dildo:
+    world: world
+    cx: -5
+    cz: -28
+    forced-culture-level: -1
+    res:
+      hammers: 5654843.195999923
+      beakers: 6.295483530137325E7
+      culture: 1404101.1714750172
+      coins: 3855199.0
+      growth: 665492.7550000019
+      happiness: 92.7
+      religion: 13986.0
+    civil:
+      civ: zlaupka
+      level: 3
+      tax-rate: 0.0
+      flat-tax: 0.0
+      debt: 0.0
+      created: 1791153610144
+      captured-at: 0
+      annexed: false
+      residents: []
+      groups:
+        mayors: []
+        residents: []
+        assistants: []
+      outlaws: []
+      upgrades:
+      - library:4
+      - quarry:3
+      - tradeship:3
+      - trommel:4
+      plots:
+        -7_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -3_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -3_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -3_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -3_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-28:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-27:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-38:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-38:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -37_-42:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -37_-41:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -34_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -34_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -33_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -33_-29:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+  swag:
+    world: world
+    cx: -12
+    cz: -10
+    forced-culture-level: -1
+    res:
+      hammers: 4532507.130999893
+      beakers: 2185438.7037750147
+      culture: 1064605.1188499986
+      coins: 9.985461125E8
+      growth: 483161.12675001327
+      happiness: 91.0
+      religion: 13881.0
+    civil:
+      civ: zlaupka
+      level: 2
+      tax-rate: 0.0
+      flat-tax: 0.0
+      debt: 0.0
+      created: 1791154485309
+      captured-at: 0
+      annexed: false
+      residents: []
+      groups:
+        mayors: []
+        residents: []
+        assistants: []
+      outlaws: []
+      upgrades:
+      - trommel:4
+      plots:
+        -14_-12:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -14_-11:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -14_-10:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -14_-9:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -13_-12:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -13_-11:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -13_-10:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -13_-9:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -12_-12:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -12_-11:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -12_-10:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -12_-9:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -11_-12:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -11_-11:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -11_-10:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -11_-9:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-26:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-26:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -6_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-38:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -5_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-38:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-42:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-41:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -34_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -34_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -33_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -33_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+  zalupa:
+    world: world
+    cx: -39
+    cz: -35
+    forced-culture-level: -1
+    res:
+      hammers: 3124266.544625095
+      beakers: 1465183.9614325224
+      culture: 944505.1276499927
+      coins: 9.7909775E7
+      growth: 1070507.8650000002
+      happiness: 89.9
+      religion: 13020.0
+    civil:
+      civ: zlaupka
+      level: 1
+      tax-rate: 0.0
+      flat-tax: 0.0
+      debt: 0.0
+      created: 1791402949521
+      captured-at: 0
+      annexed: false
+      residents: []
+      groups:
+        mayors: []
+        residents: []
+        assistants: []
+      outlaws:
+      - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+      upgrades:
+      - libench:efficiency_4
+      - libench:lure_1
+      - libench:silk_touch_1
+      - libench:soulbound
+      - library:3
+      - quarry:4
+      plots:
+        -41_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -41_-36:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -41_-35:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -41_-34:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -40_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -40_-36:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -40_-35:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -40_-34:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-36:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-35:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-34:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-37:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-36:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-35:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -38_-34:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -4_-26:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        3_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        3_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        4_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        4_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -2_-26:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -1_-26:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -8_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-33:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -7_-32:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -3_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-42:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -39_-41:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -36_-36:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -36_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -36_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -35_-31:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        -35_-30:
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+  war:
+    world: world
+    cx: 21
+    cz: 7
+    forced-culture-level: -1
+    res:
+      hammers: 38517.749999999935
+      beakers: 48580.851250000116
+      culture: 34958.371874999946
+      coins: 9.8758925E7
+      growth: 10630.125
+      happiness: 63.6
+      religion: 632.0
+    civil:
+      civ: zlaupka
+      level: 1
+      tax-rate: 0.0
+      flat-tax: 0.0
+      debt: 0.0
+      created: 1792674250159
+      captured-at: 0
+      annexed: false
+      residents:
+      - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+      groups:
+        mayors:
+        - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+        residents:
+        - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+        assistants: []
+      outlaws:
+      - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+      upgrades: []
+      plots:
+        '22_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '22_7':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '22_8':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '22_9':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '23_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '23_7':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '23_8':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '23_9':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '24_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '24_7':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '24_8':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '24_9':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '25_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '25_8':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '25_9':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '20_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '20_7':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '21_6':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+        '21_7':
+          owner: ''
+          groups:
+          - residents
+          perms:
+            owner:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            group:
+            - BUILD
+            - DESTROY
+            - INTERACT
+            - ITEMUSE
+            others: []
+          for-sale: -1.0
+          mobs: false
+          fire: false
+structures:
+  '2':
+    type: monument
+    town: Dildo
+    world: world
+    x: -80
+    y: 12
+    z: -480
+    template-file: monument_north.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '3':
+    type: barracks
+    town: Dildo
+    world: world
+    x: -128
+    y: 102
+    z: -464
+    template-file: barracks_west.def
+    hp: 700.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '4':
+    type: town_hall
+    town: swag
+    world: world
+    x: -208
+    y: 87
+    z: -176
+    template-file: town_hall_west.def
+    hp: 1500.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '5':
+    type: library
+    town: Dildo
+    world: world
+    x: -112
+    y: 102
+    z: -432
+    template-file: library_south.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '6':
+    type: monument
+    town: swag
+    world: world
+    x: -112
+    y: 62
+    z: -416
+    template-file: monument_south.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '7':
+    type: library
+    town: swag
+    world: world
+    x: -128
+    y: 5
+    z: -416
+    template-file: library_south.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '8':
+    type: church
+    town: Dildo
+    world: world
+    x: -112
+    y: 101
+    z: -496
+    template-file: church_north.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '9':
+    type: temple
+    town: Dildo
+    world: world
+    x: -96
+    y: 70
+    z: -496
+    template-file: temple_east.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '10':
+    type: church
+    town: swag
+    world: world
+    x: -128
+    y: 101
+    z: -496
+    template-file: church_north.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '11':
+    type: temple
+    town: swag
+    world: world
+    x: -96
+    y: 70
+    z: -528
+    template-file: temple_north.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '12':
+    type: capitol
+    town: Dildo
+    world: world
+    x: -64
+    y: 102
+    z: -480
+    template-file: capitol_east.def
+    hp: 5000.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '13':
+    type: academy
+    town: Dildo
+    world: world
+    x: -80
+    y: 101
+    z: -448
+    template-file: academy_west.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '14':
+    type: academy
+    town: swag
+    world: world
+    x: -64
+    y: 97
+    z: -496
+    template-file: academy_east.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '15':
+    type: shipyard
+    town: swag
+    world: world
+    x: -80
+    y: 59
+    z: -608
+    template-file: shipyard_east.def
+    hp: 300.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '16':
+    type: shipyard
+    town: Dildo
+    world: world
+    x: -32
+    y: 59
+    z: -608
+    template-file: shipyard_north.def
+    hp: 300.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '17':
+    type: town_hall
+    town: zalupa
+    world: world
+    x: -640
+    y: 44
+    z: -576
+    template-file: town_hall_south.def
+    hp: 1500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '19':
+    type: monument
+    town: zalupa
+    world: world
+    x: -64
+    y: 116
+    z: -416
+    template-file: monument_south.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '22':
+    type: shipyard
+    town: zalupa
+    world: world
+    x: 48
+    y: 59
+    z: -528
+    template-file: shipyard_east.def
+    hp: 300.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '23':
+    type: church
+    town: zalupa
+    world: world
+    x: -32
+    y: 116
+    z: -416
+    template-file: church_east.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '25':
+    type: temple
+    town: zalupa
+    world: world
+    x: -128
+    y: 69
+    z: -528
+    template-file: temple_west.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '27':
+    type: library
+    town: zalupa
+    world: world
+    x: -48
+    y: 87
+    z: -496
+    template-file: library_south.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '31':
+    type: trade_ship
+    town: swag
+    world: world
+    x: -608
+    y: 58
+    z: -672
+    template-file: trade_ship_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '32':
+    type: trade_ship
+    town: Dildo
+    world: world
+    x: -592
+    y: 58
+    z: -672
+    template-file: trade_ship_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 2
+    points: 0
+  '30':
+    type: trade_ship
+    town: zalupa
+    world: world
+    x: -624
+    y: 58
+    z: -672
+    template-file: trade_ship_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '34':
+    type: academy
+    town: zalupa
+    world: world
+    x: -576
+    y: -40
+    z: -576
+    template-file: academy_east.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '37':
+    type: amphitheatre
+    town: zalupa
+    world: world
+    x: -576
+    y: 54
+    z: -496
+    template-file: amphitheatre_south.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '38':
+    type: amphitheatre
+    town: swag
+    world: world
+    x: -544
+    y: 54
+    z: -512
+    template-file: amphitheatre_east.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '39':
+    type: amphitheatre
+    town: Dildo
+    world: world
+    x: -544
+    y: 54
+    z: -480
+    template-file: amphitheatre_south.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '48':
+    type: quarry
+    town: Dildo
+    world: world
+    x: -80
+    y: 50
+    z: -176
+    template-file: medieval@quarry_east.def
+    hp: 100.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '47':
+    type: quarry
+    town: swag
+    world: world
+    x: -80
+    y: 50
+    z: -192
+    template-file: medieval@quarry_east.def
+    hp: 100.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '46':
+    type: quarry
+    town: zalupa
+    world: world
+    x: -80
+    y: 50
+    z: -208
+    template-file: medieval@quarry_east.def
+    hp: 100.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '49':
+    type: trommel
+    town: Dildo
+    world: world
+    x: -96
+    y: 75
+    z: -224
+    template-file: egyptian@trommel_west.def
+    hp: 200.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '50':
+    type: trommel
+    town: swag
+    world: world
+    x: -96
+    y: 75
+    z: -208
+    template-file: egyptian@trommel_west.def
+    hp: 200.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '51':
+    type: school
+    town: Dildo
+    world: world
+    x: -192
+    y: 92
+    z: -208
+    template-file: school_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '52':
+    type: school
+    town: swag
+    world: world
+    x: -192
+    y: 92
+    z: -192
+    template-file: school_south.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '53':
+    type: school
+    town: zalupa
+    world: world
+    x: -192
+    y: 92
+    z: -224
+    template-file: school_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '54':
+    type: market
+    town: Dildo
+    world: world
+    x: -512
+    y: 54
+    z: -512
+    template-file: atlantean@market_east.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '55':
+    type: market
+    town: swag
+    world: world
+    x: -576
+    y: 54
+    z: -464
+    template-file: cultist@market_south.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '56':
+    type: market
+    town: zalupa
+    world: world
+    x: -608
+    y: 54
+    z: -448
+    template-file: egyptian@market_west.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '57':
+    type: scout_tower
+    town: swag
+    world: world
+    x: 0
+    y: 71
+    z: -208
+    template-file: medieval@scout_tower_east.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 5997600011
+    level: 1
+    points: 0
+  '58':
+    type: sewer
+    town: Dildo
+    world: world
+    x: -112
+    y: 76
+    z: -208
+    template-file: sewer_west.def
+    hp: 1475.0
+    foundation-valid: true
+    foundation-checked: 6001200013
+    level: 1
+    points: 0
+  '59':
+    type: w_space_shuttle
+    town: ''
+    world: world
+    x: -656
+    y: 95
+    z: -800
+    template-file: w_space_shuttle.schem
+    hp: 5000.0
+    foundation-valid: true
+    foundation-checked: 903600026
+    level: 1
+    points: 0
+  '60':
+    type: military_lab
+    town: zalupa
+    world: world
+    x: -480
+    y: 64
+    z: -608
+    template-file: military_lab_east.def
+    hp: 1000.0
+    foundation-valid: true
+    foundation-checked: 5994123396
+    level: 1
+    points: 0
+  '61':
+    type: tavern
+    town: Dildo
+    world: world
+    x: -96
+    y: 103
+    z: -432
+    template-file: tavern_south.def
+    hp: 1000.0
+    foundation-valid: true
+    foundation-checked: 6400800003
+    level: 1
+    points: 0
+  '63':
+    type: town_hall
+    town: war
+    world: world
+    x: 320
+    y: 150
+    z: 96
+    template-file: medieval@town_hall_west.def
+    hp: 1500.0
+    foundation-valid: true
+    foundation-checked: 6418800003
+    level: 1
+    points: 0
+  '64':
+    type: monument
+    town: war
+    world: world
+    x: 352
+    y: -40
+    z: 112
+    template-file: medieval@monument_east.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6418800003
+    level: 1
+    points: 0
+  '65':
+    type: church
+    town: war
+    world: world
+    x: -96
+    y: 63
+    z: 64
+    template-file: church_west.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6184803536
+    level: 1
+    points: 0
+  '66':
+    type: temple
+    town: war
+    world: world
+    x: -96
+    y: 63
+    z: 32
+    template-file: medieval@temple_west.def
+    hp: 250.0
+    foundation-valid: true
+    foundation-checked: 6184803536
+    level: 1
+    points: 0
+  '67':
+    type: shipyard
+    town: war
+    world: world
+    x: -48
+    y: 59
+    z: 32
+    template-file: medieval@shipyard_east.def
+    hp: 300.0
+    foundation-valid: true
+    foundation-checked: 6184803536
+    level: 1
+    points: 0
+  '68':
+    type: trade_ship
+    town: war
+    world: world
+    x: -64
+    y: 58
+    z: 32
+    template-file: trade_ship_north.def
+    hp: 500.0
+    foundation-valid: true
+    foundation-checked: 6185883536
+    level: 1
+    points: 0
+residents:
+  311f717c-6e67-3bb9-82a8-3101e0ef7b95:
+    name: CTAJLHOE_O4k0
+    coins: 9.999999999999E24
+    town: war
+    join-cooldown: 0
+    pvp-protected-until: 1791160506433
+    last-seen: 1792687443592
+    debt: 0.0
+    toggles:
+    - guide-seen
+    friends: []
+civs:
+  zlaupka:
+    name: Zlaupka
+    leader: 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+    founder: 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+    leaders:
+    - 311f717c-6e67-3bb9-82a8-3101e0ef7b95
+    advisers: []
+    province: false
+    capital: dildo
+    treasury: 9.99936862414E11
+    tax-rate: 0.1
+    science: 1.0
+    color: '000000'
+    motd: ''
+    tag: ''
+    created: 1791153610144
+    techs:
+    - tech_advanced_artillery
+    - tech_advanced_hunting
+    - tech_advanced_masonry
+    - tech_agriculture
+    - tech_alchemy
+    - tech_alloys
+    - tech_archaeology
+    - tech_archery
+    - tech_armory
+    - tech_artillery
+    - tech_assembly_line
+    - tech_automation
+    - tech_beekeeping
+    - tech_biology
+    - tech_blacksmithing
+    - tech_brewing
+    - tech_chemical_bonding
+    - tech_code_of_laws
+    - tech_commerce
+    - tech_composites
+    - tech_currency
+    - tech_economics
+    - tech_education
+    - tech_efficiency
+    - tech_electricity
+    - tech_engineering
+    - tech_exploration
+    - tech_fermentation
+    - tech_fertilizer
+    - tech_fletching
+    - tech_folded_steel
+    - tech_forging
+    - tech_future
+    - tech_global_trade
+    - tech_hunting
+    - tech_innovation
+    - tech_laminates
+    - tech_leather_refinement
+    - tech_machinery
+    - tech_malting
+    - tech_masonry
+    - tech_metal_casting
+    - tech_military_science
+    - tech_mining
+    - tech_monarchy
+    - tech_monopoly
+    - tech_nationalism
+    - tech_plastics
+    - tech_pottery
+    - tech_priesthood
+    - tech_productivity
+    - tech_radio
+    - tech_refrigeration
+    - tech_religion
+    - tech_republic
+    - tech_sailing
+    - tech_scientific_method
+    - tech_sword_smithing
+    - tech_tanning
+    - tech_taxation
+    - tech_tempering
+    - tech_tillering
+    - tech_trade
+    - tech_writing
+    research-progress: 9.775615483304136
+    research-queue: []
+    debt: 0.0
+    government: despotism
+    anarchy-ends: 0
+    conquered-at: 0

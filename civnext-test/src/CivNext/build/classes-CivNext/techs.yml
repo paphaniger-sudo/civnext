@@ -1,0 +1,94 @@
+# Древо технологий VimeWorld 1.10.9 (civ-wiki.vimeworld.com/images/5/5e/Tree_1.10.9-rendered.png), перенесено 1:1.
+# Цена: база × (1 + (эра технологии + эра цивилизации / 10) × 0.11 + (городов − 1) × k), k = 0.05 для монет, 0.075 для пробирок.
+# Кружок на схеме — нужны все предыдущие технологии проходящих через него веток. Чудеса не требуют предыдущих чудес.
+# Эра выводится из цены: ≤5 000 — 0, ≤10 000 — 1, ≤40 000 — 2, ≤175 000 — 3, ≤1,5 млн — 4, ≤3 млн — 5, дороже — 6.
+eras: ["Первобытная эра", "Каменный век", "Средневековье", "Эра Ренессанса", "Паровой век", "Индустриальная эра", "Атомная эра", "Информационная эра"]
+techs:
+  tech_armory: {"name": "Арсенал", "era": 0, "beakers": 500.0, "coins": 5000.0, "points": 125, "requires": [], "wonder": false}
+  tech_archery: {"name": "Стрельба", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_armory"], "wonder": false}
+  tech_blacksmithing: {"name": "Кузница", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_armory"], "wonder": false}
+  tech_metal_casting: {"name": "Литье металлов", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_armory"], "wonder": false}
+  tech_fletching: {"name": "Оперение стрел", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_archery", "tech_advanced_masonry", "tech_automation"], "wonder": false}
+  tech_leather_refinement: {"name": "Выделка кожи", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_archery", "tech_blacksmithing", "tech_advanced_masonry", "tech_automation"], "wonder": false}
+  tech_alloys: {"name": "Металлургия", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_metal_casting", "tech_advanced_masonry", "tech_automation"], "wonder": false}
+  tech_sword_smithing: {"name": "Ковка мечей", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_metal_casting", "tech_advanced_masonry", "tech_automation"], "wonder": false}
+  tech_tillering: {"name": "Составной лук", "era": 3, "beakers": 20000.0, "coins": 75000.0, "points": 4375, "requires": ["tech_fletching", "tech_efficiency", "tech_malting"], "wonder": false}
+  tech_tanning: {"name": "Дубление", "era": 3, "beakers": 20000.0, "coins": 75000.0, "points": 4375, "requires": ["tech_leather_refinement", "tech_efficiency", "tech_malting"], "wonder": false}
+  tech_chemical_bonding: {"name": "Химия", "era": 3, "beakers": 20000.0, "coins": 75000.0, "points": 4375, "requires": ["tech_alloys", "tech_efficiency", "tech_malting"], "wonder": false}
+  tech_folded_steel: {"name": "Булатная сталь", "era": 3, "beakers": 20000.0, "coins": 75000.0, "points": 4375, "requires": ["tech_sword_smithing", "tech_efficiency", "tech_malting"], "wonder": false}
+  tech_laminates: {"name": "Ламинация", "era": 5, "beakers": 275000.0, "coins": 3000000.0, "points": 43750, "requires": ["tech_tillering", "tech_innovation"], "wonder": false}
+  tech_composites: {"name": "Химия композитов", "era": 5, "beakers": 275000.0, "coins": 3000000.0, "points": 43750, "requires": ["tech_tanning", "tech_innovation"], "wonder": false}
+  tech_forging: {"name": "Сплавы металлов", "era": 5, "beakers": 275000.0, "coins": 3000000.0, "points": 43750, "requires": ["tech_chemical_bonding", "tech_innovation"], "wonder": false}
+  tech_tempering: {"name": "Легирование", "era": 5, "beakers": 275000.0, "coins": 3000000.0, "points": 43750, "requires": ["tech_folded_steel", "tech_innovation"], "wonder": false}
+  tech_military_science: {"name": "Военная наука", "era": 5, "beakers": 275000.0, "coins": 3000000.0, "points": 60000, "requires": ["tech_laminates", "tech_composites", "tech_forging", "tech_tempering"], "wonder": false}
+  tech_mining: {"name": "Шахты", "era": 0, "beakers": 500.0, "coins": 5000.0, "points": 125, "requires": [], "wonder": false}
+  tech_productivity: {"name": "Производительность", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_mining"], "wonder": false}
+  tech_masonry: {"name": "Строительство", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_mining"], "wonder": false}
+  tech_sailing: {"name": "Мореплавание", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_productivity"], "wonder": false}
+  tech_advanced_masonry: {"name": "Архитектура", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_masonry"], "wonder": false}
+  tech_taxation: {"name": "Налоги", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 2500, "requires": ["tech_sailing"], "wonder": false}
+  tech_artillery: {"name": "Артиллерия", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_advanced_masonry"], "wonder": false}
+  tech_exploration: {"name": "Навигация", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_sailing"], "wonder": false}
+  tech_efficiency: {"name": "Эффективность", "era": 2, "beakers": 10000.0, "coins": 40000.0, "points": 2500, "requires": ["tech_taxation"], "wonder": false}
+  tech_advanced_artillery: {"name": "Баллистика", "era": 2, "beakers": 10000.0, "coins": 40000.0, "points": 2500, "requires": ["tech_artillery"], "wonder": false}
+  tech_engineering: {"name": "Инженерия", "era": 3, "beakers": 17500.0, "coins": 75000.0, "points": 4375, "requires": ["tech_efficiency", "tech_malting"], "wonder": false}
+  tech_alchemy: {"name": "Алхимия", "era": 3, "beakers": 17500.0, "coins": 75000.0, "points": 8750, "requires": ["tech_advanced_artillery", "tech_malting"], "wonder": false}
+  tech_assembly_line: {"name": "Конвейерная сборка", "era": 3, "beakers": 50000.0, "coins": 175000.0, "points": 62500, "requires": ["tech_engineering"], "wonder": false}
+  tech_scientific_method: {"name": "Научный метод", "era": 3, "beakers": 50000.0, "coins": 175000.0, "points": 8750, "requires": ["tech_engineering", "tech_economics"], "wonder": false}
+  tech_electricity: {"name": "Электричество", "era": 4, "beakers": 70000.0, "coins": 1000000.0, "points": 17500, "requires": ["tech_assembly_line", "tech_alchemy", "tech_scientific_method"], "wonder": false}
+  tech_innovation: {"name": "Инновации", "era": 4, "beakers": 100000.0, "coins": 1500000.0, "points": 50000, "requires": ["tech_electricity", "tech_republic", "tech_nationalism"], "wonder": false}
+  tech_fertilizer: {"name": "Удобрение", "era": 4, "beakers": 100000.0, "coins": 1500000.0, "points": 50000, "requires": ["tech_scientific_method"], "wonder": false}
+  tech_radio: {"name": "Радио", "era": 5, "beakers": 175000.0, "coins": 2500000.0, "points": 43750, "requires": ["tech_innovation"], "wonder": false}
+  tech_electrodynamics: {"name": "Электродинамика", "era": 5, "beakers": 175000.0, "coins": 2500000.0, "points": 43750, "requires": ["tech_radio"], "wonder": false}
+  tech_biology: {"name": "Биология", "era": 5, "beakers": 175000.0, "coins": 2500000.0, "points": 43750, "requires": ["tech_fertilizer"], "wonder": false}
+  tech_plastics: {"name": "Пластмассы", "era": 5, "beakers": 250000.0, "coins": 3000000.0, "points": 60000, "requires": ["tech_radio"], "wonder": false}
+  tech_refrigeration: {"name": "Криогеника", "era": 5, "beakers": 250000.0, "coins": 3000000.0, "points": 60000, "requires": ["tech_biology"], "wonder": false}
+  tech_future: {"name": "Технология будущего", "era": 6, "beakers": 500000.0, "coins": 5000000.0, "points": 500000, "requires": ["tech_plastics", "tech_refrigeration", "tech_military_science"], "wonder": false}
+  tech_agriculture: {"name": "Фермерство", "era": 0, "beakers": 500.0, "coins": 5000.0, "points": 125, "requires": [], "wonder": false}
+  tech_pottery: {"name": "Керамика", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_agriculture"], "wonder": false}
+  tech_hunting: {"name": "Охота", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_agriculture"], "wonder": false}
+  tech_beekeeping: {"name": "Пчеловодство", "era": 1, "beakers": 1500.0, "coins": 10000.0, "points": 250, "requires": ["tech_hunting"], "wonder": false}
+  tech_automation: {"name": "Механизмы", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_pottery"], "wonder": false}
+  tech_trade: {"name": "Торговля", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_beekeeping"], "wonder": false}
+  tech_advanced_hunting: {"name": "Загонная охота", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_beekeeping", "tech_metal_casting"], "wonder": false}
+  tech_commerce: {"name": "Коммерция", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_trade"], "wonder": false}
+  tech_education: {"name": "Образование", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_advanced_hunting", "tech_code_of_laws"], "wonder": false}
+  tech_global_trade: {"name": "Мировой рынок", "era": 2, "beakers": 10000.0, "coins": 40000.0, "points": 2500, "requires": ["tech_commerce", "tech_exploration"], "wonder": false}
+  tech_monopoly: {"name": "Монополия", "era": 3, "beakers": 10000.0, "coins": 100000.0, "points": 8750, "requires": ["tech_global_trade"], "wonder": false}
+  tech_economics: {"name": "Экономика", "era": 3, "beakers": 17500.0, "coins": 75000.0, "points": 4375, "requires": ["tech_currency", "tech_global_trade", "tech_malting"], "wonder": false}
+  tech_machinery: {"name": "Машиностроение", "era": 3, "beakers": 35000.0, "coins": 150000.0, "points": 4375, "requires": ["tech_education", "tech_engineering", "tech_economics"], "wonder": false}
+  tech_republic: {"name": "Республика", "era": 3, "beakers": 50000.0, "coins": 175000.0, "points": 4375, "requires": ["tech_machinery"], "wonder": false}
+  tech_archaeology: {"name": "Археология", "era": 4, "beakers": 75000.0, "coins": 1000000.0, "points": 50000, "requires": ["tech_electricity", "tech_republic", "tech_nationalism"], "wonder": false}
+  tech_art: {"name": "Искусство", "era": 4, "beakers": 75000.0, "coins": 500000.0, "points": 17500, "requires": ["tech_archaeology", "tech_innovation"], "wonder": false}
+  tech_religion: {"name": "Религия", "era": 0, "beakers": 500.0, "coins": 5000.0, "points": 125, "requires": [], "wonder": false}
+  tech_monarchy: {"name": "Монархия", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 625, "requires": ["tech_religion"], "wonder": false}
+  tech_brewing: {"name": "Виноделие", "era": 1, "beakers": 1000.0, "coins": 7500.0, "points": 250, "requires": ["tech_religion"], "wonder": false}
+  tech_code_of_laws: {"name": "Законодательство", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 250, "requires": ["tech_monarchy"], "wonder": false}
+  tech_priesthood: {"name": "Церковь", "era": 1, "beakers": 2000.0, "coins": 10000.0, "points": 500, "requires": ["tech_brewing"], "wonder": false}
+  tech_writing: {"name": "Письменность", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 500, "requires": ["tech_code_of_laws"], "wonder": false}
+  tech_fermentation: {"name": "Ферментация", "era": 2, "beakers": 5000.0, "coins": 15000.0, "points": 625, "requires": ["tech_priesthood"], "wonder": false}
+  tech_currency: {"name": "Деньги", "era": 2, "beakers": 10000.0, "coins": 40000.0, "points": 2500, "requires": ["tech_writing"], "wonder": false}
+  tech_malting: {"name": "Пивоварение", "era": 2, "beakers": 10000.0, "coins": 40000.0, "points": 2500, "requires": ["tech_fermentation"], "wonder": false}
+  tech_nationalism: {"name": "Национализм", "era": 3, "beakers": 35000.0, "coins": 150000.0, "points": 8750, "requires": ["tech_economics"], "wonder": false}
+  tech_parthenon: {"name": "Парфенон", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_priesthood", "tech_trade"], "wonder": true}
+  tech_great_pyramid: {"name": "Пирамида Хеопса", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_advanced_masonry", "tech_automation", "tech_sailing"], "wonder": true}
+  tech_hanging_gardens: {"name": "Висячие сады", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 25000, "requires": ["tech_commerce", "tech_automation"], "wonder": true}
+  tech_chichen_itza: {"name": "Чичен-Ица", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 40000, "requires": ["tech_tillering", "tech_tanning", "tech_chemical_bonding", "tech_folded_steel"], "wonder": true}
+  tech_globe_theatre: {"name": "Глобус (Театр)", "era": 0, "beakers": 100000.0, "coins": 100000.0, "points": 40000, "requires": ["tech_nationalism", "tech_engineering"], "wonder": true}
+  tech_eiffel_tower: {"name": "Эйфелева башня", "era": 0, "beakers": 150000.0, "coins": 150000.0, "points": 62500, "requires": ["tech_radio"], "wonder": true}
+  tech_burj_al_arab: {"name": "Бурдж Аль Араб", "era": 0, "beakers": 125000.0, "coins": 125000.0, "points": 43750, "requires": ["tech_art"], "wonder": true}
+  tech_statue_of_liberty: {"name": "Статуя Свободы", "era": 0, "beakers": 250000.0, "coins": 250000.0, "points": 62500, "requires": ["tech_composites", "tech_forging"], "wonder": true}
+  tech_statue_of_zeus: {"name": "Статуя Зевса", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_advanced_masonry", "tech_automation", "tech_metal_casting"], "wonder": true}
+  tech_colossus: {"name": "Колосс Родосский", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_nationalism", "tech_advanced_artillery"], "wonder": true}
+  tech_notre_dame: {"name": "Нотр-Дам", "era": 0, "beakers": 200000.0, "coins": 200000.0, "points": 43750, "requires": ["tech_republic"], "wonder": true}
+  tech_space_shuttle: {"name": "Космический Шаттл", "era": 0, "beakers": 3500000.0, "coins": 15000000.0, "points": 875000, "requires": ["tech_military_science", "tech_plastics"], "wonder": true}
+  tech_world_university: {"name": "Всемирный Университет", "era": 0, "beakers": 175000.0, "coins": 175000.0, "points": 43750, "requires": ["tech_republic", "tech_biology"], "wonder": true}
+  tech_council_of_eight: {"name": "Совет Восьми", "era": 0, "beakers": 600000.0, "coins": 600000.0, "points": 43750, "requires": ["tech_electricity"], "wonder": true}
+  tech_mother_tree: {"name": "Древо Жизни", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_productivity", "tech_advanced_hunting"], "wonder": true}
+  tech_angkor_wat: {"name": "Ангкор-Ват", "era": 0, "beakers": 100000.0, "coins": 100000.0, "points": 25000, "requires": ["tech_education", "tech_engineering"], "wonder": true}
+  tech_great_lighthouse: {"name": "Александрийский маяк", "era": 0, "beakers": 75000.0, "coins": 75000.0, "points": 18750, "requires": ["tech_engineering", "tech_economics"], "wonder": true}
+  tech_great_library: {"name": "Александрийская библиотека", "era": 0, "beakers": 50000.0, "coins": 50000.0, "points": 12500, "requires": ["tech_engineering", "tech_alchemy"], "wonder": true}
+  tech_himeji: {"name": "Замок Химедзи", "era": 0, "beakers": 150000.0, "coins": 150000.0, "points": 25000, "requires": ["tech_folded_steel", "tech_engineering"], "wonder": true}
+  tech_grand_ship_ingermanland: {"name": "Флагман Ингерманланд", "era": 0, "beakers": 100000.0, "coins": 100000.0, "points": 80000, "requires": ["tech_nationalism"], "wonder": true}
+  tech_world_bank: {"name": "Всемирный банк", "era": 0, "beakers": 150000.0, "coins": 150000.0, "points": 43750, "requires": ["tech_innovation"], "wonder": true}
+  tech_neuschwanstein: {"name": "Замок Нойшванштайн", "era": 0, "beakers": 150000.0, "coins": 150000.0, "points": 37500, "requires": ["tech_archaeology"], "wonder": true}

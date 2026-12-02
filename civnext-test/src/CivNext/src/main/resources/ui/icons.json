@@ -1,0 +1,208 @@
+{
+ "cell": 32,
+ "cols": 16,
+ "height": 9,
+ "fa": "7.3.1",
+ "icons": {
+  "coin": {
+   "index": 0,
+   "advance": 9,
+   "fa": "coins"
+  },
+  "hammer": {
+   "index": 1,
+   "advance": 9,
+   "fa": "hammer"
+  },
+  "flask": {
+   "index": 2,
+   "advance": 8,
+   "fa": "flask"
+  },
+  "culture": {
+   "index": 3,
+   "advance": 9,
+   "fa": "masks-theater"
+  },
+  "smile": {
+   "index": 4,
+   "advance": 9,
+   "fa": "face-smile"
+  },
+  "frown": {
+   "index": 5,
+   "advance": 9,
+   "fa": "face-frown"
+  },
+  "build": {
+   "index": 6,
+   "advance": 9,
+   "fa": "trowel-bricks"
+  },
+  "treasury": {
+   "index": 7,
+   "advance": 9,
+   "fa": "building-columns"
+  },
+  "city": {
+   "index": 8,
+   "advance": 9,
+   "fa": "city"
+  },
+  "town": {
+   "index": 9,
+   "advance": 7,
+   "fa": "chess-rook"
+  },
+  "star": {
+   "index": 10,
+   "advance": 9,
+   "fa": "star"
+  },
+  "users": {
+   "index": 11,
+   "advance": 9,
+   "fa": "users"
+  },
+  "civ": {
+   "index": 12,
+   "advance": 8,
+   "fa": "landmark-flag"
+  },
+  "gem": {
+   "index": 13,
+   "advance": 9,
+   "fa": "gem"
+  },
+  "user": {
+   "index": 14,
+   "advance": 7,
+   "fa": "user"
+  },
+  "book": {
+   "index": 15,
+   "advance": 8,
+   "fa": "book"
+  },
+  "camp": {
+   "index": 16,
+   "advance": 9,
+   "fa": "campground"
+  },
+  "quests": {
+   "index": 17,
+   "advance": 9,
+   "fa": "list-check"
+  },
+  "buffs": {
+   "index": 18,
+   "advance": 9,
+   "fa": "wand-magic-sparkles"
+  },
+  "guide": {
+   "index": 19,
+   "advance": 9,
+   "fa": "compass"
+  },
+  "steward": {
+   "index": 20,
+   "advance": 7,
+   "fa": "user-tie"
+  },
+  "settings": {
+   "index": 21,
+   "advance": 8,
+   "fa": "gear"
+  },
+  "exchange": {
+   "index": 22,
+   "advance": 9,
+   "fa": "scale-balanced"
+  },
+  "world": {
+   "index": 23,
+   "advance": 9,
+   "fa": "earth-europe"
+  },
+  "help": {
+   "index": 24,
+   "advance": 9,
+   "fa": "circle-question"
+  },
+  "recipes": {
+   "index": 25,
+   "advance": 9,
+   "fa": "book-open"
+  },
+  "shield": {
+   "index": 26,
+   "advance": 8,
+   "fa": "shield-halved"
+  },
+  "sword": {
+   "index": 27,
+   "advance": 9,
+   "fa": "khanda"
+  },
+  "clock": {
+   "index": 28,
+   "advance": 9,
+   "fa": "clock"
+  },
+  "heart": {
+   "index": 29,
+   "advance": 9,
+   "fa": "heart"
+  },
+  "rat": {
+   "index": 30,
+   "advance": 9,
+   "fa": "otter"
+  },
+  "broom": {
+   "index": 31,
+   "advance": 9,
+   "fa": "broom"
+  },
+  "flag": {
+   "index": 32,
+   "advance": 8,
+   "fa": "flag"
+  },
+  "hourglass": {
+   "index": 33,
+   "advance": 7,
+   "fa": "hourglass-half"
+  },
+  "crown": {
+   "index": 34,
+   "advance": 9,
+   "fa": "crown"
+  },
+  "target": {
+   "index": 35,
+   "advance": 9,
+   "fa": "bullseye"
+  },
+  "left": {
+   "index": 36,
+   "advance": 6,
+   "fa": "caret-left"
+  },
+  "right": {
+   "index": 37,
+   "advance": 6,
+   "fa": "caret-right"
+  },
+  "scout": {
+   "index": 38,
+   "advance": 9,
+   "fa": "binoculars"
+  },
+  "peace": {
+   "index": 39,
+   "advance": 9,
+   "fa": "dove"
+  }
+ }
+}

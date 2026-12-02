@@ -1,0 +1,14 @@
+name: CivNextGen
+version: '0.1.0'
+main: dev.civnext.gen.CivNextGen
+api-version: '26.2'
+load: STARTUP
+description: "Генератор мира CivNext: крупные зоны мессы, мега-тайги и ледяных пиков (bukkit.yml -> worlds.world.generator: CivNextGen)"
+commands:
+  civbiomes:
+    description: "Зоны биомов: list | map [блоков на пиксель] | tp <номер>"
+    permission: civnextgen.admin
+permissions:
+  civnextgen.admin:
+    description: Команда /civbiomes
+    default: op
